@@ -1,0 +1,3543 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>શ્રી પાર્શ્વનાથ આધ્યાત્મિક સંગમ | Shri Parshvanath Spiritual Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --saffron: #F97316;
+      --saffron-dark: #EA580C;
+      --gold: #D97706;
+      --gold-light: #F59E0B;
+      --emerald: #059669;
+      --emerald-dark: #047857;
+      --teal: #0F4C5C;
+      --lotus: #DB2777;
+      --cream: #FFFBF2;
+      --cream-card: #FFFFFF;
+      --border-soft: #FDE68A;
+      --text-main: #1F2937;
+      --text-muted: #4B5563;
+      --danger: #E11D48;
+      --shadow-sm: 0 2px 8px rgba(15, 76, 92, 0.08);
+      --shadow-md: 0 8px 24px rgba(15, 76, 92, 0.12);
+      --shadow-lg: 0 14px 36px rgba(234, 88, 12, 0.16);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(249, 115, 22, 0.08), transparent 34%),
+        radial-gradient(circle at 88% 18%, rgba(5, 150, 105, 0.08), transparent 34%),
+        radial-gradient(circle at 50% 90%, rgba(219, 39, 119, 0.06), transparent 40%);
+      color: var(--text-main);
+      font-family: 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Poppins', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.55;
+    }
+
+    /* Sticky Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: linear-gradient(135deg, #0F4C5C 0%, #065F46 55%, #047857 100%);
+      color: #FFFBEB;
+      box-shadow: 0 4px 18px rgba(15, 76, 92, 0.25);
+      border-bottom: 3px solid var(--gold-light);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #FEF3C7, #F59E0B);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 10px rgba(245, 158, 11, 0.45);
+      border: 2px solid #FFFBEB;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      color: #FFFBEB;
+      line-height: 1.25;
+    }
+
+    .brand-text p {
+      margin: 0;
+      font-size: 0.74rem;
+      color: #FDE68A;
+      font-weight: 500;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.45);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #FEF3C7;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, #F59E0B, #F97316);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(249, 115, 22, 0.45);
+    }
+
+    .sound-btn {
+      border: 1px solid rgba(253, 230, 138, 0.5);
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFBEB;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: transform 0.15s ease, background 0.2s;
+    }
+
+    .sound-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.06);
+    }
+
+    /* Font Size Controls */
+    .font-pill {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.5);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .font-btn {
+      border: none;
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFBEB;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      min-width: 34px;
+      height: 32px;
+      padding: 0 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .font-btn:hover:not(:disabled) {
+      background: linear-gradient(135deg, #F59E0B, #F97316);
+      color: #FFFFFF;
+      transform: scale(1.05);
+    }
+
+    .font-btn:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .font-toast {
+      position: fixed;
+      top: 76px;
+      right: 16px;
+      z-index: 200;
+      background: rgba(15, 76, 92, 0.94);
+      color: #FFFBEB;
+      border: 2px solid #F59E0B;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .font-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Desktop Top Navigation */
+    .desktop-nav {
+      display: none;
+      background: #FFFFFF;
+      border-bottom: 1px solid #FDE68A;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .desktop-nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 8px 14px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .nav-tab {
+      border: 2px solid transparent;
+      background: #FFFBEB;
+      color: var(--teal);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 10px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-tab:hover {
+      border-color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.32);
+    }
+
+    /* Mobile Bottom Tab Bar */
+    .mobile-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: #FFFFFF;
+      border-top: 2px solid #FDE68A;
+      box-shadow: 0 -4px 18px rgba(15, 76, 92, 0.12);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    }
+
+    .mobile-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 2px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mobile-tab .tab-ico {
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    .mobile-tab.active {
+      color: var(--saffron-dark);
+      background: #FFF7ED;
+    }
+
+    @media (min-width: 768px) {
+      .desktop-nav { display: block; }
+      .mobile-nav { display: none; }
+      .brand-text h1 { font-size: 1.25rem; }
+    }
+
+    /* Main Container */
+    .main-wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 18px 14px 96px;
+    }
+
+    @media (min-width: 768px) {
+      .main-wrap { padding: 26px 20px 48px; }
+    }
+
+    .section-view {
+      display: none;
+      animation: fadeUp 0.35s ease;
+    }
+
+    .section-view.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Banner */
+    .hero-banner {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #EA580C 0%, #D97706 48%, #059669 100%);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 24px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+    }
+
+    .hero-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.18), transparent 45%),
+                  radial-gradient(circle at 80% 80%, rgba(254,243,199,0.2), transparent 45%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero-banner h2 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero-banner p {
+      margin: 0 auto;
+      max-width: 720px;
+      font-size: 0.96rem;
+      color: #FFFBEB;
+      opacity: 0.96;
+    }
+
+    /* Cards & Grids */
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 820px) {
+      .video-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .video-card {
+      background: var(--cream-card);
+      border-radius: 22px;
+      border: 2px solid #FDE68A;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .video-card-top {
+      padding: 20px 20px 14px;
+      color: #FFFFFF;
+      position: relative;
+    }
+
+    .video-card-top.v1 {
+      background: linear-gradient(135deg, #0F4C5C, #059669);
+    }
+
+    .video-card-top.v2 {
+      background: linear-gradient(135deg, #DB2777, #EA580C);
+    }
+
+    .video-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.22);
+      border: 1px solid rgba(255,255,255,0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .video-card-top h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .video-card-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 14px;
+    }
+
+    .video-brief {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .video-actions {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: none;
+      border-radius: 14px;
+      padding: 13px 18px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-yt {
+      background: linear-gradient(135deg, #DC2626, #B91C1C);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(220, 38, 38, 0.3);
+    }
+
+    .btn-yt:hover { filter: brightness(1.06); }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, var(--emerald), var(--teal));
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.28);
+    }
+
+    .btn-saffron {
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3);
+    }
+
+    .btn-outline {
+      background: #FFFBEB;
+      color: var(--teal);
+      border: 2px solid #FCD34D;
+    }
+
+    .btn-outline:hover { background: #FEF3C7; }
+
+    /* Section Header */
+    .sec-head {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .sec-head h2 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .sec-head p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Quiz Styles */
+    .quiz-selector-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 720px) {
+      .quiz-selector-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .quiz-mode-card {
+      background: #FFFFFF;
+      border: 2px solid #FDE68A;
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .quiz-mode-card:hover {
+      border-color: var(--saffron);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quiz-mode-ico {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 1.8rem;
+      background: #FFF7ED;
+    }
+
+    .quiz-mode-card h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--teal);
+    }
+
+    .quiz-mode-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .quiz-box {
+      background: #FFFFFF;
+      border: 2px solid #FDE68A;
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .quiz-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      color: var(--teal);
+      font-size: 0.92rem;
+    }
+
+    .quiz-score-pill {
+      background: #ECFDF5;
+      color: var(--emerald-dark);
+      border: 1px solid #A7F3D0;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #FEF3C7;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--saffron), var(--emerald));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+      width: 0%;
+    }
+
+    .quiz-question {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 16px;
+      line-height: 1.55;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      background: #FFFBF2;
+      border: 2px solid #FDE68A;
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.18s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--saffron);
+      background: #FFF7ED;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: #FEF3C7;
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+
+    .opt-btn.correct {
+      background: #ECFDF5;
+      border-color: var(--emerald);
+      color: #065F46;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--emerald);
+      color: #FFFFFF;
+    }
+
+    .opt-btn.wrong {
+      background: #FFF1F2;
+      border-color: var(--danger);
+      color: #9F1239;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger);
+      color: #FFFFFF;
+    }
+
+    .feedback-box {
+      margin-top: 16px;
+      padding: 15px 16px;
+      border-radius: 16px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      animation: fadeUp 0.25s ease;
+    }
+
+    .feedback-box.ok {
+      background: #ECFDF5;
+      border: 2px solid #6EE7B7;
+      color: #064E3B;
+    }
+
+    .feedback-box.no {
+      background: #FFF1F2;
+      border: 2px solid #FDA4AF;
+      color: #881337;
+    }
+
+    .feedback-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+
+    .quiz-result-card {
+      text-align: center;
+      padding: 26px 18px;
+    }
+
+    .result-circle {
+      width: 118px;
+      height: 118px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--saffron), var(--emerald));
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .result-circle .pct { font-size: 1.8rem; font-weight: 800; line-height: 1.1; }
+    .result-circle .lbl { font-size: 0.78rem; font-weight: 600; opacity: 0.95; }
+
+    /* Kids Game Styles */
+    .kids-card {
+      background: #FFFFFF;
+      border: 2px solid #FDE68A;
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .kids-hud {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: linear-gradient(135deg, #0F4C5C, #047857);
+      color: #FFFBEB;
+      padding: 10px 14px;
+      border-radius: 16px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 390px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 3px solid #F59E0B;
+      background: linear-gradient(180deg, #0F172A 0%, #1E3A5F 55%, #065F46 100%);
+      touch-action: none;
+    }
+
+    #kidsCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .canvas-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(4px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      color: #FFFFFF;
+      z-index: 5;
+    }
+
+    .canvas-overlay h3 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+      color: #FDE68A;
+    }
+
+    .canvas-overlay p {
+      margin: 0 0 14px;
+      font-size: 0.92rem;
+      max-width: 440px;
+      color: #F3F4F6;
+    }
+
+    .kids-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 0.8rem;
+    }
+
+    .legend-chip {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .kids-controls-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .ctrl-arrow {
+      flex: 1;
+      max-width: 170px;
+      padding: 14px;
+      border-radius: 16px;
+      border: 2px solid #F59E0B;
+      background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+      color: var(--teal);
+      font-size: 1.25rem;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ctrl-arrow:active {
+      background: #FDE68A;
+      transform: scale(0.97);
+    }
+
+    /* Elders Game Styles (Extra Large, Calm, High Contrast) */
+    .elders-card {
+      background: #FFFFFF;
+      border: 3px solid #D97706;
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .elders-mode-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .elders-tab-btn {
+      border: 2px solid #D97706;
+      background: #FFFBEB;
+      color: #78350F;
+      font-family: inherit;
+      font-size: 1.08rem;
+      font-weight: 800;
+      padding: 12px 20px;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .elders-tab-btn.active {
+      background: linear-gradient(135deg, #059669, #0F4C5C);
+      color: #FFFFFF;
+      border-color: #047857;
+    }
+
+    .stage-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .stage-pill {
+      border: 2px solid #FCD34D;
+      background: #FFFBF2;
+      color: var(--teal);
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .stage-pill.active {
+      background: #D97706;
+      color: #FFFFFF;
+      border-color: #B45309;
+    }
+
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 560px) {
+      .match-grid { gap: 8px; }
+    }
+
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .match-item {
+      width: 100%;
+      min-height: 68px;
+      padding: 14px 12px;
+      border-radius: 16px;
+      border: 2px solid #D97706;
+      background: #FFFDF7;
+      color: #111827;
+      font-family: inherit;
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.35;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .match-item.selected {
+      background: #FEF3C7;
+      border-color: #EA580C;
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.25);
+    }
+
+    .match-item.matched {
+      background: #D1FAE5;
+      border-color: #059669;
+      color: #065F46;
+      cursor: default;
+    }
+
+    .match-item.wrong-flash {
+      background: #FFE4E6;
+      border-color: #E11D48;
+    }
+
+    .blessing-banner {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: #ECFDF5;
+      border: 2px solid #34D399;
+      color: #064E3B;
+      font-size: 1.06rem;
+      font-weight: 700;
+      text-align: center;
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Elders Memory Flip */
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 600px) {
+      .memory-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .mem-card {
+      aspect-ratio: 1 / 1;
+      border-radius: 18px;
+      border: 3px solid #D97706;
+      background: linear-gradient(135deg, #0F4C5C, #047857);
+      color: #FEF3C7;
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px;
+      transition: transform 0.2s ease, background 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mem-card.flipped, .mem-card.matched {
+      background: #FFFBEB;
+      color: #111827;
+      border-color: #059669;
+    }
+
+    .mem-card.matched {
+      background: #D1FAE5;
+    }
+
+    .mem-ico { font-size: 2.1rem; line-height: 1; }
+    .mem-lbl { font-size: 0.96rem; font-weight: 800; text-align: center; line-height: 1.2; }
+
+    /* Footer */
+    .app-footer {
+      margin-top: 32px;
+      padding: 16px 18px;
+      background: linear-gradient(135deg, #FFFBEB 0%, #FFF7ED 100%);
+      border: 2px solid #FDE68A;
+      border-top: 3px solid var(--gold-light);
+      border-radius: 18px;
+      text-align: center;
+      color: var(--teal);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .footer-credit {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--teal);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .footer-phone {
+      color: var(--saffron-dark);
+      text-decoration: none;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(249, 115, 22, 0.12);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-phone:hover {
+      background: var(--saffron);
+      color: #FFFFFF;
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M32 10C26 20 24 30 32 42C40 30 38 20 32 10Z" fill="#059669"/>
+            <path d="M32 42C22 36 14 28 10 20C14 34 20 44 32 48C44 44 50 34 54 20C50 28 42 36 32 42Z" fill="#EA580C"/>
+            <circle cx="32" cy="52" r="5" fill="#0F4C5C"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 id="hdrTitle">શ્રી પાર્શ્વનાથ આધ્યાત્મિક સંગમ</h1>
+          <p id="hdrSub">તપ, ક્ષમા, વીતરાગતા અને જીવન-મૂલ્યો</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-pill" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" data-lang="gu" onclick="setLanguage('gu')">ગુજરાતી</button>
+          <button class="lang-btn" data-lang="hi" onclick="setLanguage('hi')">हिन्दी</button>
+          <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        </div>
+        <div class="font-pill" role="group" aria-label="Font Size Controls">
+          <button class="font-btn" id="fontDecBtn" onclick="changeFontSize(-10)" title="ફોન્ટ નાના કરો" aria-label="ફોન્ટ નાના કરો">A-</button>
+          <button class="font-btn" id="fontIncBtn" onclick="changeFontSize(10)" title="ફોન્ટ મોટા કરો" aria-label="ફોન્ટ મોટા કરો">A+</button>
+        </div>
+        <button class="sound-btn" id="soundToggleBtn" onclick="toggleSound()" title="Sound">🔊</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="fontToast" class="font-toast" aria-live="polite"></div>
+
+  <!-- Desktop Navigation -->
+  <nav class="desktop-nav" aria-label="Main Navigation">
+    <div class="desktop-nav-inner">
+      <button class="nav-tab active" data-tab="videos" onclick="switchTab('videos')">🎬 <span id="navVideosD">વીડિયો</span></button>
+      <button class="nav-tab" data-tab="quiz" onclick="switchTab('quiz')">📝 <span id="navQuizD">પ્રશ્નોત્તરી</span></button>
+      <button class="nav-tab" data-tab="kids" onclick="switchTab('kids')">🎮 <span id="navKidsD">બાળ-રમત</span></button>
+      <button class="nav-tab" data-tab="elders" onclick="switchTab('elders')">🪷 <span id="navEldersD">વડીલ-રમત</span></button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-wrap">
+
+    <!-- SECTION 1: VIDEOS -->
+    <section id="sec-videos" class="section-view active">
+      <div class="hero-banner">
+        <div class="hero-badge">🙏 <span id="heroJai">જય જિનેન્દ્ર</span></div>
+        <h2 id="heroHeading">ભગવાન શ્રી પાર્શ્વનાથની પાવન ગાથા અને જીવન-સૂત્રો</h2>
+        <p id="heroDesc">પૌષ દશમીના મહાત્મ્ય અને શ્રી પાર્શ્વનાથ ભગવાનના ૧૦ ભવો દ્વારા ક્રોધ પર વિજય, સમતા અને મોક્ષમાર્ગની પ્રેરણા મેળવો.</p>
+      </div>
+
+      <div class="video-grid">
+        <!-- Video 1 Card -->
+        <article class="video-card">
+          <div class="video-card-top v1">
+            <span class="video-pill" id="v1Tag">વીડિયો ૧ • પૌષ દશમી કથા</span>
+            <h3 id="v1Title">શું એક તપ કર્મોની દિશા બદલી શકે છે? ભગવાન પાર્શ્વનાથ પૌષ દશમી કથા અને મોક્ષના ૫ સૂત્ર</h3>
+          </div>
+          <div class="video-card-body">
+            <p class="video-brief" id="v1Brief">ચંપા નગરીમાં ભગવાન મહાવીર સ્વામીએ રાજા શ્રેણિક અને ગૌતમ સ્વામીને ૨૩મા તીર્થંકર શ્રી પાર્શ્વનાથના જન્મ કલ્યાણક (પૌષ દશમી)નો મહિમા કહ્યો. ૫૨૫ જહાજો અને ૧૧ કરોડ સોનામહોર ગુમાવી ચૂકેલા સુરદત્ત શ્રેષ્ઠી અને શીલવતીએ આચાર્ય જયઘોષસૂરિ પાસે સમ્યક્ દર્શન પામી ૧૦ વર્ષ ૧૦ માસ પૌષ દશમીનું તપ કર્યું, મુનિ જયસેન બની ઉપસર્ગો જીત્યા અને મોક્ષ પામ્યા—સાથે જ મોક્ષના ૫ દિવ્ય સૂત્રો.</p>
+            <div class="video-actions">
+              <a class="btn btn-yt" href="https://youtu.be/6-yfB53FjSQ" target="_blank" rel="noopener noreferrer">▶ <span id="v1WatchBtn">YouTube પર જુઓ</span></a>
+              <button class="btn btn-emerald" onclick="startQuizFromVideo('v1')">📝 <span id="v1QuizBtn">આ વીડિયોની પ્રશ્નોત્તરી રમો (૩૦ પ્રશ્નો)</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 2 Card -->
+        <article class="video-card">
+          <div class="video-card-top v2">
+            <span class="video-pill" id="v2Tag">વીડિયો ૨ • ૧૦ ભવની ગાથા</span>
+            <h3 id="v2Title">ગુસ્સાને કેવી રીતે જીતવો? | શ્રી પાર્શ્વનાથ ભગવાનના ૧૦ ભવ જે તમારી જિંદગી બદલી દેશે!</h3>
+          </div>
+          <div class="video-card-body">
+            <p class="video-brief" id="v2Brief">મરુભૂતિથી સમ્મેદ શિખરજી સુધીની શ્રી પાર્શ્વનાથ ભગવાનની રોમાંચક ૧૦ ભવોની યાત્રા—જ્યાં કમઠના ૯ ભવોના વેર (વજ્રઘોષ હાથી, કિરણવેગ, ચક્રવર્તી વજ્રનાભિ, સુવર્ણબાહુ, નાગ-નાગિનનો નવકાર મંત્રથી ઉદ્ધાર, મેઘમાળીનો ઉપસર્ગ અને ધરણેન્દ્ર-પદ્માવતીનું છત્ર)ને અચલ ક્ષમા અને વીતરાગતાથી જીત્યા. યુવા સાધકો અને ગૃહસ્થો માટે ક્રોધ મુક્તિના પ્રેક્ટિકલ મંત્રો.</p>
+            <div class="video-actions">
+              <a class="btn btn-yt" href="https://youtu.be/8nfmyIf8e44" target="_blank" rel="noopener noreferrer">▶ <span id="v2WatchBtn">YouTube પર જુઓ</span></a>
+              <button class="btn btn-saffron" onclick="startQuizFromVideo('v2')">📝 <span id="v2QuizBtn">આ વીડિયોની પ્રશ્નોત્તરી રમો (૩૦ પ્રશ્નો)</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: QUIZ -->
+    <section id="sec-quiz" class="section-view">
+      <div class="sec-head">
+        <h2 id="quizSecTitle">આધ્યાત્મિક પ્રશ્નોત્તરી</h2>
+        <p id="quizSecSub">દરેક વખતે નવા રેન્ડમ ક્રમમાં પ્રશ્નો — તરત જ જવાબ અને સમજૂતી સાથે</p>
+      </div>
+
+      <!-- Quiz Selector -->
+      <div id="quizSelector" class="quiz-selector-grid">
+        <div class="quiz-mode-card" onclick="initQuiz('v1')">
+          <div class="quiz-mode-ico">🪔</div>
+          <h3 id="qm1Title">વીડિયો ૧ પ્રશ્નોત્તરી</h3>
+          <p id="qm1Desc">પૌષ દશમી કથા અને મોક્ષના ૫ સૂત્ર (૩૦ પ્રશ્નો)</p>
+        </div>
+        <div class="quiz-mode-card" onclick="initQuiz('v2')">
+          <div class="quiz-mode-ico">🐍</div>
+          <h3 id="qm2Title">વીડિયો ૨ પ્રશ્નોત્તરી</h3>
+          <p id="qm2Desc">શ્રી પાર્શ્વનાથના ૧૦ ભવ અને ક્રોધ વિજય (૩૦ પ્રશ્નો)</p>
+        </div>
+        <div class="quiz-mode-card" onclick="initQuiz('all')">
+          <div class="quiz-mode-ico">✨</div>
+          <h3 id="qm3Title">મહા-સંગમ પ્રશ્નોત્તરી</h3>
+          <p id="qm3Desc">બંને વીડિયોના સંયુક્ત ૬૦ પ્રશ્નો</p>
+        </div>
+      </div>
+
+      <!-- Active Quiz Box -->
+      <div id="quizPlayBox" class="quiz-box hidden">
+        <div class="quiz-topbar">
+          <span id="quizCounter">પ્રશ્ન 1 / 30</span>
+          <span class="quiz-score-pill" id="quizScoreText">સ્કોર: 0</span>
+        </div>
+        <div class="progress-track">
+          <div id="quizProgressFill" class="progress-fill"></div>
+        </div>
+
+        <h3 id="quizQuestionText" class="quiz-question"></h3>
+        <div id="quizOptionsList" class="options-list"></div>
+
+        <div id="quizFeedback" class="feedback-box hidden">
+          <div id="quizFeedbackTitle" class="feedback-title"></div>
+          <div id="quizFeedbackExp"></div>
+        </div>
+
+        <div style="margin-top: 16px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+          <button class="btn btn-outline" onclick="exitQuiz()" id="quizBackBtn">← પસંદગી પર જાઓ</button>
+          <button class="btn btn-emerald hidden" id="quizNextBtn" onclick="nextQuestion()">આગળનો પ્રશ્ન →</button>
+        </div>
+      </div>
+
+      <!-- Quiz Result Box -->
+      <div id="quizResultBox" class="quiz-box quiz-result-card hidden">
+        <div class="result-circle">
+          <span class="pct" id="resPct">0%</span>
+          <span class="lbl" id="resFrac">0 / 30</span>
+        </div>
+        <h3 id="resHeading" style="margin: 0 0 8px; color: var(--teal); font-size: 1.35rem;"></h3>
+        <p id="resMsg" style="margin: 0 0 18px; color: var(--text-muted);"></p>
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+          <button class="btn btn-saffron" onclick="restartCurrentQuiz()" id="resReplayBtn">🔄 ફરીથી રમો (નવા ક્રમમાં)</button>
+          <button class="btn btn-outline" onclick="exitQuiz()" id="resMenuBtn">અન્ય પ્રશ્નોત્તરી પસંદ કરો</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: KIDS GAME -->
+    <section id="sec-kids" class="section-view">
+      <div class="sec-head">
+        <h2 id="kidsTitle">શ્રી પાર્શ્વનાથ કરુણા યાત્રા</h2>
+        <p id="kidsSub">સદ્ગુણો ઝીલો અને ક્રોધ-અહંકારથી બચો! (બાળકો માટે રંગીન રમત)</p>
+      </div>
+
+      <div class="kids-card">
+        <div class="kids-hud">
+          <span>⭐ <span id="kidsScoreLbl">સ્કોર</span>: <strong id="kidsScoreVal">0</strong></span>
+          <span>🏆 <span id="kidsBestLbl">શ્રેષ્ઠ</span>: <strong id="kidsBestVal">0</strong></span>
+          <span id="kidsHearts">❤️❤️❤️</span>
+        </div>
+
+        <div class="canvas-wrap" id="kidsCanvasWrap">
+          <canvas id="kidsCanvas"></canvas>
+
+          <!-- Start / Game Over Overlay -->
+          <div class="canvas-overlay" id="kidsOverlay">
+            <h3 id="kidsOvTitle">શ્રી પાર્શ્વનાથ કરુણા યાત્રા</h3>
+            <p id="kidsOvDesc">સોનેરી કમળની ટોપલીને ખસેડીને અહિંસા, ક્ષમા, નવકાર અને કરુણા ઝીલો. ક્રોધની આગ અને અહંકારના વાદળથી બચો!</p>
+            <div class="kids-legend">
+              <span class="legend-chip">🌸 +10</span>
+              <span class="legend-chip">🕊️ +15</span>
+              <span class="legend-chip">📿 +20</span>
+              <span class="legend-chip">💧 +10</span>
+              <span class="legend-chip">🐍 +25</span>
+              <span class="legend-chip">🔥/⛈️ -❤️</span>
+            </div>
+            <div id="kidsMoralBox" class="hidden" style="background: rgba(5,150,105,0.28); border: 1px solid #6EE7B7; border-radius: 14px; padding: 10px 14px; margin-bottom: 14px; max-width: 420px; font-size: 0.9rem; color: #ECFDF5;"></div>
+            <button class="btn btn-saffron" id="kidsStartBtn" onclick="startKidsGame()">▶ રમત શરૂ કરો</button>
+          </div>
+        </div>
+
+        <div class="kids-controls-row">
+          <button class="ctrl-arrow" id="btnLeft" onpointerdown="kidsMoveDir=-1" onpointerup="kidsMoveDir=0" onpointerleave="kidsMoveDir=0">⬅️</button>
+          <button class="ctrl-arrow" id="btnRight" onpointerdown="kidsMoveDir=1" onpointerup="kidsMoveDir=0" onpointerleave="kidsMoveDir=0">➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ELDERS GAME -->
+    <section id="sec-elders" class="section-view">
+      <div class="sec-head">
+        <h2 id="eldersTitle">પાર્શ્વ-સ્મૃતિ અને જ્ઞાન-સંગમ</h2>
+        <p id="eldersSub">વડીલો માટે શાંત, મોટા અક્ષરોવાળી અને સમયમર્યાદા વગરની આનંદદાયક રમત</p>
+      </div>
+
+      <div class="elders-card">
+        <div class="elders-mode-tabs">
+          <button class="elders-tab-btn active" id="eModeABtn" onclick="setEldersMode('match')">🪷 <span id="eModeATxt">જ્ઞાન-જોડકાં</span></button>
+          <button class="elders-tab-btn" id="eModeBBtn" onclick="setEldersMode('memory')">🃏 <span id="eModeBTxt">શાંત સ્મૃતિ-પટ</span></button>
+        </div>
+
+        <!-- Mode A: Wisdom Pairs -->
+        <div id="eldersMatchView">
+          <div class="stage-pills">
+            <button class="stage-pill active" id="stBtn0" onclick="loadEldersStage(0)">તબક્કો ૧</button>
+            <button class="stage-pill" id="stBtn1" onclick="loadEldersStage(1)">તબક્કો ૨</button>
+            <button class="stage-pill" id="stBtn2" onclick="loadEldersStage(2)">તબક્કો ૩</button>
+          </div>
+
+          <div class="match-grid">
+            <div class="match-col" id="matchLeftCol"></div>
+            <div class="match-col" id="matchRightCol"></div>
+          </div>
+
+          <div class="blessing-banner" id="eldersBlessing">ડાબી બાજુનું એક કાર્ડ પસંદ કરી જમણી બાજુની સાચી જોડી પર ટચ કરો.</div>
+
+          <div style="margin-top: 14px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+            <button class="btn btn-outline" onclick="giveEldersHint()" id="eldersHintBtn">💡 સંકેત (Hint)</button>
+            <button class="btn btn-emerald" onclick="loadEldersStage(eldersStage)" id="eldersResetBtn">🔄 ફરીથી ગોઠવો</button>
+          </div>
+        </div>
+
+        <!-- Mode B: Peaceful Memory Flip -->
+        <div id="eldersMemoryView" class="hidden">
+          <div style="text-align: center; margin-bottom: 14px; font-size: 1.08rem; font-weight: 700; color: var(--teal);">
+            <span id="memMovesLbl">ચાલ</span>: <strong id="memMovesVal">0</strong> &nbsp;|&nbsp;
+            <span id="memPairsLbl">જોડીઓ</span>: <strong id="memPairsVal">0 / 6</strong>
+          </div>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <div class="blessing-banner" id="memBlessing">કોઈપણ બે કાર્ડ ખોલીને સરખી આધ્યાત્મિક જોડી શોધો.</div>
+          <div style="margin-top: 14px; text-align: center;">
+            <button class="btn btn-saffron" onclick="initMemoryGame()" id="memRestartBtn">🔄 નવી રમત શરૂ કરો</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spiritual Footer Credit -->
+    <footer class="app-footer">
+      <p class="footer-credit">
+        <span>🙏</span>
+        <span>Manish V Shah, Vadodara,</span>
+        <a class="footer-phone" href="tel:+919429926447">94299 26447</a>
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <button class="mobile-tab active" data-tab="videos" onclick="switchTab('videos')">
+      <span class="tab-ico">🎬</span><span id="navVideosM">વીડિયો</span>
+    </button>
+    <button class="mobile-tab" data-tab="quiz" onclick="switchTab('quiz')">
+      <span class="tab-ico">📝</span><span id="navQuizM">પ્રશ્નોત્તરી</span>
+    </button>
+    <button class="mobile-tab" data-tab="kids" onclick="switchTab('kids')">
+      <span class="tab-ico">🎮</span><span id="navKidsM">બાળ-રમત</span>
+    </button>
+    <button class="mobile-tab" data-tab="elders" onclick="switchTab('elders')">
+      <span class="tab-ico">🪷</span><span id="navEldersM">વડીલ-રમત</span>
+    </button>
+  </nav>
+
+  <script>
+    /* ============================================================
+       1. STATE, FONT SCALING & AUDIO ENGINE (Web Audio API)
+       ============================================================ */
+    let currentLang = 'gu';
+    let soundEnabled = true;
+    let audioCtx = null;
+    let fontScale = 100;
+    try {
+      const savedScale = parseInt(localStorage.getItem('parshva_font_scale') || '100', 10);
+      if (!isNaN(savedScale)) fontScale = savedScale;
+    } catch (e) {
+      fontScale = 100;
+    }
+    let fontToastTimer = null;
+
+    function applyFontSize(showToast = false) {
+      fontScale = Math.min(150, Math.max(80, fontScale));
+      document.documentElement.style.fontSize = fontScale + '%';
+      try {
+        localStorage.setItem('parshva_font_scale', String(fontScale));
+      } catch (e) {}
+
+      const decBtn = document.getElementById('fontDecBtn');
+      const incBtn = document.getElementById('fontIncBtn');
+      if (decBtn) decBtn.disabled = fontScale <= 80;
+      if (incBtn) incBtn.disabled = fontScale >= 150;
+
+      if (showToast && UI[currentLang]) {
+        const toast = document.getElementById('fontToast');
+        if (toast) {
+          toast.textContent = `${UI[currentLang].fontLbl}: ${fontScale}%`;
+          toast.classList.add('show');
+          clearTimeout(fontToastTimer);
+          fontToastTimer = setTimeout(() => toast.classList.remove('show'), 1400);
+        }
+      }
+    }
+
+    function changeFontSize(delta) {
+      const next = Math.min(150, Math.max(80, fontScale + delta));
+      if (next !== fontScale) {
+        fontScale = next;
+        applyFontSize(true);
+        playTone(delta > 0 ? 560 : 420, 0.08, 'sine', 0.05);
+      }
+    }
+
+    function playTone(freq, duration = 0.18, type = 'sine', vol = 0.08) {
+      if (!soundEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    function playSuccessChime() {
+      playTone(523.25, 0.14, 'sine', 0.07);
+      setTimeout(() => playTone(659.25, 0.16, 'sine', 0.07), 90);
+      setTimeout(() => playTone(783.99, 0.24, 'sine', 0.06), 180);
+    }
+
+    function playSoftWrong() {
+      playTone(260, 0.16, 'triangle', 0.06);
+      setTimeout(() => playTone(215, 0.2, 'triangle', 0.05), 110);
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundToggleBtn').textContent = soundEnabled ? '🔊' : '🔇';
+      if (soundEnabled) playTone(587.33, 0.12, 'sine', 0.06);
+    }
+
+    /* ============================================================
+       2. TRILINGUAL UI DICTIONARY (GUJARATI DEFAULT, HINDI, ENGLISH)
+       ============================================================ */
+    const UI = {
+      gu: {
+        hdrTitle: "શ્રી પાર્શ્વનાથ આધ્યાત્મિક સંગમ",
+        hdrSub: "તપ, ક્ષમા, વીતરાગતા અને જીવન-મૂલ્યો",
+        fontDec: "ફોન્ટ નાના કરો", fontInc: "ફોન્ટ મોટા કરો", fontLbl: "અક્ષર માપ",
+        navVideos: "વીડિયો", navQuiz: "પ્રશ્નોત્તરી", navKids: "બાળ-રમત", navElders: "વડીલ-રમત",
+        heroJai: "જય જિનેન્દ્ર",
+        heroHeading: "ભગવાન શ્રી પાર્શ્વનાથની પાવન ગાથા અને જીવન-સૂત્રો",
+        heroDesc: "પૌષ દશમીના મહાત્મ્ય અને શ્રી પાર્શ્વનાથ ભગવાનના ૧૦ ભવો દ્વારા ક્રોધ પર વિજય, સમતા અને મોક્ષમાર્ગની પ્રેરણા મેળવો.",
+        v1Tag: "વીડિયો ૧ • પૌષ દશમી કથા",
+        v1Title: "શું એક તપ કર્મોની દિશા બદલી શકે છે? ભગવાન પાર્શ્વનાથ પૌષ દશમી કથા અને મોક્ષના ૫ સૂત્ર",
+        v1Brief: "ચંપા નગરીમાં ભગવાન મહાવીર સ્વામીએ રાજા શ્રેણિક અને ગૌતમ સ્વામીને ૨૩મા તીર્થંકર શ્રી પાર્શ્વનાથના જન્મ કલ્યાણક (પૌષ દશમી)નો મહિમા કહ્યો. ૫૨૫ જહાજો અને ૧૧ કરોડ સોનામહોર ગુમાવી ચૂકેલા સુરદત્ત શ્રેષ્ઠી અને શીલવતીએ આચાર્ય જયઘોષસૂરિ પાસે સમ્યક્ દર્શન પામી ૧૦ વર્ષ ૧૦ માસ પૌષ દશમીનું તપ કર્યું, મુનિ જયસેન બની ઉપસર્ગો જીત્યા અને મોક્ષ પામ્યા—સાથે જ મોક્ષના ૫ દિવ્ય સૂત્રો.",
+        v1WatchBtn: "YouTube પર જુઓ",
+        v1QuizBtn: "આ વીડિયોની પ્રશ્નોત્તરી રમો (૩૦ પ્રશ્નો)",
+        v2Tag: "વીડિયો ૨ • ૧૦ ભવની ગાથા",
+        v2Title: "ગુસ્સાને કેવી રીતે જીતવો? | શ્રી પાર્શ્વનાથ ભગવાનના ૧૦ ભવ જે તમારી જિંદગી બદલી દેશે!",
+        v2Brief: "મરુભૂતિથી સમ્મેદ શિખરજી સુધીની શ્રી પાર્શ્વનાથ ભગવાનની રોમાંચક ૧૦ ભવોની યાત્રા—જ્યાં કમઠના ૯ ભવોના વેર (વજ્રઘોષ હાથી, કિરણવેગ, ચક્રવર્તી વજ્રનાભિ, સુવર્ણબાહુ, નાગ-નાગિનનો નવકાર મંત્રથી ઉદ્ધાર, મેઘમાળીનો ઉપસર્ગ અને ધરણેન્દ્ર-પદ્માવતીનું છત્ર)ને અચલ ક્ષમા અને વીતરાગતાથી જીત્યા. યુવા સાધકો અને ગૃહસ્થો માટે ક્રોધ મુક્તિના પ્રેક્ટિકલ મંત્રો.",
+        v2WatchBtn: "YouTube પર જુઓ",
+        v2QuizBtn: "આ વીડિયોની પ્રશ્નોત્તરી રમો (૩૦ પ્રશ્નો)",
+        quizSecTitle: "આધ્યાત્મિક પ્રશ્નોત્તરી",
+        quizSecSub: "દરેક વખતે નવા રેન્ડમ ક્રમમાં પ્રશ્નો — તરત જ જવાબ અને સમજૂતી સાથે",
+        qm1Title: "વીડિયો ૧ પ્રશ્નોત્તરી",
+        qm1Desc: "પૌષ દશમી કથા અને મોક્ષના ૫ સૂત્ર (૩૦ પ્રશ્નો)",
+        qm2Title: "વીડિયો ૨ પ્રશ્નોત્તરી",
+        qm2Desc: "શ્રી પાર્શ્વનાથના ૧૦ ભવ અને ક્રોધ વિજય (૩૦ પ્રશ્નો)",
+        qm3Title: "મહા-સંગમ પ્રશ્નોત્તરી",
+        qm3Desc: "બંને વીડિયોના સંયુક્ત ૬૦ પ્રશ્નો",
+        qWord: "પ્રશ્ન", scoreWord: "સ્કોર",
+        correctTitle: "✨ ખૂબ સરસ! સાચો જવાબ",
+        wrongTitle: "🪷 ચિંતા નહીં — સાચો જવાબ સમજીએ",
+        nextBtn: "આગળનો પ્રશ્ન →", finishBtn: "પરિણામ જુઓ 🏆",
+        quizBackBtn: "← પસંદગી પર જાઓ",
+        resReplayBtn: "🔄 ફરીથી રમો (નવા ક્રમમાં)",
+        resMenuBtn: "અન્ય પ્રશ્નોત્તરી પસંદ કરો",
+        resHighHead: "અદ્ભુત! ઉત્તમ આધ્યાત્મિક સમજ!",
+        resHighMsg: "શ્રી પાર્શ્વનાથ ભગવાનના તપ, ક્ષમા અને સમતાના મૂલ્યો તમારા જીવનમાં ઝળકે તેવી શુભેચ્છા.",
+        resMidHead: "ખૂબ સરસ પ્રયત્ન!",
+        resMidMsg: "તમારી સમજ ઉત્તમ છે. ફરીથી પ્રશ્નોત્તરી રમીને બધા સૂત્રોને વધુ દ્રઢ બનાવો.",
+        resLowHead: "શરૂઆત સુંદર છે!",
+        resLowMsg: "બંને વીડિયો ફરી ધ્યાનપૂર્વક સાંભળો અને નવી ઊર્જા સાથે પ્રશ્નોત્તરી રમો.",
+        kidsTitle: "શ્રી પાર્શ્વનાથ કરુણા યાત્રા",
+        kidsSub: "સદ્ગુણો ઝીલો અને ક્રોધ-અહંકારથી બચો! (બાળકો માટે રંગીન રમત)",
+        kidsScoreLbl: "સ્કોર", kidsBestLbl: "શ્રેષ્ઠ",
+        kidsOvTitle: "શ્રી પાર્શ્વનાથ કરુણા યાત્રા",
+        kidsOvDesc: "સોનેરી કમળની ટોપલીને ખસેડીને અહિંસા, ક્ષમા, નવકાર અને કરુણા ઝીલો. ક્રોધની આગ અને અહંકારના વાદળથી બચો!",
+        kidsStartBtn: "▶ રમત શરૂ કરો",
+        kidsAgainBtn: "🔄 ફરીથી રમો",
+        kidsGameOver: "રમત પૂર્ણ થઈ!",
+        kidsMorals: [
+          "🌸 બોધપાઠ: ક્રોધને નહીં, ક્ષમા અને કરુણાને પસંદ કરો — એ જ સાચી જીત છે!",
+          "📿 બોધપાઠ: મુશ્કેલી આવે ત્યારે નવકાર મહામંત્ર સ્મરણ કરવાથી મન શાંત થાય છે.",
+          "💧 બોધપાઠ: પાણી ગાળીને પીવું અને મીઠી વાણી બોલવી એ સૌથી મોટી જીવદયા છે."
+        ],
+        eldersTitle: "પાર્શ્વ-સ્મૃતિ અને જ્ઞાન-સંગમ",
+        eldersSub: "વડીલો માટે શાંત, મોટા અક્ષરોવાળી અને સમયમર્યાદા વગરની આનંદદાયક રમત",
+        eModeATxt: "જ્ઞાન-જોડકાં", eModeBTxt: "શાંત સ્મૃતિ-પટ",
+        stages: ["તબક્કો ૧: પૌષ દશમી", "તબક્કો ૨: ૧૦ ભવ ગાથા", "તબક્કો ૩: જીવન-સૂત્રો"],
+        eldersIntro: "ડાબી બાજુનું એક કાર્ડ પસંદ કરી જમણી બાજુની સાચી જોડી પર ટચ કરો.",
+        eldersHintBtn: "💡 સંકેત (Hint)", eldersResetBtn: "🔄 ફરીથી ગોઠવો",
+        eldersTryAgain: "🙏 કોઈ વાત નહીં, શાંતિથી બીજો વિકલ્પ પસંદ કરો.",
+        eldersStageDone: "🎉 વાહ! આ તબક્કાની બધી જોડીઓ સાચી મળી! જય જિનેન્દ્ર!",
+        memMovesLbl: "ચાલ", memPairsLbl: "જોડીઓ",
+        memIntro: "કોઈપણ બે કાર્ડ ખોલીને સરખી આધ્યાત્મિક જોડી શોધો.",
+        memMatchOk: "🪷 ઉત્તમ! સુંદર આધ્યાત્મિક જોડી મળી!",
+        memAllDone: "🙏 ખૂબ સરસ! બધી ૬ પવિત્ર જોડીઓ પૂર્ણ થઈ. પ્રભુ કૃપા સદાય રહે!",
+        memRestartBtn: "🔄 નવી રમત શરૂ કરો"
+      },
+      hi: {
+        hdrTitle: "श्री पार्श्वनाथ आध्यात्मिक संगम",
+        hdrSub: "तप, क्षमा, वीतरागता और जीवन-मूल्य",
+        fontDec: "फ़ॉन्ट छोटा करें", fontInc: "फ़ॉन्ट बड़ा करें", fontLbl: "फ़ॉन्ट आकार",
+        navVideos: "वीडियो", navQuiz: "प्रश्नोत्तरी", navKids: "बाल-खेल", navElders: "वरिष्ठ खेल",
+        heroJai: "जय जिनेंद्र",
+        heroHeading: "भगवान श्री पार्श्वनाथ की पावन गाथा एवं जीवन-सूत्र",
+        heroDesc: "पौष दशमी के महात्म्य और श्री पार्श्वनाथ भगवान के १० भवों से क्रोध पर विजय, समता और मोक्षमार्ग की प्रेरणा पाएं।",
+        v1Tag: "वीडियो १ • पौष दशमी कथा",
+        v1Title: "क्या एक तप कर्मों की दिशा बदल सकता है? भगवान पार्श्वनाथ पौष दशमी कथा एवं मोक्ष के ५ सूत्र",
+        v1Brief: "चंपा नगरी में भगवान महावीर स्वामी ने राजा श्रेणिक व गौतम स्वामी को २३वें तीर्थंकर श्री पार्श्वनाथ के जन्म कल्याणक (पौष दशमी) का महत्व बताया। ५२५ जहाज और ११ करोड़ स्वर्ण मुद्राएं खो चुके सुरदत्त श्रेष्ठी व शीलवती ने आचार्य जयघोष सूरी से सम्यक दर्शन पाकर १० वर्ष १० मास पौष दशमी तप किया, मुनि जयसेन बनकर उपसर्ग जीते और मोक्ष पाया—साथ ही मोक्ष के ५ दिव्य सूत्र।",
+        v1WatchBtn: "YouTube पर देखें",
+        v1QuizBtn: "इस वीडियो की प्रश्नोत्तरी खेलें (३० प्रश्न)",
+        v2Tag: "वीडियो २ • १० भवों की गाथा",
+        v2Title: "गुस्से को कैसे जीतें? | श्री पार्श्वनाथ भगवान के १० भव जो आपकी ज़िंदगी बदल देंगे!",
+        v2Brief: "मरुभूति से श्री सम्मेद शिखर जी तक श्री पार्श्वनाथ भगवान के १० भवों की रोमांचक यात्रा—जहां कमठ के ९ भवों के वैर (वज्रघोष हाथी, किरणवेग, चक्रवर्ती वज्रनाभि, सुवर्णबाहु, नाग-नागिन का नवकार मंत्र से उद्धार, मेघमाली का उपसर्ग व धरणेंद्र-पद्मावती का छत्र) को अचल क्षमा और वीतरागता से जीता। युवा साधकों और गृहस्थों के लिए प्रैक्टिकल जीवन मंत्र।",
+        v2WatchBtn: "YouTube पर देखें",
+        v2QuizBtn: "इस वीडियो की प्रश्नोत्तरी खेलें (३० प्रश्न)",
+        quizSecTitle: "आध्यात्मिक प्रश्नोत्तरी",
+        quizSecSub: "हर बार नए रैंडम क्रम में प्रश्न — तुरंत उत्तर और व्याख्या के साथ",
+        qm1Title: "वीडियो १ प्रश्नोत्तरी",
+        qm1Desc: "पौष दशमी कथा और मोक्ष के ५ सूत्र (३० प्रश्न)",
+        qm2Title: "वीडियो २ प्रश्नोत्तरी",
+        qm2Desc: "श्री पार्श्वनाथ के १० भव व क्रोध विजय (३० प्रश्न)",
+        qm3Title: "महा-संगम प्रश्नोत्तरी",
+        qm3Desc: "दोनों वीडियो के संयुक्त ६० प्रश्न",
+        qWord: "प्रश्न", scoreWord: "स्कोर",
+        correctTitle: "✨ बहुत बढ़िया! सही उत्तर",
+        wrongTitle: "🪷 कोई बात नहीं — सही उत्तर समझें",
+        nextBtn: "अगला प्रश्न →", finishBtn: "परिणाम देखें 🏆",
+        quizBackBtn: "← चयन पर लौटें",
+        resReplayBtn: "🔄 फिर से खेलें (नए क्रम में)",
+        resMenuBtn: "अन्य प्रश्नोत्तरी चुनें",
+        resHighHead: "अद्भुत! उत्कृष्ट आध्यात्मिक समझ!",
+        resHighMsg: "श्री पार्श्वनाथ भगवान के तप, क्षमा और समता के मूल्य आपके जीवन में सदा चमकें।",
+        resMidHead: "बहुत अच्छा प्रयास!",
+        resMidMsg: "आपकी समझ सराहनीय है। दोबारा खेलकर सभी जीवन-सूत्रों को और पक्का करें।",
+        resLowHead: "अच्छी शुरुआत है!",
+        resLowMsg: "दोनों वीडियो ध्यानपूर्वक सुनें और नए उत्साह के साथ फिर से प्रश्नोत्तरी खेलें।",
+        kidsTitle: "श्री पार्श्वनाथ करुणा यात्रा",
+        kidsSub: "सद्गुण पकड़ें और क्रोध-अहंकार से बचें! (बच्चों के लिए रंगीन खेल)",
+        kidsScoreLbl: "स्कोर", kidsBestLbl: "सर्वश्रेष्ठ",
+        kidsOvTitle: "श्री पार्श्वनाथ करुणा यात्रा",
+        kidsOvDesc: "सुनहरी कमल की टोकरी घुमाकर अहिंसा, क्षमा, नवकार और करुणा पकड़ें। क्रोध की आग और अहंकार के बादल से बचें!",
+        kidsStartBtn: "▶ खेल शुरू करें",
+        kidsAgainBtn: "🔄 फिर से खेलें",
+        kidsGameOver: "खेल समाप्त!",
+        kidsMorals: [
+          "🌸 सीख: क्रोध नहीं, क्षमा और करुणा को चुनें — यही सबसे बड़ी जीत है!",
+          "📿 सीख: डर या तनाव में नवकार महामंत्र का स्मरण मन को अटल बनाता है।",
+          "💧 सीख: पानी छानकर पीना और मीठी वाणी बोलना सबसे बड़ी जीवदया है।"
+        ],
+        eldersTitle: "पार्श्व-स्मृति एवं ज्ञान-संगम",
+        eldersSub: "वरिष्ठ जनों के लिए शांत, बड़े अक्षरों वाला और बिना समय-सीमा का आनंददायक खेल",
+        eModeATxt: "ज्ञान-जोड़ियां", eModeBTxt: "शांत स्मृति-पट",
+        stages: ["चरण १: पौष दशमी", "चरण २: १० भव गाथा", "चरण ३: जीवन-सूत्र"],
+        eldersIntro: "बाईं ओर का एक कार्ड चुनकर दाईं ओर की सही जोड़ी पर स्पर्श करें।",
+        eldersHintBtn: "💡 संकेत (Hint)", eldersResetBtn: "🔄 फिर से सजाएं",
+        eldersTryAgain: "🙏 कोई बात नहीं, शांति से दूसरा विकल्प चुनें।",
+        eldersStageDone: "🎉 वाह! इस चरण की सभी जोड़ियां सही मिलीं! जय जिनेंद्र!",
+        memMovesLbl: "चाल", memPairsLbl: "जोड़ियां",
+        memIntro: "कोई भी दो कार्ड खोलकर समान आध्यात्मिक जोड़ी खोजें।",
+        memMatchOk: "🪷 उत्तम! सुंदर आध्यात्मिक जोड़ी मिली!",
+        memAllDone: "🙏 बहुत बढ़िया! सभी ६ पवित्र जोड़ियां पूरी हुईं। प्रभु कृपा बनी रहे!",
+        memRestartBtn: "🔄 नया खेल शुरू करें"
+      },
+      en: {
+        hdrTitle: "Shri Parshvanath Spiritual Hub",
+        hdrSub: "Tap, Forgiveness, Vitaragata & Life Values",
+        fontDec: "Decrease font size", fontInc: "Increase font size", fontLbl: "Font Size",
+        navVideos: "Videos", navQuiz: "Quiz", navKids: "Kids Game", navElders: "Elders Game",
+        heroJai: "Jai Jinendra",
+        heroHeading: "Sacred Legacy & Life Sutras of Bhagwan Shri Parshvanath",
+        heroDesc: "Discover the power of Paush Dashami Tap and the 10 lives of Shri Parshvanath to conquer anger with equanimity and walk the path of inner peace.",
+        v1Tag: "Video 1 • Paush Dashami Katha",
+        v1Title: "Can One Tap Change Your Karma? Bhagwan Parshvanath Paush Dashami Story & 5 Sutras of Moksha",
+        v1Brief: "In Champa Nagari, Bhagwan Mahavir narrated the glory of the 23rd Tirthankar Shri Parshvanath's Janma Kalyanak (Paush Dashami) to King Shrenik and Gautam Swami. After losing 525 ships and 11 crore gold coins, Suradatta Shreshthi and Sheelvati received Samyak Darshan from Acharya Jayghosh Suri, practiced Paush Dashami Tap for 10 years & 10 months, overcame intense upasargas as Muni Jaysen, and attained Moksha—plus 5 timeless sutras.",
+        v1WatchBtn: "Watch on YouTube",
+        v1QuizBtn: "Play This Video's Quiz (30 Questions)",
+        v2Tag: "Video 2 • Story of 10 Lives",
+        v2Title: "How to Conquer Anger? | 10 Lives of Shri Parshvanath Bhagwan That Will Transform Your Life!",
+        v2Brief: "An inspiring journey from Marubhuti to Shri Sammed Shikharji—where 9 lives of Kamath's vengeance (Vajraghosh elephant, Kiranveg, Chakravarti Vajranabhi, Suvarnabahu, saving the serpent couple with Navkar Mahamantra, Meghmali's flood & Dharnendra-Padmavati's canopy) were conquered through unwavering forgiveness and Vitaragata. Includes practical anger-mastery mantras for youth & families.",
+        v2WatchBtn: "Watch on YouTube",
+        v2QuizBtn: "Play This Video's Quiz (30 Questions)",
+        quizSecTitle: "Spiritual Quiz",
+        quizSecSub: "Freshly shuffled questions & options every time — with instant explanations",
+        qm1Title: "Video 1 Quiz",
+        qm1Desc: "Paush Dashami Katha & 5 Moksha Sutras (30 Qs)",
+        qm2Title: "Video 2 Quiz",
+        qm2Desc: "10 Lives of Parshvanath & Conquering Anger (30 Qs)",
+        qm3Title: "Grand Combined Quiz",
+        qm3Desc: "All 60 Questions Mixed Together",
+        qWord: "Question", scoreWord: "Score",
+        correctTitle: "✨ Wonderful! Correct Answer",
+        wrongTitle: "🪷 Good Try — Let's Learn",
+        nextBtn: "Next Question →", finishBtn: "View Result 🏆",
+        quizBackBtn: "← Back to Selection",
+        resReplayBtn: "🔄 Play Again (New Order)",
+        resMenuBtn: "Choose Another Quiz",
+        resHighHead: "Outstanding Spiritual Insight!",
+        resHighMsg: "May Bhagwan Shri Parshvanath's forgiveness, patience, and equanimity shine in your daily life.",
+        resMidHead: "Great Effort!",
+        resMidMsg: "You have a strong grasp of the teachings. Replay to master every sutra.",
+        resLowHead: "A Beautiful Beginning!",
+        resLowMsg: "Rewatch the two videos attentively and enjoy the quiz again with fresh inspiration.",
+        kidsTitle: "Shri Parshvanath Karuna Yatra",
+        kidsSub: "Catch sacred virtues and avoid anger & ego! (Colorful Kids Game)",
+        kidsScoreLbl: "Score", kidsBestLbl: "Best",
+        kidsOvTitle: "Shri Parshvanath Karuna Yatra",
+        kidsOvDesc: "Slide the golden lotus basket to collect Ahimsa, Forgiveness, Navkar & Compassion. Dodge anger flames and ego storms!",
+        kidsStartBtn: "▶ Start Game",
+        kidsAgainBtn: "🔄 Play Again",
+        kidsGameOver: "Journey Complete!",
+        kidsMorals: [
+          "🌸 Moral: Always choose forgiveness and kindness over anger — that is true victory!",
+          "📿 Moral: Remembering the Navkar Mahamantra keeps your heart brave and calm.",
+          "💧 Moral: Drinking filtered water and speaking gently is everyday Jivdaya."
+        ],
+        eldersTitle: "Parshva-Smriti & Gyan-Sangam",
+        eldersSub: "Calm, large-print, timer-free spiritual games crafted for elders",
+        eModeATxt: "Wisdom Pairs", eModeBTxt: "Peaceful Memory",
+        stages: ["Stage 1: Paush Dashami", "Stage 2: 10 Lives", "Stage 3: Life Sutras"],
+        eldersIntro: "Tap one card on the left, then tap its matching spiritual pair on the right.",
+        eldersHintBtn: "💡 Hint", eldersResetBtn: "🔄 Reset Stage",
+        eldersTryAgain: "🙏 No rush! Take a calm breath and try another pair.",
+        eldersStageDone: "🎉 Marvelous! All wisdom pairs matched! Jai Jinendra!",
+        memMovesLbl: "Moves", memPairsLbl: "Pairs",
+        memIntro: "Flip any two cards to discover matching sacred symbols.",
+        memMatchOk: "🪷 Beautiful! You found a sacred match!",
+        memAllDone: "🙏 Wonderful! All 6 sacred pairs completed. May peace bless you always!",
+        memRestartBtn: "🔄 Start New Game"
+      }
+    };
+
+    /* ============================================================
+       3. QUIZ DATA: 30 QUESTIONS FOR VIDEO 1 + 30 FOR VIDEO 2
+          (50% Video Facts + 50% Logical Reasoning / Life Application;
+           Easy/Medium/Hard Mix; Zero Category/Difficulty Labels Shown)
+       ============================================================ */
+    const QUIZ_V1 = [
+      {
+        q: {
+          gu: "પૌષ વદી દશમી કયા તીર્થંકર ભગવાનનું જન્મ કલ્યાણક પર્વ છે?",
+          hi: "पौष वदी दशमी किस तीर्थंकर भगवान का जन्म कल्याणक पर्व है?",
+          en: "Paush Vadi Dashami celebrates the Janma Kalyanak (birth) of which Tirthankar?"
+        },
+        o: {
+          gu: ["૨૩મા તીર્થંકર શ્રી પાર્શ્વનાથ ભગવાન", "૨૪મા તીર્થંકર શ્રી મહાવીર સ્વામી", "૧લા તીર્થંકર શ્રી આદિનાથ ભગવાન", "૨૨મા તીર્થંકર શ્રી નેમિનાથ ભગવાન"],
+          hi: ["२३वें तीर्थंकर श्री पार्श्वनाथ भगवान", "२४वें तीर्थंकर श्री महावीर स्वामी", "१ले तीर्थंकर श्री आदिनाथ भगवान", "२२वें तीर्थंकर श्री नेमिनाथ भगवान"],
+          en: ["23rd Tirthankar Shri Parshvanath Bhagwan", "24th Tirthankar Shri Mahavir Swami", "1st Tirthankar Shri Adinath Bhagwan", "22nd Tirthankar Shri Neminath Bhagwan"]
+        },
+        a: 0,
+        e: {
+          gu: "પૌષ વદી દશમી ૨૩મા તીર્થંકર શ્રી પાર્શ્વનાથ ભગવાનનું જન્મ કલ્યાણક છે અને બીજા જ દિવસે (પૌષ વદી એકાદશી) તેમનું દીક્ષા કલ્યાણક થયું હતું.",
+          hi: "पौष वदी दशमी २३वें तीर्थंकर श्री पार्श्वनाथ भगवान का जन्म कल्याणक है और अगले ही दिन एकादशी को उनका दीक्षा कल्याणक हुआ था।",
+          en: "Paush Vadi Dashami is the Janma Kalyanak of the 23rd Tirthankar Shri Parshvanath, followed immediately by his Diksha Kalyanak on Paush Vadi Ekadashi."
+        }
+      },
+      {
+        q: {
+          gu: "ભગવાન મહાવીર સ્વામીએ પૌષ દશમીની આ પાવન કથા કયા નગરના પૂર્ણભદ્ર ચૈત્યમાં કહી હતી?",
+          hi: "भगवान महावीर स्वामी ने पौष दशमी की यह पावन कथा किस नगर के पूर्णभद्र चैत्य में सुनाई थी?",
+          en: "In which city's Purnabhadra Chaitya did Bhagwan Mahavir Swami narrate this Paush Dashami story?"
+        },
+        o: {
+          gu: ["ચંપા નગરી", "વારણાસી નગરી", "સૌરીપુર નગરી", "અયોધ્યા નગરી"],
+          hi: ["चंपा नगरी", "वाराणसी नगरी", "सौरीपुर नगरी", "अयोध्या नगरी"],
+          en: ["Champa Nagari", "Varanasi Nagari", "Sauripur Nagari", "Ayodhya Nagari"]
+        },
+        a: 0,
+        e: {
+          gu: "મગધના સમ્રાટ રાજા શ્રેણિક અને ગૌતમ સ્વામીની ઉપસ્થિતિમાં ચંપા નગરીના પૂર્ણભદ્ર ચૈત્યમાં ભગવાન મહાવીરે આ દેશના આપી હતી.",
+          hi: "मगध के सम्राट राजा श्रेणिक और गौतम स्वामी की उपस्थिति में चंपा नगरी के पूर्णभद्र चैत्य में भगवान महावीर ने यह देशना दी थी।",
+          en: "Bhagwan Mahavir delivered this sermon at Purnabhadra Chaitya in Champa Nagari in the presence of King Shrenik and Gautam Swami."
+        }
+      },
+      {
+        q: {
+          gu: "પ્રભુ મહાવીરના આગમનના શુભ સમાચાર આપનાર વનપાલને રાજા શ્રેણિકે ભક્તિભાવથી શું ભેટ આપ્યું હતું?",
+          hi: "प्रभु महावीर के आगमन का शुभ समाचार देने वाले वनपाल को राजा श्रेणिक ने भक्तिभाव से क्या भेंट किया?",
+          en: "What did King Shrenik joyfully gift the park-keeper who announced Bhagwan Mahavir's arrival?"
+        },
+        o: {
+          gu: ["રાજમુકુટ સિવાય શરીરના બધા બહુમૂલ્ય આભૂષણો", "માત્ર એક સોનામહોર", "એક હાથી અને ઘોડો", "પોતાનું અડધું રાજ્ય"],
+          hi: ["राजमुकुट को छोड़कर शरीर के सारे बहुमूल्य आभूषण", "केवल एक स्वर्ण मुद्रा", "एक हाथी और घोड़ा", "अपना आधा राज्य"],
+          en: ["All his precious ornaments except his royal crown", "Only a single gold coin", "An elephant and a horse", "Half of his kingdom"]
+        },
+        a: 0,
+        e: {
+          gu: "રાજા શ્રેણિકનો જિનભક્તિનો ભાવ એટલો અદ્ભુત હતો કે તેમણે રાજમુકુટ સિવાય પોતાના બધા આભૂષણો ઉતારીને વનપાલને આપી દીધા.",
+          hi: "राजा श्रेणिक का जिनभक्ति भाव इतना अद्भुत था कि उन्होंने राजमुकुट छोड़कर अपने सारे आभूषण उतारकर वनपाल को भेंट कर दिए।",
+          en: "Filled with deep devotion, King Shrenik removed all his precious ornaments except his crown and gifted them to the servant."
+        }
+      },
+      {
+        q: {
+          gu: "ભગવાન મહાવીર સ્વામીના મતે પૂર્વધારી (મહાજ્ઞાની) જીવો પણ કયા એક દોષને કારણે નિગોદમાં ચાલ્યા ગયા?",
+          hi: "भगवान महावीर स्वामी के अनुसार पूर्वधारी (महाज्ञानी) जीव भी किस एक दोष के कारण निगोद में चले गए?",
+          en: "According to Bhagwan Mahavir, which single flaw caused even great scriptural scholars (Purvadharis) to fall into Nigod?"
+        },
+        o: {
+          gu: ["પ્રમાદ (આળસ અને આધ્યાત્મિક બેદરકારી)", "ધનનો અભાવ", "વિદ્યાની ઓછપ", "વૃદ્ધાવસ્થા"],
+          hi: ["प्रमाद (आलस्य और आध्यात्मिक लापरवाही)", "धन का अभाव", "विद्या की कमी", "वृद्धावस्था"],
+          en: ["Pramad (laziness and spiritual negligence)", "Lack of wealth", "Lack of education", "Old age"]
+        },
+        a: 0,
+        e: {
+          gu: "ભગવાને માત્ર એક જ શબ્દમાં ઉત્તર આપ્યો—'પ્રમાદ'. શુભ પ્રવૃત્તિ કે સ્વાધ્યાય વિના આળસમાં વીતતી એક ક્ષણ પણ જીવને નીચે પાડી શકે છે.",
+          hi: "भगवान ने केवल एक शब्द में उत्तर दिया—'प्रमाद'। शुभ प्रवृत्ति और स्वाध्याय के बिना आलस्य में बीता समय बड़े ज्ञानी को भी गिरा देता है।",
+          en: "Bhagwan answered in one word: 'Pramad'. Even moments lost in spiritual carelessness gradually pull a soul downward."
+        }
+      },
+      {
+        q: {
+          gu: "સુરદત્ત શ્રેષ્ઠી અને તેમની ધર્મપત્ની શીલવતી કયા વૈભવશાળી નગરમાં રહેતા હતા?",
+          hi: "सुरदत्त श्रेष्ठी और उनकी धर्मपत्नी शीलवती किस वैभवशाली नगर में रहते थे?",
+          en: "In which prosperous city did Suradatta Shreshthi and his wife Sheelvati live?"
+        },
+        o: {
+          gu: ["સુરેન્દ્રપુર (રાજા નરસિંહનું નગર)", "મગધપુર", "પોતનપુર", "હસ્તિનાપુર"],
+          hi: ["सुरेंद्रपुर (राजा नरसिंह का नगर)", "मगधपुर", "पोतनपुर", "हस्तिनापुर"],
+          en: ["Surendrapur (ruled by King Narsinh)", "Magadhpur", "Potanpur", "Hastinapur"]
+        },
+        a: 0,
+        e: {
+          gu: "જંબુદ્વીપના ભરતક્ષેત્રમાં આવેલા સુરેન્દ્રપુર નગરમાં રાજા નરસિંહ અને રાણી ગુણસુંદરીનું રાજ્ય હતું, જ્યાં સુરદત્ત શ્રેષ્ઠી રહેતા હતા.",
+          hi: "जंबूद्वीप के भरत क्षेत्र में सुरेंद्रपुर नगर में राजा नरसिंह और रानी गुणसुंदरी का राज्य था, जहां सुरदत्त श्रेष्ठी रहते थे।",
+          en: "Suradatta Shreshthi lived in Surendrapur in Bharat Kshetra, ruled by the just King Narsinh and Queen Gunsundari."
+        }
+      },
+      {
+        q: {
+          gu: "સુરદત્ત શ્રેષ્ઠી રત્નદ્વીપ વેપાર માટે કેટલા જહાજો લઈને નીકળ્યા હતા અને ઘરેથી કેટલી સોનામહોર ગાયબ થઈ હતી?",
+          hi: "सुरदत्त श्रेष्ठी रत्नद्वीप व्यापार के लिए कितने जहाज लेकर निकले थे और घर से कितनी स्वर्ण मुद्राएं गायब हुई थीं?",
+          en: "How many ships did Suradatta take to Ratnadweep, and how many gold coins vanished from his home vault?"
+        },
+        o: {
+          gu: ["૫૨૫ જહાજો અને ૧૧ કરોડ સોનામહોર", "૧૦૦ જહાજો અને ૧ કરોડ સોનામહોર", "૫૦૦ જહાજો અને ૫ કરોડ સોનામહોર", "૨૫૦ જહાજો અને ૨૧ કરોડ સોનામહોર"],
+          hi: ["५२५ जहाज और ११ करोड़ स्वर्ण मुद्राएं", "१०० जहाज और १ करोड़ स्वर्ण मुद्राएं", "५०० जहाज और ५ करोड़ स्वर्ण मुद्राएं", "२५० जहाज और २१ करोड़ स्वर्ण मुद्राएं"],
+          en: ["525 ships and 11 crore gold coins", "100 ships and 1 crore gold coins", "500 ships and 5 crore gold coins", "250 ships and 21 crore gold coins"]
+        },
+        a: 0,
+        e: {
+          gu: "તોફાનમાં તેમના ૫૨૫ જહાજો કાલકૂટ દ્વીપ પર અટવાયા, ૫૦૦ ગાડાં લૂંટાયા અને ઘરના ગુપ્ત ભંડારમાંથી ૧૧ કરોડ સોનામહોર અદ્રશ્ય થઈ ગઈ.",
+          hi: "तूफान में उनके ५२५ जहाज कालकूट द्वीप पर अटक गए, ५०० गाड़ियां लुट गईं और घर के गुप्त भंडार से ११ करोड़ स्वर्ण मुद्राएं गायब हो गईं।",
+          en: "A fierce storm stranded his 525 ships at Kalkut Dweep, dacoits looted 500 carts, and 11 crore gold coins vanished from his secret vault."
+        }
+      },
+      {
+        q: {
+          gu: "સુરદત્ત શ્રેષ્ઠીને સમ્યક્ દર્શન અને પૌષ દશમી વ્રતની વિધિ કયા આચાર્ય ભગવંતે આપી?",
+          hi: "सुरदत्त श्रेष्ठी को सम्यक दर्शन और पौष दशमी व्रत की विधि किस आचार्य भगवंत ने प्रदान की?",
+          en: "Which Acharya bestowed Samyak Darshan and the Paush Dashami vrat vidhi upon Suradatta?"
+        },
+        o: {
+          gu: ["આચાર્ય શ્રી જયઘોષસૂરિજી", "આચાર્ય શ્રી હેમચંદ્રસૂરિજી", "આચાર્ય શ્રી ભદ્રબાહુ સ્વામી", "આચાર્ય શ્રી સ્થૂલિભદ્રજી"],
+          hi: ["आचार्य श्री जयघोष सूरी जी", "आचार्य श्री हेमचंद्र सूरी जी", "आचार्य श्री भद्रबाहु स्वामी", "आचार्य श्री स्थूलिभद्र जी"],
+          en: ["Acharya Shri Jayghosh Suriji", "Acharya Shri Hemchandra Suriji", "Acharya Shri Bhadrabahu Swami", "Acharya Shri Sthulibhadraji"]
+        },
+        a: 0,
+        e: {
+          gu: "સુરેન્દ્રપુરના ઉપવનમાં પધારેલા આચાર્ય શ્રી જયઘોષસૂરિજીના ઉપદેશથી સુરદત્તનું મિથ્યાત્વ તૂટ્યું અને તેમને પૌષ દશમીનું વ્રત મળ્યું.",
+          hi: "सुरेंद्रपुर के उपवन में पधारे आचार्य श्री जयघोष सूरी जी के उपदेश से सुरदत्त का मिथ्यात्व टूटा और उन्हें पौष दशमी व्रत प्राप्त हुआ।",
+          en: "Listening to Acharya Shri Jayghosh Suri in Surendrapur's garden shattered Suradatta's Mithyatva and introduced him to the Paush Dashami vrat."
+        }
+      },
+      {
+        q: {
+          gu: "આચાર્ય જયઘોષસૂરિજીએ જીવનું સાચું લક્ષણ શું જણાવ્યું?",
+          hi: "आचार्य जयघोष सूरी जी ने जीव का सच्चा लक्षण क्या बताया?",
+          en: "What did Acharya Jayghosh Suri define as the true characteristic (Lakshana) of a Jiva (soul)?"
+        },
+        o: {
+          gu: ["જ્ઞાન અને ઉપયોગ", "ધન અને યશ", "બળ અને સૌંદર્ય", "સત્તા અને પરિવાર"],
+          hi: ["ज्ञान और उपयोग", "धन और यश", "बल और सौंदर्य", "सत्ता और परिवार"],
+          en: ["Gyan and Upayog (Knowledge and Consciousness)", "Wealth and Fame", "Strength and Beauty", "Power and Family"]
+        },
+        a: 0,
+        e: {
+          gu: "આચાર્યશ્રીએ સમજાવ્યું કે જ્ઞાન અને ઉપયોગ જ જીવનું સાચું લક્ષણ છે; ધર્મ વિના મનુષ્ય જીવન પણ તિર્યંચ સમાન છે.",
+          hi: "आचार्य श्री ने समझाया कि ज्ञान और उपयोग ही जीव का सच्चा लक्षण है; धर्म के बिना मनुष्य जीवन भी तिर्यंच के समान है।",
+          en: "Acharya taught that knowledge and conscious awareness (Gyan & Upayog) are the true marks of a soul; without Dharma, human life resembles animal existence."
+        }
+      },
+      {
+        q: {
+          gu: "સુરદત્ત શ્રેષ્ઠીએ કેટલા સમય સુધી અખંડ નિષ્ઠાથી પૌષ દશમીની આરાધના કરી?",
+          hi: "सुरदत्त श्रेष्ठी ने कितने समय तक अखंड निष्ठा से पौष दशमी की आराधना की?",
+          en: "For how long did Suradatta Shreshthi practice the Paush Dashami vrat without a single break?"
+        },
+        o: {
+          gu: ["૧૦ વર્ષ અને ૧૦ મહિના", "૧ વર્ષ અને ૧ મહિનો", "૫ વર્ષ અને ૫ મહિના", "૨૧ દિવસ"],
+          hi: ["१० वर्ष और १० महीने", "१ वर्ष और १ महीना", "५ वर्ष और ५ महीने", "२१ दिन"],
+          en: ["10 years and 10 months", "1 year and 1 month", "5 years and 5 months", "21 days"]
+        },
+        a: 0,
+        e: {
+          gu: "સુરદત્તે એક પણ ચૂક વિના પૂરા ૧૦ વર્ષ અને ૧૦ મહિના સુધી પૌષ દશમી તપ અને ૨,૦૦૦ વાર શ્રી પાર્શ્વનાથ મંત્રજાપ કર્યો.",
+          hi: "सुरदत्त ने बिना किसी चूक के पूरे १० वर्ष और १० महीने तक पौष दशमी तप और २,००० बार श्री पार्श्वनाथ मंत्रजाप किया।",
+          en: "Suradatta observed the vrat faithfully for 10 years and 10 months, chanting Shri Parshvanath's mantra 2,000 times during the three days."
+        }
+      },
+      {
+        q: {
+          gu: "કથા મુજબ પૌષ વદી નવમી અને દશમીના એકાસણામાં ક્રમશઃ કયા આહારનું વિધાન દર્શાવ્યું છે?",
+          hi: "कथा के अनुसार पौष वदी नवमी और दशमी के एकासने में क्रमशः किस आहार का विधान बताया गया है?",
+          en: "In the story's vidhi, what foods were prescribed for Ekasana on Paush Vadi Navami and Dashami respectively?"
+        },
+        o: {
+          gu: ["નવમીએ સાકરનું ઉકાળેલું પાણી અને દશમીએ ખીર", "બંને દિવસે માત્ર ફળો", "નવમીએ દૂધ અને દશમીએ મિઠાઈ", "ત્રણેય દિવસે સંપૂર્ણ ભોજન"],
+          hi: ["नवमी को शक्कर का उबला पानी और दशमी को खीर", "दोनों दिन केवल फल", "नवमी को दूध और दशमी को मिठाई", "तीनों दिन संपूर्ण भोजन"],
+          en: ["Boiled sugar water on Navami and Kheer on Dashami", "Only fruits on both days", "Milk on Navami and sweets on Dashami", "Full meals on all three days"]
+        },
+        a: 0,
+        e: {
+          gu: "નવમીએ સાકરના ઉકાળેલા પાણી સાથે ઠામ ચૌવિહાર એકાસણું, દશમીએ ખીર સાથે ઠામ ચૌવિહાર એકાસણું અને એકાદશીએ સંપૂર્ણ ભોજન સાથે તિવિહાર એકાસણું (અથવા અઠ્ઠમ તપ).",
+          hi: "नवमी को शक्कर के उबले पानी से ठाम चौविहार एकासना, दशमी को खीर से ठाम चौविहार एकासना और एकादशी को संपूर्ण भोजन से तिविहार एकासना बताया गया है।",
+          en: "Navami with boiled sugar water (Chauvihar Ekasana), Dashami with Kheer (Chauvihar Ekasana), and Ekadashi with a full meal (Tivihar Ekasana), or 3-day Attham Tap."
+        }
+      },
+      {
+        q: {
+          gu: "ખોવાયેલું ધન પાછું મળ્યા પછી સુરદત્ત શ્રેષ્ઠીએ કયા આચાર્યશ્રી પાસે ભગવતી દીક્ષા ગ્રહણ કરી?",
+          hi: "खोया हुआ धन वापस मिलने के बाद सुरदत्त श्रेष्ठी ने किस आचार्य श्री के पास भगवती दीक्षा ग्रहण की?",
+          en: "After regaining his wealth, under which Acharya did Suradatta Shreshthi take Bhagavati Diksha?"
+        },
+        o: {
+          gu: ["આચાર્ય શ્રી સુખેન્દ્રસૂરીશ્વરજી", "આચાર્ય શ્રી જયઘોષસૂરિજી", "આચાર્ય શ્રી કલિકાલસર્વજ્ઞ", "આચાર્ય શ્રી વિજયસૂરિજી"],
+          hi: ["आचार्य श्री सुखेंद्र सूरीश्वर जी", "आचार्य श्री जयघोष सूरी जी", "आचार्य श्री कलिकाल सर्वज्ञ", "आचार्य श्री विजय सूरी जी"],
+          en: ["Acharya Shri Sukhendra Surishwarji", "Acharya Shri Jayghosh Suriji", "Acharya Shri Kalikal Sarvagya", "Acharya Shri Vijay Suriji"]
+        },
+        a: 0,
+        e: {
+          gu: "આચાર્ય શ્રી સુખેન્દ્રસૂરિજીની ગંભીર દેશના સાંભળી સુરદત્તને વૈરાગ્ય જાગ્યો અને પુત્રને ઉદ્યાપનની જવાબદારી સોંપી દીક્ષા લીધી.",
+          hi: "आचार्य श्री सुखेंद्र सूरी जी की देशना सुनकर सुरदत्त को वैराग्य जागा और पुत्र को उद्यापन का दायित्व सौंपकर दीक्षा ले ली।",
+          en: "Hearing Acharya Sukhendra Suri's discourse awakened deep detachment in Suradatta; he entrusted Udyapan to his son and took Diksha."
+        }
+      },
+      {
+        q: {
+          gu: "સુરદત્ત શ્રેષ્ઠીનો આત્મા પ્રાણત દેવલોકથી ચ્યવીને મહાવિદેહ ક્ષેત્રમાં કયા રાજકુમાર રૂપે જન્મ્યો?",
+          hi: "सुरदत्त श्रेष्ठी की आत्मा प्राणत देवलोक से च्यवकर महाविदेह क्षेत्र में किस राजकुमार के रूप में जन्मी?",
+          en: "After Pranat Devlok, as which prince in Mahavideh Kshetra was Suradatta's soul reborn?"
+        },
+        o: {
+          gu: ["રાજકુમાર જયસેન", "રાજકુમાર સુવર્ણબાહુ", "રાજકુમાર કિરણવેગ", "રાજકુમાર અભયકુમાર"],
+          hi: ["राजकुमार जयसेन", "राजकुमार सुवर्णबाहु", "राजकुमार किरणवेग", "राजकुमार अभयकुमार"],
+          en: ["Prince Jaysen", "Prince Suvarnabahu", "Prince Kiranveg", "Prince Abhaykumar"]
+        },
+        a: 0,
+        e: {
+          gu: "મહાવિદેહ ક્ષેત્રની મંગલાવતી નગરીમાં રાજા સિંહસેન અને રાણી ગુણસુંદરીના પુત્ર રાજકુમાર જયસેન તરીકે તેમનો જન્મ થયો.",
+          hi: "महाविदेह क्षेत्र की मंगलावती नगरी में राजा सिंहसेन और रानी गुणसुंदरी के पुत्र राजकुमार जयसेन के रूप में उनका जन्म हुआ।",
+          en: "He was reborn as Prince Jaysen to King Sinhsen and Queen Gunsundari in Manglavati Nagari of Mahavideh Kshetra."
+        }
+      },
+      {
+        q: {
+          gu: "મુનિ જયસેન જંગલમાં કાયોત્સર્ગ ધ્યાનમાં ઊભા હતા ત્યારે તેમની પરીક્ષા કોણે લીધી?",
+          hi: "मुनि जयसेन जंगल में कायोत्सर्ग ध्यान में खड़े थे तब उनकी परीक्षा किसने ली?",
+          en: "Who tested Muni Jaysen with terrifying illusions while he stood in Kayotsarga meditation in the forest?"
+        },
+        o: {
+          gu: ["એક વન દેવતાએ (વીંછી, સિંહ, હાથી, વાઘની માયા રચીને)", "જંગલના ડાકુઓએ", "પડોશી રાજાના સૈનિકોએ", "એક વેપારીએ"],
+          hi: ["एक वन देवता ने (बिच्छू, सिंह, हाथी, व्याघ्र की माया रचकर)", "जंगल के डाकुओं ने", "पड़ोसी राजा के सैनिकों ने", "एक व्यापारी ने"],
+          en: ["A forest deity (creating illusions of scorpions, lion, elephant & tiger)", "Forest bandits", "Neighboring king's soldiers", "A traveling merchant"]
+        },
+        a: 0,
+        e: {
+          gu: "વન દેવતાના ભયાનક ઉપસર્ગો છતાં મુનિ જયસેન મેરુ પર્વતની જેમ અચળ રહ્યા, શુક્લ ધ્યાનથી કેવળજ્ઞાન પામ્યા અને દેવતાએ પણ સમ્યક્ત્વ મેળવ્યું.",
+          hi: "वन देवता के भयानक उपसर्गों के बावजूद मुनि जयसेन मेरु पर्वत की तरह अचल रहे, शुक्ल ध्यान से केवलज्ञान पाया और देव ने भी सम्यकत्व प्राप्त किया।",
+          en: "Muni Jaysen remained unshakable like Mount Meru during the deity's trials, attained Kevalgyan via Shukla Dhyan, and inspired the deity to embrace right faith."
+        }
+      },
+      {
+        q: {
+          gu: "સાધ્વી શીલવતી પર એક મિથ્યા દેવે કેટલા દિવસ સુધી સતત ભયાનક ઉપસર્ગ કર્યો હતો?",
+          hi: "साध्वी शीलवती पर एक मिथ्या देव ने कितने दिनों तक लगातार भयानक उपसर्ग किया था?",
+          en: "For how many continuous days did a Mithya Dev inflict severe upasarga upon Sadhvi Sheelvati?"
+        },
+        o: {
+          gu: ["૨૧ દિવસ સુધી", "૭ દિવસ સુધી", "૩ દિવસ સુધી", "૧૦ દિવસ સુધી"],
+          hi: ["२१ दिनों तक", "७ दिनों तक", "३ दिनों तक", "१० दिनों तक"],
+          en: ["21 continuous days", "7 days", "3 days", "10 days"]
+        },
+        a: 0,
+        e: {
+          gu: "પૂરા ૨૧ દિવસ સુધી ઉપસર્ગ સહન કરીને પણ સાધ્વી શીલવતી લેશમાત્ર વિચલિત ન થયાં અને અંતે કેવળજ્ઞાન પામી સિદ્ધશિલાએ બિરાજ્યા.",
+          hi: "पूरे २१ दिनों तक उपसर्ग सहकर भी साध्वी शीलवती तनिक भी विचलित नहीं हुईं और अंततः केवलज्ञान पाकर मोक्ष पद को प्राप्त हुईं।",
+          en: "Enduring 21 straight days of torment without wavering, Sadhvi Sheelvati attained Kevalgyan and eternal liberation."
+        }
+      },
+      {
+        q: {
+          gu: "ભગવાન મહાવીર સ્વામીએ જિનાલયના કયા દ્રવ્યની ચોરી કે દુરુપયોગ સામે ગંભીર ચેતવણી આપી છે?",
+          hi: "भगवान महावीर स्वामी ने जिनालय के किस द्रव्य की चोरी या दुरुपयोग के प्रति गंभीर चेतावनी दी है?",
+          en: "Misuse or theft of which sacred temple property did Bhagwan Mahavir strictly warn against?"
+        },
+        o: {
+          gu: ["દેવ દ્રવ્ય (ભગવાનને અર્પણ કરેલું ધન, ફળ, અનાજ)", "માત્ર પુસ્તકો", "માત્ર ફૂલોની માળા", "નગરના કરવેરા"],
+          hi: ["देव द्रव्य (भगवान को अर्पित धन, फल, अनाज)", "केवल पुस्तकें", "केवल फूलों की माला", "नगर के कर"],
+          en: ["Dev Dravya (money, fruits, grains offered to the temple/Bhagwan)", "Only books", "Only flower garlands", "City taxes"]
+        },
+        a: 0,
+        e: {
+          gu: "જિનાલયમાં ભગવાનને અર્પણ કરાયેલા દેવ દ્રવ્યની પવિત્રતા અને મર્યાદા જાળવવી એ દરેક શ્રાવકનું પરમ કર્તવ્ય છે.",
+          hi: "जिनालय में भगवान को अर्पित देव द्रव्य की पूर्ण पवित्रता और मर्यादा का पालन करना हर श्रावक का परम कर्तव्य है।",
+          en: "Maintaining the utmost purity and proper use of Dev Dravya offered at a Jinalaya is a vital duty of every devotee."
+        }
+      },
+      {
+        q: {
+          gu: "કોઈ વ્યક્તિ પાસે અપાર ધન-સંપત્તિ હોવા છતાં તે અંદરથી દુઃખી અને અશાંત છે—સુરદત્તની કથા મુજબ તેનું મુખ્ય કારણ શું હોઈ શકે?",
+          hi: "किसी व्यक्ति के पास अपार धन-संपत्ति होने के बावजूद वह भीतर से दुखी और अशांत है—सुरदत्त की कथा के अनुसार इसका मुख्य कारण क्या हो सकता है?",
+          en: "Someone owns immense wealth yet feels deeply restless inside—according to Suradatta's story, what is the root cause?"
+        },
+        o: {
+          gu: ["સમ્યક્ દર્શન અને સાચા આધ્યાત્મિક જીવનમૂલ્યોનો અભાવ", "વધુ પૈસાની અછત", "પૂરતા મનોરંજનનો અભાવ", "વિદેશ પ્રવાસ ન કરવો"],
+          hi: ["सम्यक दर्शन और सच्चे आध्यात्मिक जीवनमूल्यों का अभाव", "और अधिक पैसों की कमी", "मनोरंजन की कमी", "विदेश यात्रा न करना"],
+          en: ["Lack of Samyak Darshan (right perspective) and true spiritual values", "Not having enough money yet", "Lack of entertainment", "Not traveling abroad"]
+        },
+        a: 0,
+        e: {
+          gu: "આત્માની ઊંચાઈ ધનથી નહીં પણ ધર્મ અને સમ્યક્ દ્રષ્ટિથી મપાય છે. બાહ્ય વૈભવ હોવા છતાં સાચી સમજ વિના આંતરિક શાંતિ મળતી નથી.",
+          hi: "आत्मा की ऊंचाई धन से नहीं बल्कि धर्म और सम्यक दृष्टि से मापी जाती है। बाहरी वैभव के बावजूद सही समझ के बिना आंतरिक शांति नहीं मिलती।",
+          en: "A soul's greatness is measured by Dharma and right understanding, not wealth. External riches cannot grant peace without inner clarity."
+        }
+      },
+      {
+        q: {
+          gu: "વ્યવસાયમાં અચાનક મોટું નુકસાન થાય ત્યારે સુરદત્ત શ્રેષ્ઠીના જીવનમાંથી કયો સકારાત્મક અભિગમ શીખવા મળે છે?",
+          hi: "व्यापार में अचानक बड़ा नुकसान हो जाए, तो सुरदत्त श्रेष्ठी के जीवन से कौन सा सकारात्मक दृष्टिकोण सीखने को मिलता है?",
+          en: "If a business suffers a sudden heavy loss, what positive mindset does Suradatta's life teach us?"
+        },
+        o: {
+          gu: ["હિંમત ન હારવી અને સંકટને આત્મ-જાગૃતિ તથા સુગુરુના શરણે જવાનો અવસર બનાવવો", "બીજાને દોષ આપીને જીવનથી નિરાશ થઈ જવું", "ખોટા અને અનીતિના રસ્તે પૈસા કમાવા", "ધર્મ અને સચ્ચાઈ પરથી વિશ્વાસ ગુમાવી દેવો"],
+          hi: ["हिम्मत न हारें और संकट को आत्म-जागृति व सुगुरु से जुड़ने का अवसर बनाएं", "दूसरों को दोष देकर निराश हो जाएं", "गलत व अनीति के रास्ते पैसे कमाएं", "धर्म और सच्चाई से विश्वास खो दें"],
+          en: ["Stay courageous and turn the crisis into an opportunity for inner awakening and wise guidance", "Blame others and fall into despair", "Adopt dishonest shortcuts to recover money", "Lose faith in truth and ethics"]
+        },
+        a: 0,
+        e: {
+          gu: "જ્યારે રાત સૌથી ગાઢ હોય ત્યારે સવાર સૌથી નજીક હોય છે. સંકટે જ સુરદત્તને આચાર્ય જયઘોષસૂરિ સુધી પહોંચાડ્યા અને તેમનું જીવન બદલાયું.",
+          hi: "जब रात सबसे घनी होती है तभी भोर सबसे करीब होती है। संकट ने ही सुरदत्त को सुगुरु के चरणों तक पहुंचाया और उनका जीवन बदल दिया।",
+          en: "Dawn is closest in the darkest hour. It was the crisis that led Suradatta to a true Guru and transformed his destiny."
+        }
+      },
+      {
+        q: {
+          gu: "રોજિંદા જીવનમાં 'પ્રમાદ' (આળસ અને બેદરકારી)નું સૌથી સાચું ઉદાહરણ કયું છે?",
+          hi: "दैनिक जीवन में 'प्रमाद' (आलस्य और लापरवाही) का सबसे सटीक उदाहरण कौन सा है?",
+          en: "Which of these is the clearest everyday example of 'Pramad' (spiritual negligence)?"
+        },
+        o: {
+          gu: ["સાચી વાત જાણવા છતાં આળસમાં સમય વેડફવો અને સ્વાધ્યાય-શુભ કાર્યો ટાળવા", "કામ પછી થોડો સમય શરીરને આરામ આપવો", "વડીલોની સેવા કરવી", "સમયસર પોતાનું કર્તવ્ય પૂરું કરવું"],
+          hi: ["सही बात जानने के बावजूद आलस्य में समय गंवाना और स्वाध्याय-शुभ कार्य टालना", "काम के बाद शरीर को थोड़ा विश्राम देना", "बड़ों की सेवा करना", "समय पर कर्तव्य पूरा करना"],
+          en: ["Knowing what is right yet wasting time in laziness and postponing self-study or good deeds", "Taking healthy rest after work", "Serving elders", "Finishing duties on time"]
+        },
+        a: 0,
+        e: {
+          gu: "જ્ઞાન હોવા છતાં આળસમાં સારાં કાર્યો ટાળવા એ જ પ્રમાદ છે; જ્યારે અપ્રમાદ એટલે દરેક ક્ષણે શુભ ભાવ અને સજાગતા જાળવવી.",
+          hi: "ज्ञान होने के बावजूद आलस्य में शुभ कार्य टालना ही प्रमाद है; जबकि अप्रमाद का अर्थ है हर पल शुभ भाव में सजग रहना।",
+          en: "Knowing what uplifts us yet postponing it out of laziness is Pramad; daily alertness in good thoughts and actions is Apramad."
+        }
+      },
+      {
+        q: {
+          gu: "આજના ઝડપી યુગમાં આપણે દરેક વસ્તુનું પરિણામ તરત જ ઈચ્છીએ છીએ. ૧૦ વર્ષ ૧૦ માસના તપમાંથી કયો જીવન-બોધ મળે છે?",
+          hi: "आज के तेज़ युग में हम हर चीज़ का परिणाम तुरंत चाहते हैं। १० वर्ष १० मास के तप से कौन सा जीवन-बोध मिलता है?",
+          en: "In today's instant-results era, what vital life lesson comes from Suradatta's 10 years & 10 months of Tap?"
+        },
+        o: {
+          gu: ["મોટાં પરિવર્તનો અને ભારે કર્મો કાપવા માટે અતૂટ શ્રદ્ધા, ધૈર્ય અને નિરંતરતા જરૂરી છે", "જો એક અઠવાડિયામાં ફળ ન મળે તો પ્રયત્ન છોડી દેવો જોઈએ", "ધૈર્ય રાખવાથી સમય બગડે છે", "માત્ર ભાગ્યથી જ બધું મળી જાય છે"],
+          hi: ["बड़े परिवर्तन और भारी कर्म काटने के लिए अटूट श्रद्धा, धैर्य और निरंतरता आवश्यक है", "एक सप्ताह में फल न मिले तो प्रयास छोड़ देना चाहिए", "धैर्य रखने से समय व्यर्थ होता है", "केवल भाग्य से ही सब मिल जाता है"],
+          en: ["Deep transformation and clearing heavy karma require unwavering faith, patience, and consistency", "Quit if results don't appear in a week", "Patience wastes time", "Only luck matters without effort"]
+        },
+        a: 0,
+        e: {
+          gu: "કર્મોની ભારે પડ એક દિવસમાં નથી તૂટતી; નિરંતર સાધના અને ધૈર્યથી પ્રતિકૂળ પવન પણ અનુકૂળ બની જાય છે.",
+          hi: "कर्मों की भारी परतें एक दिन में नहीं कटतीं; निरंतर साधना और धैर्य से प्रतिकूल हवाएं भी अनुकूल हो जाती हैं।",
+          en: "Heavy layers of karma or habit don't dissolve overnight; steady discipline and patience eventually turn unfavorable winds favorable."
+        }
+      },
+      {
+        q: {
+          gu: "કોઈ સાધક શરૂઆતમાં સાંસારિક સુખ કે સમસ્યાના ઉકેલ માટે ભક્તિ શરૂ કરે અને ધીમે ધીમે આત્મકલ્યાણ તરફ વળે—આને કયા સૂત્ર તરીકે ઓળખવામાં આવે છે?",
+          hi: "कोई साधक शुरुआत में सांसारिक सुख के लिए भक्ति शुरू करे और धीरे-धीरे आत्मकल्याण की ओर मुड़ जाए—इसे किस सूत्र के रूप में जाना जाता है?",
+          en: "Starting devotion for a worldly need and gradually elevating it toward inner liberation reflects which sutra?"
+        },
+        o: {
+          gu: ["લૌકિકથી લોકોત્તર તરફની છલાંગ", "સંપૂર્ણ ભૌતિકવાદ", "આળસનો માર્ગ", "અહંકારનો વધારો"],
+          hi: ["लौकिक से लोकोत्तर की ओर छलांग", "संपूर्ण भौतिकवाद", "आलस्य का मार्ग", "अहंकार की वृद्धि"],
+          en: ["The leap from Laukik (worldly) to Lokottar (transcendental)", "Pure materialism", "The path of laziness", "Growth of ego"]
+        },
+        a: 0,
+        e: {
+          gu: "સુરદત્તે વ્રત ખોવાયેલા ધન માટે શરૂ કર્યું હતું, પણ જિનધર્મના પારસમણિ સ્પર્શે તેમની ઇચ્છાને મોક્ષમાર્ગ તરફ રૂપાંતરિત કરી દીધી.",
+          hi: "सुरदत्त ने व्रत खोए धन के लिए शुरू किया था, पर जिनधर्म के पारसमणि स्पर्श ने उनकी इच्छा को मोक्षमार्ग में बदल दिया।",
+          en: "Suradatta began the vrat to recover lost wealth, yet true Dharma acted like a philosopher's stone and transformed his goal into liberation."
+        }
+      },
+      {
+        q: {
+          gu: "જો કોઈ વ્યક્તિ ધાર્મિક સ્થાન કે સામાજિક સંસ્થાના ફંડનો અંગત સ્વાર્થ માટે ઉપયોગ કરે, તો તે કથાની કઈ શીખનો ભંગ કરે છે?",
+          hi: "यदि कोई व्यक्ति धार्मिक स्थान या संस्था के धन का निजी स्वार्थ में उपयोग करे, तो वह कथा की किस सीख का उल्लंघन करता है?",
+          en: "If someone uses temple or charity funds for personal gain, which teaching of the discourse are they violating?"
+        },
+        o: {
+          gu: ["દેવ દ્રવ્ય અને અમાનતની પવિત્રતા જાળવવી", "વ્યાપારિક કુશળતા", "સમયનું આયોજન", "આતિથ્ય સત્કાર"],
+          hi: ["देव द्रव्य और अमानत की पवित्रता बनाए रखना", "व्यापारिक कुशलता", "समय प्रबंधन", "आतिथ्य सत्कार"],
+          en: ["Protecting the sanctity of Dev Dravya and public trust", "Business marketing", "Time management", "Hospitality"]
+        },
+        a: 0,
+        e: {
+          gu: "દેવ દ્રવ્ય કે પરમાર્થના ધનની એક પાઈનો પણ દુરુપયોગ ભારે કર્મબંધ લાવે છે; પ્રામાણિકતા અને પવિત્રતા અનિવાર્ય છે.",
+          hi: "देव द्रव्य या परमार्थ के धन का जरा भी दुरुपयोग भारी कर्मबंध लाता है; ईमानदारी और पवित्रता अनिवार्य है।",
+          en: "Even slight misuse of sacred or charitable funds binds heavy negative karma; integrity and transparency are essential."
+        }
+      },
+      {
+        q: {
+          gu: "સફળતા મળ્યા પછી અહંકાર ન કરવો અને નિષ્ફળતા કે ટીકા સમયે ક્રોધ ન કરવો—આ ગુણને શું કહેવાય?",
+          hi: "सफलता मिलने पर अहंकार न करना और विफलता या आलोचना में क्रोध न करना—इस गुण को क्या कहते हैं?",
+          en: "Staying humble in success and calm without anger during criticism or failure—what is this quality called?"
+        },
+        o: {
+          gu: ["અચળ સમતા (સમભાવ)", "કાયરતા", "લાગણીશૂન્યતા", "ઉદાસીનતા"],
+          hi: ["अचल समता (समभाव)", "कायरता", "संवेदनहीनता", "उदासीनता"],
+          en: ["Unshakable Equanimity (Samta)", "Cowardice", "Coldness", "Apathy"]
+        },
+        a: 0,
+        e: {
+          gu: "અનુકૂળતામાં રાગ-અહંકાર નહીં અને પ્રતિકૂળતામાં દ્વેષ-ભય નહીં—આ જ અચળ સમતા આંતરિક શાંતિ અને કેવળજ્ઞાનની ચાવી છે.",
+          hi: "अनुकूलता में अहंकार नहीं और प्रतिकूलता में क्रोध या भय नहीं—यही अचल समता आंतरिक शांति और केवलज्ञान की कुंजी है।",
+          en: "Neither arrogance in good times nor anger/fear in tough times—this steady equanimity is the key to inner mastery and Kevalgyan."
+        }
+      },
+      {
+        q: {
+          gu: "જ્યારે કોઈ આપણને જાણીજોઈને ઉશ્કેરે કે હેરાન કરે, ત્યારે મુનિ જયસેન અને સાધ્વી શીલવતીના ઉદાહરણ મુજબ સૌથી શક્તિશાળી પ્રતિસાદ કયો છે?",
+          hi: "जब कोई हमें जानबूझकर उकसाए या परेशान करे, तो मुनि जयसेन और साध्वी शीलवती के उदाहरण के अनुसार सबसे शक्तिशाली प्रतिक्रिया क्या है?",
+          en: "When someone deliberately provokes or troubles us, what is the strongest response inspired by Muni Jaysen and Sadhvi Sheelvati?"
+        },
+        o: {
+          gu: ["શાંત, નિર્ભય અને સમભાવમાં સ્થિર રહેવું જેથી સામેના વ્યક્તિનું હૃદય પણ બદલાય", "તરત જ ગુસ્સાથી વળતો પ્રહાર કરવો", "ડરીને છુપાઈ જવું", "મનમાં કાયમ માટે વેર બાંધી લેવું"],
+          hi: ["शांत, निर्भय और समभाव में स्थिर रहना जिससे सामने वाले का हृदय भी परिवर्तित हो जाए", "तुरंत गुस्से से पलटवार करना", "डरकर छिप जाना", "मन में हमेशा के लिए वैर बांध लेना"],
+          en: ["Stay calm, fearless, and balanced so that even the opponent's heart transforms", "Retaliate immediately in rage", "Hide in fear", "Hold a lifelong grudge"]
+        },
+        a: 0,
+        e: {
+          gu: "મુનિ જયસેન અને સાધ્વી શીલવતીની અચળ સમતાએ ઉપસર્ગ કરનાર દેવોનું પણ હૃદય પરિવર્તન કરી તેમને સદ્માર્ગે વાળ્યા.",
+          hi: "मुनि जयसेन और साध्वी शीलवती की अचल समता ने उपसर्ग करने वाले देवों का भी हृदय परिवर्तन कर उन्हें सन्मार्ग पर लगा दिया।",
+          en: "Their fearless equanimity and compassion melted the hearts of the tormenting deities and turned them toward truth."
+        }
+      },
+      {
+        q: {
+          gu: "ધન પાછું મળ્યા પછી પણ સુરદત્તે દીક્ષા લેતા પહેલાં પોતાના પુત્રને ઘર અને ધર્મના ઉદ્યાપનની જવાબદારી સોંપી—આમાંથી ગૃહસ્થોને શું શીખવા મળે છે?",
+          hi: "धन वापस मिलने के बाद भी सुरदत्त ने दीक्षा लेने से पहले अपने पुत्र को घर और उद्यापन की जिम्मेदारी सौंपी—इससे गृहस्थों को क्या सीख मिलती है?",
+          en: "Before renouncing, Suradatta responsibly handed over family and Udyapan duties to his son—what does this teach householders?"
+        },
+        o: {
+          gu: ["વૈરાગ્ય એટલે જવાબદારીથી ભાગવું નહીં, પણ વ્યવસ્થાપન અને સંસ્કારની પરંપરા આગળ વધારીને આત્મકલ્યાણ કરવું", "પરિવારને જાણ કર્યા વિના બધું છોડી દેવું", "ધન ક્યારેય બીજાને ન સોંપવું", "ધર્મ માત્ર વૃદ્ધાવસ્થામાં જ કરવો"],
+          hi: ["वैराग्य का अर्थ जिम्मेदारी से भागना नहीं, बल्कि उचित व्यवस्था व संस्कार सौंपकर आत्मकल्याण करना है", "परिवार को बताए बिना सब छोड़ देना", "धन कभी किसी को न सौंपना", "धर्म केवल वृद्धावस्था में ही करना"],
+          en: ["Detachment is not escaping duty; it means passing on responsibilities and values wisely before advancing spiritually", "Walk away without informing family", "Never share wealth with anyone", "Practice Dharma only in old age"]
+        },
+        a: 0,
+        e: {
+          gu: "સુરદત્તે પુત્રને પૌષ દશમીની નિરંતર આરાધના અને ભવ્ય ઉદ્યાપનની પ્રેરણા આપી, જેથી પરિવારમાં ધર્મનો દીવો સતત પ્રજ્વલિત રહે.",
+          hi: "सुरदत्त ने पुत्र को पौष दशमी की निरंतर आराधना व उद्यापन की प्रेरणा दी, ताकि परिवार में धर्म की ज्योति निरंतर जलती रहे।",
+          en: "By inspiring his son to continue Paush Dashami devotion and Udyapan, Suradatta ensured spiritual values thrived across generations."
+        }
+      },
+      {
+        q: {
+          gu: "ધર્મના ચાર અંગો—દાન, શીલ, તપ અને ભાવમાં 'ભાવ'ને કેમ અત્યંત મહત્વપૂર્ણ ગણવામાં આવે છે?",
+          hi: "धर्म के चार अंगों—दान, शील, तप और भाव में 'भाव' को अत्यंत महत्वपूर्ण क्यों माना जाता है?",
+          en: "Among the four pillars of Dharma—Dan, Sheel, Tap, and Bhav—why is 'Bhav' (pure inner intention) so vital?"
+        },
+        o: {
+          gu: ["કારણ કે શુદ્ધ ભાવ અને શ્રદ્ધા વિના બાહ્ય ક્રિયાઓ સાચું ફળ આપતી નથી", "કારણ કે ભાવમાં કોઈ મહેનત નથી પડતી", "કારણ કે માત્ર દેખાડો કરવાથી પુણ્ય મળે છે", "કારણ કે દાન અને તપની જરૂર નથી"],
+          hi: ["क्योंकि शुद्ध भाव और श्रद्धा के बिना बाहरी क्रियाएं सच्चा फल नहीं देतीं", "क्योंकि भाव में कोई मेहनत नहीं लगती", "क्योंकि केवल दिखावे से पुण्य मिलता है", "क्योंकि दान और तप की जरूरत नहीं होती"],
+          en: ["Because without pure intention and sincerity, outer rituals cannot yield true inner transformation", "Because intention needs no effort", "Because outward show creates merit", "Because charity and Tap aren't needed"]
+        },
+        a: 0,
+        e: {
+          gu: "દાન, શીલ અને તપ ત્યારે જ સાર્થક થાય છે જ્યારે તેમાં નિર્મળ આંતરિક ભાવ, વિનય અને કરુણા જોડાયેલા હોય.",
+          hi: "दान, शील और तप तभी सार्थक होते हैं जब उनमें निर्मल आंतरिक भाव, विनय और करुणा जुड़े हों।",
+          en: "Charity, discipline, and austerity bear real spiritual fruit only when backed by pure inner intention, humility, and compassion."
+        }
+      },
+      {
+        q: {
+          gu: "એક વિદ્યાર્થી પરીક્ષામાં નિષ્ફળ ગયો પણ હિંમત રાખી દરરોજ થોડું-થોડું મહેનત કરીને સફળ થયો—આ પ્રસંગ કથાના કયા તત્વ સાથે સુસંગત છે?",
+          hi: "एक विद्यार्थी परीक्षा में असफल हुआ पर हिम्मत रखकर प्रतिदिन नियमित मेहनत से सफल हुआ—यह कथा के किस तत्व से मेल खाता है?",
+          en: "A student fails once, stays steady, studies daily without giving up, and succeeds—which element of the story does this mirror?"
+        },
+        o: {
+          gu: ["સુરદત્તની અતૂટ શ્રદ્ધા, અપ્રમાદ અને નિરંતર તપશ્ચર્યા", "ડાકુઓનો હુમલો", "દરિયાઈ તોફાન", "રાજદરબારનો વૈભવ"],
+          hi: ["सुरदत्त की अटूट श्रद्धा, अप्रमाद और निरंतर तपस्या", "डाकुओं का हमला", "समुद्री तूफान", "राजदरबार का वैभव"],
+          en: ["Suradatta's steadfast faith, alertness (Apramad), and daily persistence", "The dacoits' ambush", "The sea storm", "Royal palace luxury"]
+        },
+        a: 0,
+        e: {
+          gu: "નિષ્ફળતા પછી પ્રમાદ છોડીને નિરંતર સાધના કરવાથી અશક્ય લાગતા લક્ષ્યો પણ સિદ્ધ થઈ જાય છે.",
+          hi: "असफलता के बाद प्रमाद छोड़कर निरंतर साधना करने से असंभव दिखने वाले लक्ष्य भी सिद्ध हो जाते हैं।",
+          en: "Overcoming laziness after a setback and practicing consistent effort turns even daunting goals into reality."
+        }
+      },
+      {
+        q: {
+          gu: "પૌષ દશમીના પારણાના દિવસે સાધર્મિક બંધુઓને સ્વામી વાત્સલ્ય કરાવવા પાછળ કયો ઉમદા ભાવ રહેલો છે?",
+          hi: "पौष दशमी के पारणे के दिन साधर्मिक बंधुओं को स्वामी वात्सल्य कराने के पीछे कौन सा श्रेष्ठ भाव है?",
+          en: "What noble spirit lies behind hosting Swami Vatsalya (loving community meal) on the Parna day of Paush Dashami?"
+        },
+        o: {
+          gu: ["પરસ્પર પ્રેમ, સમાનતા, કૃતજ્ઞતા અને ધર્મની એકતા વધારવી", "માત્ર પોતાની અમીરીનું પ્રદર્શન કરવું", "સ્પર્ધા ઉભી કરવી", "આર્થિક નફો કમાવો"],
+          hi: ["परस्पर प्रेम, समानता, कृतज्ञता और धर्म की एकता बढ़ाना", "केवल अपनी अमीरी का प्रदर्शन करना", "प्रतिस्पर्धा बढ़ाना", "आर्थिक लाभ कमाना"],
+          en: ["Fostering mutual love, equality, gratitude, and spiritual unity", "Showing off personal wealth", "Creating competition", "Making financial profit"]
+        },
+        a: 0,
+        e: {
+          gu: "સ્વામી વાત્સલ્ય દ્વારા સમાજમાં વૈભવના ભેદભાવ ભૂલીને સૌ ધર્મપ્રેમીઓ વચ્ચે પ્રેમ અને બંધુત્વની ભાવના મજબૂત થાય છે.",
+          hi: "स्वामी वात्सल्य से भेदभाव मिटते हैं और सभी धर्मप्रेमियों के बीच प्रेम, कृतज्ञता व बंधुत्व की भावना मजबूत होती है।",
+          en: "Swami Vatsalya dissolves social barriers and strengthens gratitude, brotherhood, and shared joy in Dharma."
+        }
+      },
+      {
+        q: {
+          gu: "ધારો કે તમારો મિત્ર મુશ્કેલીના સમયે અંધશ્રદ્ધા કે ખોટા રસ્તે જઈ રહ્યો છે. આ કથાના આધારે તમે તેને શું સલાહ આપશો?",
+          hi: "मान लीजिए आपका मित्र मुश्किल समय में अंधविश्वास या गलत रास्ते जा रहा है। इस कथा के आधार पर आप उसे क्या सलाह देंगे?",
+          en: "Suppose a friend turns to superstition or shortcuts during trouble. Based on this story, what would you advise?"
+        },
+        o: {
+          gu: ["મિથ્યા માન્યતાઓ છોડીને સત્ય, જીવદયા, સંયમ અને સુગુરુના સાચા માર્ગ પર શ્રદ્ધા રાખવી", "કોઈપણ રીતે ઝડપી ચમત્કાર શોધવા", "બધું નસીબ પર છોડીને બેસી રહેવું", "લોકોથી સંબંધ તોડી નાખવો"],
+          hi: ["मिथ्या मान्यताओं को छोड़कर सत्य, जीवदया, संयम और सुगुरु के सच्चे मार्ग पर श्रद्धा रखें", "किसी भी तरह त्वरित चमत्कार ढूंढें", "सब भाग्य पर छोड़कर बैठ जाएं", "सबसे संबंध तोड़ लें"],
+          en: ["Let go of false beliefs and trust truth, compassion, self-discipline, and genuine wise guidance", "Chase quick superstitions", "Give up and blame fate", "Cut off all human contact"]
+        },
+        a: 0,
+        e: {
+          gu: "સુરદત્તે પણ પહેલાં મિથ્યા માન્યતાઓમાં સમય ગુમાવ્યો હતો, પણ સાચા સુદેવ-સુગુરુ-સુધર્મનો આશ્રય લેતાં જ સાચું કલ્યાણ થયું.",
+          hi: "सुरदत्त ने भी पहले मिथ्या मान्यताओं में समय बिताया, पर सच्चे सुदेव-सुगुरु-सुधर्म का आश्रय लेते ही उनका वास्तविक कल्याण हुआ।",
+          en: "Suradatta initially lived in Mithyatva; true upliftment began the moment he embraced authentic truth, Guru, and Dharma."
+        }
+      },
+      {
+        q: {
+          gu: "જો કોઈ વ્યક્તિ પાસે અપાર જ્ઞાન હોય પણ આચરણમાં પ્રમાદ હોય, અને બીજી વ્યક્તિ ઓછું જાણે પણ અપ્રમાદી રહી સાચા ભાવથી જીવે—કોની આધ્યાત્મિક પ્રગતિ વધુ થશે?",
+          hi: "यदि किसी के पास अपार ज्ञान हो पर आचरण में प्रमाद हो, और दूसरा कम जाने पर अप्रमादी रहकर सच्चे भाव से जिए—किसकी आध्यात्मिक प्रगति अधिक होगी?",
+          en: "One person has vast knowledge yet lives carelessly (Pramad), while another knows less but lives mindfully and sincerely—who progresses further spiritually?"
+        },
+        o: {
+          gu: ["અપ્રમાદી રહીને સાચા ભાવથી આચરણ કરનાર વ્યક્તિની", "માત્ર પુસ્તકો ગોખનાર વ્યક્તિની", "બંનેની બરાબર", "કોઈની નહીં"],
+          hi: ["अप्रमादी रहकर सच्चे भाव से आचरण करने वाले व्यक्ति की", "केवल पुस्तकें रटने वाले व्यक्ति की", "दोनों की बराबर", "किसी की नहीं"],
+          en: ["The mindful person who sincerely practices what they know", "Only the one who memorizes books", "Both equally", "Neither of them"]
+        },
+        a: 0,
+        e: {
+          gu: "પૂર્વધારી જેવા મહાજ્ઞાની પણ પ્રમાદથી પડ્યા, જ્યારે સાચો અનુરાગી અને અપ્રમાદી જીવ અવશ્ય મોક્ષમાર્ગે આગળ વધે છે.",
+          hi: "पूर्वधारी जैसे महाज्ञानी भी प्रमाद से गिर गए, जबकि सच्चा अनुरागी और अप्रमादी जीव अवश्य मोक्षमार्ग पर आगे बढ़ता है।",
+          en: "Even vast scholars fell because of Pramad, whereas a humble, mindful seeker steadily ascends toward liberation."
+        }
+      },
+      {
+        q: {
+          gu: "કથામાં વર્ણવેલા મોક્ષના ૫ દિવ્ય સોપાનોનો સારાંશ નીચેનામાંથી કયો છે?",
+          hi: "कथा में वर्णित मोक्ष के ५ दिव्य सोपानों का सही सारांश निम्नलिखित में से कौन सा है?",
+          en: "Which option accurately summarizes the 5 divine steps to Moksha highlighted in the video?"
+        },
+        o: {
+          gu: ["સમ્યક્ દર્શન, અપ્રમાદ, નિરંતર તપ, દેવ-ગુરુ-ધર્મ સમર્પણ અને અચળ સમતા", "ધન, સત્તા, પ્રસિદ્ધિ, ભોગ અને આળસ", "ક્રોધ, માન, માયા, લોભ અને મોહ", "માત્ર પ્રવાસ, વેપાર, લડાઈ, જીત અને રાજ"],
+          hi: ["सम्यक दर्शन, अप्रमाद, निरंतर तप, देव-गुरु-धर्म समर्पण और अचल समता", "धन, सत्ता, प्रसिद्धि, भोग और आलस्य", "क्रोध, मान, माया, लोभ और मोह", "केवल यात्रा, व्यापार, युद्ध, जीत और राज"],
+          en: ["Samyak Darshan, Apramad, steady Tap, devotion to Dev-Guru-Dharma, and unshakable Samta", "Wealth, power, fame, luxury, and laziness", "Anger, pride, deceit, greed, and attachment", "Travel, trade, battle, conquest, and rule"]
+        },
+        a: 0,
+        e: {
+          gu: "સમ્યક્ દર્શનનો પાયો, અપ્રમાદની સજાગતા, તપની નિરંતરતા, અતૂટ સમર્પણ અને હર પરિસ્થિતિમાં સમતા—આ ૫ સૂત્રો જીવને સિદ્ધાત્મા બનાવે છે.",
+          hi: "सम्यक दर्शन की नींव, अप्रमाद की सजगता, तप की निरंतरता, अटूट समर्पण और हर परिस्थिति में समता—यही ५ सूत्र जीव को सिद्धात्मा बनाते हैं।",
+          en: "Right vision, mindfulness, consistent Tap, pure devotion, and unshakable equanimity—these 5 steps elevate an ordinary soul to a Siddha."
+        }
+      }
+    ];
+
+    const QUIZ_V2 = [
+      {
+        q: {
+          gu: "પોતનપુર નગરીમાં રાજપુરોહિત વિશ્વભૂતિના બે પુત્રોના નામ શું હતા?",
+          hi: "पोतनपुर नगरी में राजपुरोहित विश्वभूति के दो पुत्रों के नाम क्या थे?",
+          en: "What were the names of royal priest Vishwabhuti's two sons in Potanpur?"
+        },
+        o: {
+          gu: ["કમઠ (મોટો ભાઈ) અને મરુભૂતિ (નાનો ભાઈ)", "રામ અને લક્ષ્મણ", "ભરત અને બાહુબલી", "અશ્વસેન અને પ્રસેનજિત"],
+          hi: ["कमठ (बड़ा भाई) और मरुभूति (छोटा भाई)", "राम और लक्ष्मण", "भरत और बाहुबली", "अश्वसेन और प्रसेनजित"],
+          en: ["Kamath (elder) and Marubhuti (younger)", "Ram and Lakshman", "Bharat and Bahubali", "Ashwasen and Prasenjit"]
+        },
+        a: 0,
+        e: {
+          gu: "કમઠ અહંકારી અને ક્રોધી હતો, જ્યારે મરુભૂતિ શાંત, વિવેકી અને સૌના પ્રિય રાજમંત્રી હતા—જેમનો જીવ આગળ જતાં શ્રી પાર્શ્વનાથ બન્યો.",
+          hi: "कमठ अहंकारी और क्रोधी था, जबकि मरुभूति शांत, विवेकी और सबके प्रिय राजमंत्री थे—जिनका जीव आगे श्री पार्श्वनाथ बना।",
+          en: "Kamath was proud and wrathful, while Marubhuti was calm, wise, and beloved—the soul who later became Bhagwan Parshvanath."
+        }
+      },
+      {
+        q: {
+          gu: "મરુભૂતિ જંગલમાં ભાઈ કમઠને પ્રેમથી મનાવવા ગયા ત્યારે કમઠે શું કર્યું?",
+          hi: "मरुभूति जंगल में बड़े भाई कमठ को प्यार से मनाने गए तब कमठ ने क्या किया?",
+          en: "What did Kamath do when Marubhuti went lovingly to the forest and bowed at his feet?"
+        },
+        o: {
+          gu: ["માથા પર વિશાળ પથ્થર પછાડી તેમની હત્યા કરી નાખી", "તેમને ગળે લગાવી માફી માંગી", "તેમની સાથે નગરમાં પાછો ફર્યો", "તેમને ફળ ખવડાવ્યા"],
+          hi: ["सिर पर विशाल पत्थर पटककर उनकी हत्या कर दी", "उन्हें गले लगाकर क्षमा मांगी", "उनके साथ नगर लौट आया", "उन्हें फल खिलाए"],
+          en: ["Smashed a huge boulder on his head and killed him", "Hugged him and apologized", "Returned peacefully to the city", "Offered him forest fruits"]
+        },
+        a: 0,
+        e: {
+          gu: "ઈર્ષ્યા અને ગુસ્સામાં અંધ બનેલા કમઠે નાના ભાઈ પર પથ્થર ફેંક્યો. મૃત્યુ સમયે મરુભૂતિના મનમાં રહી ગયેલી એક હળવી કષાય ૧૦ ભવોની પરીક્ષાનું કારણ બની.",
+          hi: "ईर्ष्या और क्रोध में अंधे कमठ ने छोटे भाई पर पत्थर पटक दिया। मृत्यु के समय मरुभूति के मन में रही हल्की कषाय १० भवों की परीक्षा बनी।",
+          en: "Blinded by jealousy and rage, Kamath struck him with a boulder. Even a tiny flicker of hurt in Marubhuti's final moment triggered a 10-life test."
+        }
+      },
+      {
+        q: {
+          gu: "બીજા ભવમાં મરુભૂતિનો જીવ 'વજ્રઘોષ હાથી' બન્યો ત્યારે તેમને પૂર્વભવનું સ્મરણ કોણે કરાવ્યું?",
+          hi: "दूसरे भव में मरुभूति का जीव 'वज्रघोष हाथी' बना तब उन्हें पूर्वभव का स्मरण किसने कराया?",
+          en: "In his 2nd life as the elephant Vajraghosh, who awakened his memory and guided him to Ahimsa?"
+        },
+        o: {
+          gu: ["પૂર્વભવના મિત્ર રાજા અરવિંદ (જે મહામુનિ બની ચૂક્યા હતા)", "કમઠે", "એક શિકારીએ", "રાણી વામાદેવીએ"],
+          hi: ["पूर्वभव के मित्र राजा अरविंद (जो महामुनि बन चुके थे)", "कमठ ने", "एक शिकारी ने", "रानी वामादेवी ने"],
+          en: ["His former friend King Arvind (who had become a Mahamuni)", "Kamath", "A forest hunter", "Queen Vama Devi"]
+        },
+        a: 0,
+        e: {
+          gu: "મહામુનિ અરવિંદના કરુણાભર્યા ઉપદેશથી વજ્રઘોષ હાથીએ હિંસાનો ત્યાગ કરી સમતાનું વ્રત લીધું અને સર્પદંશ વખતે પણ પરમ ક્ષમા રાખી.",
+          hi: "महामुनि अरविंद के करुणामय उपदेश से वज्रघोष हाथी ने हिंसा त्यागकर समता का व्रत लिया और सर्पदंश के समय भी परम क्षमा रखी।",
+          en: "Mahamuni Arvind's compassionate words awakened Vajraghosh to renounce violence and remain forgiving even when bitten by the snake."
+        }
+      },
+      {
+        q: {
+          gu: "વજ્રઘોષ હાથીએ ક્ષમા પસંદ કરી અને કમઠ (કુક્કુટ સર્પ)એ દ્વેષ પસંદ કર્યો—આનું પરિણામ શું આવ્યું?",
+          hi: "वज्रघोष हाथी ने क्षमा चुनी और कमठ (कुक्कुट सर्प) ने द्वेष चुना—इसका क्या परिणाम हुआ?",
+          en: "Vajraghosh chose forgiveness while Kamath (as a venomous snake) chose hatred—what was the result?"
+        },
+        o: {
+          gu: ["વજ્રઘોષ ૮મા સહસ્રાર દેવલોકમાં ગયા અને કમઠ ૫મી નરકમાં પડ્યો", "બંને દેવલોકમાં ગયા", "બંને મનુષ્ય બન્યા", "વજ્રઘોષ જંગલમાં જ રહ્યા"],
+          hi: ["वज्रघोष ८वें सहस्रार देवलोक में गए और कमठ ५वीं नरक में गिरा", "दोनों देवलोक गए", "दोनों मनुष्य बने", "वज्रघोष जंगल में ही रहे"],
+          en: ["Vajraghosh rose to the 8th Sahasrar Devlok while Kamath fell to the 5th Naraka", "Both went to heaven", "Both became humans", "Nothing changed"]
+        },
+        a: 0,
+        e: {
+          gu: "આ જ કર્મનો અટલ નિયમ છે—ક્ષમા આત્માને ઊંચે દેવલોકમાં લઈ જાય છે અને દ્વેષ આત્માને નરકના અંધકારમાં ધકેલે છે.",
+          hi: "यही कर्म का अटल नियम है—क्षमा आत्मा को ऊंचे देवलोक ले जाती है और द्वेष आत्मा को नरक के अंधेरे में धकेल देता है।",
+          en: "This reveals the unfailing law of karma: forgiveness lifts a soul skyward while hatred drags it into darkness."
+        }
+      },
+      {
+        q: {
+          gu: "ચોથા ભવમાં વિદ્યાધર રાજા કિરણવેગ દીક્ષા લઈ ધ્યાનમાં હતા ત્યારે કમઠનો જીવ કયા રૂપે આવ્યો?",
+          hi: "चौथे भव में विद्याधर राजा किरणवेग दीक्षा लेकर ध्यान में थे तब कमठ का जीव किस रूप में आया?",
+          en: "In the 4th life, when Vidyadhar King Kiranveg meditated as a Muni, in what form did Kamath attack him?"
+        },
+        o: {
+          gu: ["દૈત્યાકાર અજગર બનીને તેમને ગળી જવા લાગ્યો", "સિંહ બનીને", "ભીલ બનીને", "મેઘમાળી દેવ બનીને"],
+          hi: ["दैत्याकार अजगर बनकर उन्हें निगलने लगा", "सिंह बनकर", "भील बनकर", "मेघमाली देव बनकर"],
+          en: ["As a giant python (Ajgar) trying to swallow him", "As a lion", "As a tribal archer", "As Meghmali Dev"]
+        },
+        a: 0,
+        e: {
+          gu: "સાક્ષાત મૃત્યુ સામે હોવા છતાં કિરણવેગ મુનિએ ડર કે ગુસ્સો ન કર્યો અને સમતાના પ્રભાવે ૧૨મા અચ્યુત દેવલોકમાં ઉત્પન્ન થયા.",
+          hi: "साक्षात मौत सामने होने पर भी किरणवेग मुनि ने डर या गुस्सा नहीं किया और समता के प्रभाव से १२वें अच्युत देवलोक गए।",
+          en: "Facing death itself, Muni Kiranveg held rock-solid equanimity and rose to the 12th Achyut Devlok."
+        }
+      },
+      {
+        q: {
+          gu: "છઠ્ઠા ભવમાં ૬ ખંડના ચક્રવર્તી સમ્રાટ વજ્રનાભિએ મુનિ બની ઝેરી બાણ ચલાવનાર ભીલ માટે શું ભાવના ભાવી?",
+          hi: "छठे भव में ६ खंड के चक्रवर्ती सम्राट वज्रनाभि ने मुनि बनकर जहरीला बाण चलाने वाले भील के लिए क्या भावना भाई?",
+          en: "In his 6th life as Chakravarti Vajranabhi turned Muni, what did he wish for the hunter who shot him with a poisoned arrow?"
+        },
+        o: {
+          gu: ["'હે જીવ, તારું પણ કલ્યાણ થાઓ!'", "'તને આની સજા જરૂર મળશે!'", "'મારી સેનાને બોલાવો!'", "'હું તને ક્યારેય માફ નહીં કરું!'"],
+          hi: ["'हे जीव, तेरा भी कल्याण हो!'", "'तुम्हें इसकी सजा जरूर मिलेगी!'", "'मेरी सेना को बुलाओ!'", "'मैं तुम्हें कभी माफ नहीं करूंगा!'"],
+          en: ["'O soul, may you too be uplifted and blessed!'", "'You will surely be punished!'", "'Call my royal army!'", "'I will never forgive you!'"]
+        },
+        a: 0,
+        e: {
+          gu: "વજ્રનાભિ મુનિને સમજાયું કે સાચો બાદશાહ દુનિયાને નહીં પણ પોતાના મનને જીતે છે. અંતિમ શ્વાસ સુધી તેમના મુખે કલ્યાણની જ દુઆ નીકળી.",
+          hi: "वज्रनाभि मुनि ने जाना कि असली बादशाह दुनिया को नहीं बल्कि अपने मन को जीतता है। आखिरी सांस तक उनके मुख से कल्याण की ही दुआ निकली।",
+          en: "Vajranabhi realized a true emperor conquers his own mind; even with his last breath he wished only goodness for his attacker."
+        }
+      },
+      {
+        q: {
+          gu: "આઠમા ભવમાં મહારાજા સુવર્ણબાહુએ કઈ વિશિષ્ટ આરાધના કરીને દુર્લભ 'તીર્થંકર નામકર્મ' બાંધ્યું?",
+          hi: "आठवें भव में महाराजा सुवर्णबाहु ने किस विशिष्ट आराधना से दुर्लभ 'तीर्थंकर नामकर्म' बांधा?",
+          en: "In his 8th life as King Suvarnabahu, which sacred devotion earned him the rare 'Tirthankar Nam Karma'?"
+        },
+        o: {
+          gu: ["વિંશતિ સ્થાનક આરાધના (અરિહંત, સિદ્ધ, આચાર્ય આદિ ૨૦ પરમ સ્થાનોની ભક્તિ)", "અશ્વમેધ યજ્ઞ", "પંચાગ્નિ તપ", "યુદ્ધ વિજય ઉત્સવ"],
+          hi: ["विंशति स्थानक आराधना (अरिहंत, सिद्ध, आचार्य आदि २० परम स्थानों की भक्ति)", "अश्वमेध यज्ञ", "पंचाग्नि तप", "युद्ध विजय उत्सव"],
+          en: ["Vinshati Sthanak Aradhana (devotion to 20 supreme virtues like Arihant, Siddha, Acharya)", "Ashwamedha Yagna", "Panchagni Tap", "War victory festival"]
+        },
+        a: 0,
+        e: {
+          gu: "સાચી અને નિશ્ચલ ભક્તિમાં પહાડ હલાવવાની શક્તિ હોય છે. સુવર્ણબાહુએ વિંશતિ સ્થાનકની શુદ્ધ આરાધનાથી તીર્થંકર ગોત્ર બાંધ્યું.",
+          hi: "सच्ची और निश्चल भक्ति में पहाड़ हिलाने की ताकत होती है। सुवर्णबाहु ने विंशति स्थानक की शुद्ध आराधना से तीर्थंकर नामकर्म बांधा।",
+          en: "Pure, selfless devotion moves mountains. Through Vinshati Sthanak Aradhana, Suvarnabahu bound the rare Tirthankar Nam Karma."
+        }
+      },
+      {
+        q: {
+          gu: "૧૦મા ભવમાં શ્રી પાર્શ્વકુમારનો જન્મ કઈ પવિત્ર નગરીમાં અને કયા માતા-પિતાને ત્યાં થયો?",
+          hi: "१०वें भव में श्री पार्श्वकुमार का जन्म किस पवित्र नगरी में और किन माता-पिता के यहां हुआ?",
+          en: "In his 10th life, in which holy city and to which parents was Prince Parshva born?"
+        },
+        o: {
+          gu: ["વારાણસી નગરી, રાજા અશ્વસેન અને મહારાણી વામાદેવી", "ચંપા નગરી, રાજા શ્રેણિક અને રાણી ચેલણા", "કુંડગ્રામ, રાજા સિદ્ધાર્થ અને માતા ત્રિશલા", "અયોધ્યા, રાજા નાભિરાય અને મરુદેવી"],
+          hi: ["वाराणसी नगरी, राजा अश्वसेन और महारानी वामादेवी", "चंपा नगरी, राजा श्रेणिक और रानी चेलना", "कुंडग्राम, राजा सिद्धार्थ और माता त्रिशला", "अयोध्या, राजा नाभिराय और मरुदेवी"],
+          en: ["Varanasi, to King Ashwasen and Queen Vama Devi", "Champa, to King Shrenik and Queen Chelana", "Kundagrama, to King Siddhartha and Trishala", "Ayodhya, to King Nabhirai and Marudevi"]
+        },
+        a: 0,
+        e: {
+          gu: "મહારાણી વામાદેવીએ ૧૪ દિવ્ય મહાસ્વપ્નો જોયા અને ગર્ભકાળમાં પાર્શ્વ ભાગમાં દિવ્ય સર્પ દેખાતાં પ્રભુનું નામ 'પાર્શ્વ' પડ્યું.",
+          hi: "महारानी वामादेवी ने १४ दिव्य महास्वप्न देखे और गर्भकाल में पार्श्व भाग में दिव्य सर्प दिखने से प्रभु का नाम 'पार्श्व' पड़ा।",
+          en: "Queen Vama Devi saw 14 auspicious dreams and a glowing serpent near her side (Parshva), inspiring the name Parshva."
+        }
+      },
+      {
+        q: {
+          gu: "રાજકુમાર પાર્શ્વે ઢોંગી તાપસ કઠની પંચાગ્નિના લાકડામાંથી સળગતા નાગ-નાગિનના જોડાને બચાવી કયો મંત્ર સંભળાવ્યો?",
+          hi: "राजकुमार पार्श्व ने ढोंगी तापस कठ की पंचाग्नि की लकड़ी से जलते नाग-नागिन के जोड़े को बचाकर कौन सा मंत्र सुनाया?",
+          en: "After rescuing the burning serpent couple from Kath's Panchagni fire, which mantra did Prince Parshva recite to them?"
+        },
+        o: {
+          gu: ["પરમ કલ્યાણકારી નવકાર મહામંત્ર", "ગાયત્રી મંત્ર", "માત્ર કોઈ કવિતા", "કોઈ મંત્ર નહીં"],
+          hi: ["परम कल्याणकारी नवकार महामंत्र", "गायत्री मंत्र", "केवल एक कविता", "कोई मंत्र नहीं"],
+          en: ["The supreme Navkar Mahamantra", "Gayatri Mantra", "A short poem", "No mantra"]
+        },
+        a: 0,
+        e: {
+          gu: "નવકાર મહામંત્રની દિવ્ય તરંગોથી તે નાગ-નાગિન શાંતિથી દેહ ત્યાગીને મહાન દેવ ધરણેન્દ્ર અને દેવી પદ્માવતી બન્યા.",
+          hi: "नवकार महामंत्र की दिव्य तरंगों से वह नाग युगल शांति से प्राण त्यागकर महान देव धरणेंद्र और देवी पद्मावती बना।",
+          en: "Hearing the soothing Navkar Mahamantra, the serpent couple passed away peacefully and were reborn as Dharnendra Dev and Padmavati Devi."
+        }
+      },
+      {
+        q: {
+          gu: "રાજકુમાર પાર્શ્વે કેટલી વયે અને કઈ તિથિએ દીક્ષા ગ્રહણ કરી?",
+          hi: "राजकुमार पार्श्व ने किस आयु और किस तिथि को दीक्षा ग्रहण की?",
+          en: "At what age and on which auspicious day did Prince Parshva take Diksha?"
+        },
+        o: {
+          gu: ["૩૦ વર્ષની યુવા વયે, પૌષ વદ ૧૧ના દિવસે", "૬૦ વર્ષની વયે, કારતક સુદ ૧ના દિવસે", "૧૮ વર્ષની વયે, ચૈત્ર સુદ ૧૩ના દિવસે", "૫૦ વર્ષની વયે, શ્રાવણ સુદ ૮ના દિવસે"],
+          hi: ["३० वर्ष की युवा आयु में, पौष वद ११ के दिन", "६० वर्ष की आयु में, कार्तिक सुद १ को", "१८ वर्ष की आयु में, चैत्र सुद १३ को", "५० वर्ष की आयु में, श्रावण सुद ८ को"],
+          en: ["At the youthful age of 30, on Paush Vad 11", "At age 60, on Kartik Sud 1", "At age 18, on Chaitra Sud 13", "At age 50, on Shravan Sud 8"]
+        },
+        a: 0,
+        e: {
+          gu: "૧ વર્ષના વર્ષીદાન બાદ ૩૦ વર્ષની ભરી જુવાનીમાં પૌષ વદ ૧૧ના દિવસે વિશાલા પાલખીમાં ૩૦૦ રાજાઓ સાથે તેમણે દીક્ષા લીધી.",
+          hi: "१ वर्ष के वर्षीदान के बाद ३० वर्ष की युवावस्था में पौष वद ११ को विशाला पालकी में ३०० राजाओं के साथ उन्होंने दीक्षा ली।",
+          en: "After a year of generous Varshidan, at age 30 on Paush Vad 11, he renounced the world in the Vishala palanquin along with 300 kings."
+        }
+      },
+      {
+        q: {
+          gu: "મેઘમાળી દેવે પ્રલયકારી વરસાદ અને પૂરનો ઉપસર્ગ કર્યો ત્યારે પ્રભુનું રક્ષણ કોણે કર્યું?",
+          hi: "मेघमाली देव ने प्रलयकारी बारिश और बाढ़ का उपसर्ग किया तब प्रभु की रक्षा किसने की?",
+          en: "When Meghmali Dev unleashed a terrifying flood during meditation, who came to shield Bhagwan Parshvanath?"
+        },
+        o: {
+          gu: ["ધરણેન્દ્ર દેવે ૭ ફણાનું છત્ર તાન્યું અને પદ્માવતી દેવીએ ચરણો નીચે દિવ્ય કમળ સજાવ્યું", "વારાણસીની સેનાએ", "રાજા અશ્વસેને", "કલિંગના રાજાએ"],
+          hi: ["धरणेंद्र देव ने ७ फणों का छत्र ताना और पद्मावती देवी ने चरणों के नीचे दिव्य कमल सजाया", "वाराणसी की सेना ने", "राजा अश्वसेन ने", "कलिंग के राजा ने"],
+          en: ["Dharnendra Dev spread a 7-hooded canopy and Padmavati Devi placed a lotus seat beneath his feet", "The army of Varanasi", "King Ashwasen", "The King of Kalinga"]
+        },
+        a: 0,
+        e: {
+          gu: "સારા કાર્યનું એક નાનું બીજ પણ સો ગણું ફળ આપે છે. જેમને પ્રભુએ નવકાર આપ્યો હતો તે ધરણેન્દ્ર અને પદ્માવતી તત્કાળ પ્રગટ થયા.",
+          hi: "अच्छाई का एक बीज भी १०० गुना फल लौटाता है। जिन्हें प्रभु ने नवकार दिया था वे धरणेंद्र और पद्मावती तुरंत प्रकट हुए।",
+          en: "One act of kindness returns a hundredfold. The very souls he had comforted with Navkar instantly came to protect him."
+        }
+      },
+      {
+        q: {
+          gu: "મેઘમાળીના ઉપસર્ગ પ્રસંગનો સૌથી મોટો અને અસલી ચમત્કાર કયો હતો?",
+          hi: "मेघमाली के उपसर्ग प्रसंग का सबसे बड़ा और असली चमत्कार क्या था?",
+          en: "What was the greatest true miracle during Meghmali's storm?"
+        },
+        o: {
+          gu: ["પ્રભુની પરમ વીતરાગતા—મેઘમાળી પર લેશમાત્ર દ્વેષ નહીં અને ધરણેન્દ્ર-પદ્માવતી પર લેશમાત્ર રાગ નહીં", "પાણીનું અચાનક ગાયબ થઈ જવું", "મોટા મોટા પહાડો ઉડવા લાગવા", "વરસાદનું સોનામાં બદલાઈ જવું"],
+          hi: ["प्रभु की परम वीतरागता—मेघमाली पर रंच मात्र द्वेष नहीं और धरणेंद्र-पद्मावती पर रंच मात्र राग नहीं", "पानी का अचानक गायब हो जाना", "पहाड़ों का उड़ने लगना", "बारिश का सोने में बदलना"],
+          en: ["Bhagwan's supreme Vitaragata—zero hatred for Meghmali and zero attachment to Dharnendra-Padmavati", "Water vanishing instantly", "Mountains flying", "Rain turning into gold"]
+        },
+        a: 0,
+        e: {
+          gu: "સતાવનાર પર દ્વેષ ન કરવો મોટી વાત છે, પણ મદદ કરનાર પર પણ રાગ ન કરવો એ અસલી વીતરાગતા છે. આ અજય શાંતિ જોઈ મેઘમાળીનું હૃદય પીગળી ગયું.",
+          hi: "सताने वाले पर द्वेष न करना बड़ी बात है, पर साथ देने वाले पर भी राग न करना असली वीतरागता है। इसी शांति ने मेघमाली को पिघला दिया।",
+          en: "Not hating an attacker is great, yet remaining unattached even to saviors is supreme Vitaragata—that invincible peace melted Meghmali's heart."
+        }
+      },
+      {
+        q: {
+          gu: "દીક્ષાના ૮૪મા દિવસે ચૈત્ર વદ ૪ના રોજ કયા વૃક્ષ નીચે શ્રી પાર્શ્વનાથ ભગવાનને કેવળજ્ઞાન પ્રાપ્ત થયું?",
+          hi: "दीक्षा के ८४वें दिन चैत्र वद ४ को किस वृक्ष के नीचे श्री पार्श्वनाथ भगवान को केवलज्ञान प्राप्त हुआ?",
+          en: "On the 84th day of Diksha (Chaitra Vad 4), under which tree did Shri Parshvanath attain Kevalgyan?"
+        },
+        o: {
+          gu: ["ધાતકી વૃક્ષ (વારાણસીના આશ્રમપદ ઉદ્યાનમાં)", "વડનું વૃક્ષ", "આંબાનું વૃક્ષ", "પીપળાનું વૃક્ષ"],
+          hi: ["धातकी वृक्ष (वाराणसी के आश्रमपद उद्यान में)", "बरगद का वृक्ष", "आम का वृक्ष", "पीपल का वृक्ष"],
+          en: ["Dhataki tree (in Varanasi's Ashrampad Udyan)", "Banyan tree", "Mango tree", "Peepal tree"]
+        },
+        a: 0,
+        e: {
+          gu: "ધાતકી વૃક્ષ નીચે ચારેય ઘાતી કર્મોનો નાશ કરી પ્રભુએ અનંત કેવળજ્ઞાન પ્રાપ્ત કર્યું અને વિશ્વને ચાતુર્યામ ધર્મ આપ્યો.",
+          hi: "धातकी वृक्ष के नीचे चारों घाती कर्मों का नाश कर प्रभु ने अनंत केवलज्ञान प्राप्त किया और दुनिया को चातुर्याम धर्म दिया।",
+          en: "Beneath the Dhataki tree, he destroyed all four Ghati karmas, attained omniscience, and gifted the world Chaturyam Dharma."
+        }
+      },
+      {
+        q: {
+          gu: "શ્રી પાર્શ્વનાથ ભગવાને વિશ્વને કયો જીવન બદલનારો ધર્મ આપ્યો?",
+          hi: "श्री पार्श्वनाथ भगवान ने दुनिया को कौन सा जीवन बदलने वाला धर्म दिया?",
+          en: "Which transformative fourfold path did Bhagwan Parshvanath preach to the world?"
+        },
+        o: {
+          gu: ["ચાતુર્યામ ધર્મ (અહિંસા, સત્ય, અસ્તેય અને અપરિગ્રહ—જેમાં બ્રહ્મચર્ય સમાવિષ્ટ)", "માત્ર એક જ નિયમ", "યુદ્ધનીતિ ધર્મ", "રાજકીય ધર્મ"],
+          hi: ["चातुर्याम धर्म (अहिंसा, सत्य, अस्तेय और अपरिग्रह—जिसमें ब्रह्मचर्य समाहित था)", "केवल एक नियम", "युद्धनीति धर्म", "राजनीतिक धर्म"],
+          en: ["Chaturyam Dharma (Ahimsa, Satya, Asteya, Aparigraha—with Brahmacharya included)", "Only a single rule", "Art of warfare", "Political governance"]
+        },
+        a: 0,
+        e: {
+          gu: "પ્રભુના ચાતુર્યામ ધર્મમાં અહિંસા, સત્ય, અસ્તેય (ચોરી ન કરવી) અને અપરિગ્રહ (મમત્વ અને લાલચની મર્યાદા)નો અદ્ભુત સમન્વય હતો.",
+          hi: "प्रभु के चातुर्याम धर्म में अहिंसा, सत्य, अस्तेय और अपरिग्रह का अद्भुत समन्वय था जिसमें ब्रह्मचर्य समाहित था।",
+          en: "Chaturyam Dharma harmoniously combined non-violence, truth, non-stealing, and non-possessiveness (encompassing celibacy)."
+        }
+      },
+      {
+        q: {
+          gu: "૧૦૦ વર્ષની આયુમાં શ્રાવણ સુદ ૮ (મોક્ષ અષ્ટમી)ના દિવસે શ્રી પાર્શ્વનાથ ભગવાને કયા શાશ્વત તીર્થ પરથી નિર્વાણ પ્રાપ્ત કર્યું?",
+          hi: "१०० वर्ष की आयु में श्रावण सुद ८ (मोक्ष अष्टमी) के दिन श्री पार्श्वनाथ भगवान ने किस शाश्वत तीर्थ से निर्वाण प्राप्त किया?",
+          en: "At age 100 on Shravan Sud 8 (Moksha Ashtami), from which eternal pilgrimage site did Bhagwan Parshvanath attain Nirvana?"
+        },
+        o: {
+          gu: ["શ્રી સમ્મેદ શિખરજી (૩૩ મુનિઓ સાથે)", "શ્રી ગિરનારજી", "શ્રી પાવાપુરી", "શ્રી શત્રુંજય મહાતીર્થ"],
+          hi: ["श्री सम्मेद शिखर जी (३३ मुनियों के साथ)", "श्री गिरनार जी", "श्री पावापुरी", "श्री शत्रुंजय महातीर्थ"],
+          en: ["Shri Sammed Shikharji (along with 33 Munis)", "Shri Girnarji", "Shri Pawapuri", "Shri Shatrunjaya"]
+        },
+        a: 0,
+        e: {
+          gu: "એક માસના પરમ અનશન બાદ શ્રાવણ સુદ ૮ વિશાખા નક્ષત્રમાં ૩૩ મુનિઓ સાથે પ્રભુ શ્રી સમ્મેદ શિખરજીથી સિદ્ધશિલાએ બિરાજ્યા.",
+          hi: "एक मास के परम अनशन के बाद श्रावण सुद ८ विशाखा नक्षत्र में ३३ मुनियों के साथ प्रभु श्री सम्मेद शिखर जी से मोक्ष पधारे।",
+          en: "Following a one-month fast, on Shravan Sud 8 in Vishakha Nakshatra, Bhagwan attained eternal liberation at Shri Sammed Shikharji with 33 Munis."
+        }
+      },
+      {
+        q: {
+          gu: "મરુભૂતિ અને કમઠ બંનેને એક જ પરિવાર, એક જ સમય અને એક જ પરિસ્થિતિ મળી—છતાં એક તીર્થંકર બન્યા અને બીજો નરકમાં ગયો. સૌથી મોટો ફરક શેનો હતો?",
+          hi: "मरुभूति और कमठ दोनों को एक ही परिवार, समय और परिस्थितियां मिलीं—फिर भी एक तीर्थंकर बना और दूसरा नरक गया। सबसे बड़ा फर्क क्या था?",
+          en: "Marubhuti and Kamath shared the same family and times—yet one became a Tirthankar and the other fell into misery. What made the difference?"
+        },
+        o: {
+          gu: ["તેમના રિએક્શન (પ્રતિક્રિયા)નો—એકે સમતા પસંદ કરી અને બીજાએ ક્રોધ પસંદ કર્યો", "તેમના કપડાંનો", "તેમના ધનનો", "તેમની ઊંચાઈનો"],
+          hi: ["उनके रिएक्शन (प्रतिक्रिया) का—एक ने समता चुनी और दूसरे ने क्रोध चुना", "उनके कपड़ों का", "उनके धन का", "उनकी ऊंचाई का"],
+          en: ["Their choice of reaction—one chose equanimity, the other chose anger", "Their clothing", "Their wealth", "Their height"]
+        },
+        a: 0,
+        e: {
+          gu: "જીવનમાં પરિસ્થિતિઓ આપણા હાથમાં નથી હોતી, પણ આપણી પ્રતિક્રિયા આપણા હાથમાં છે. સમતા ઊંચાઈ આપે છે અને ગુસ્સો અધોગતિ.",
+          hi: "जीवन में परिस्थितियां हमारे हाथ में नहीं होतीं, पर हमारी प्रतिक्रिया हमारे हाथ में है। समता ऊंचाई देती है और क्रोध पतन।",
+          en: "Circumstances are not always in our control, but our response always is. Equanimity elevates us while anger pulls us down."
+        }
+      },
+      {
+        q: {
+          gu: "ઘરમાં કે ઓફિસમાં કોઈ વ્યક્તિ ખોટા તાના મારે કે દલીલ કરે ત્યારે શ્રી પાર્શ્વનાથના જીવનમંત્ર મુજબ શું વધુ મોટું છે?",
+          hi: "घर या ऑफिस में कोई ताना मारे या बहस करे, तो श्री पार्श्वनाथ के जीवन मंत्र के अनुसार क्या अधिक बड़ा है?",
+          en: "During a heated argument at home or work, what matters more according to the video's practical mantra?"
+        },
+        o: {
+          gu: ["દલીલમાં જીતવા કરતાં ગુસ્સો રોકીને દિલ અને સંબંધ બચાવી લેવા", "ઊંચા અવાજે બોલીને બીજાને ચૂપ કરી દેવા", "બધાની સામે તેનું અપમાન કરવું", "કાયમ માટે બોલવાનું બંધ કરી દેવું"],
+          hi: ["बहस में जीतने से कहीं बड़ा है गुस्सा रोककर दिल और रिश्ता बचा लेना", "ऊंची आवाज में बोलकर दूसरे को चुप करा देना", "सबके सामने उसका अपमान करना", "हमेशा के लिए बोलना बंद कर देना"],
+          en: ["Pausing anger to save the heart and relationship rather than just winning an argument", "Shouting louder to silence them", "Humiliating them publicly", "Cutting off forever"]
+        },
+        a: 0,
+        e: {
+          gu: "મરુભૂતિ અને કમઠ પણ સગા ભાઈઓ જ હતા. પહેલાં ગુસ્સો રોકવાથી સંબંધો આપોઆપ બચી જાય છે.",
+          hi: "मरुभूति और कमठ भी सगे भाई ही थे। पहले गुस्सा रोकिए, रिश्ता अपने आप बच जाएगा।",
+          en: "Marubhuti and Kamath were real brothers too. Stopping anger first naturally protects precious relationships."
+        }
+      },
+      {
+        q: {
+          gu: "આપણી અંદર ઉઠતો ગુસ્સો રોકવા માટે કથા કહે છે કે 'તમારો અસલી દુશ્મન બહારનો કોઈ કમઠ નથી, પણ...'—વાક્ય પૂર્ણ કરો:",
+          hi: "कथा कहती है कि 'आपका असली दुश्मन बाहर का कोई कमठ नहीं, बल्कि...'—वाक्य पूरा कीजिए:",
+          en: "Complete this powerful insight from the video: 'Your real enemy is not an outside Kamath, it is...'"
+        },
+        o: {
+          gu: ["તમારી અંદર ઉઠતો તમારો પોતાનો ગુસ્સો અને કષાય છે", "તમારા પડોશીઓ છે", "તમારું ભાગ્ય છે", "સમયની અછત છે"],
+          hi: ["आपके अंदर उठने वाला आपका अपना गुस्सा और कषाय है", "आपके पड़ोसी हैं", "आपका भाग्य है", "समय की कमी है"],
+          en: ["The anger and passion rising within yourself", "Your neighbors", "Your bad luck", "Lack of time"]
+        },
+        a: 0,
+        e: {
+          gu: "બહારની વ્યક્તિ માત્ર નિમિત્ત છે; અસલી લડાઈ અંદરના ક્રોધને શાંત કરવાની છે. કઠિન હાલતમાં શાંત મુસ્કાન કરોડો કર્મો ખપાવે છે.",
+          hi: "बाहरी व्यक्ति केवल निमित्त है; असली लड़ाई अंदर के क्रोध को शांत करने की है। कठिन हालत में शांत मुस्कान करोड़ों कर्म झड़ा देती है।",
+          en: "Others are merely triggers; the true battle is calming our own anger. A serene smile in hardship dissolves immense karma."
+        }
+      },
+      {
+        q: {
+          gu: "રાજકુમાર પાર્શ્વ મહેલોના સુખ અને લગ્ન-જવાબદારીઓ વચ્ચે પણ કેવી રીતે રહ્યા હતા?",
+          hi: "राजकुमार पार्श्व महलों के सुख और जिम्मेदारियों के बीच रहते हुए भी कैसे रहे?",
+          en: "How did Prince Parshva live amidst palace luxuries and royal responsibilities?"
+        },
+        o: {
+          gu: ["પાણીમાં ખીલેલા કમળની જેમ એકદમ નિર્લિપ્ત (અંદરથી મહાયોગી)", "વિલાસિતામાં સંપૂર્ણ ડૂબેલા", "જવાબદારીઓથી ચિંતિત અને તણાવમાં", "સમાજથી ગુસ્સે થઈને"],
+          hi: ["पानी में खिले कमल की तरह एकदम निर्लिप्त (भीतर से महायोगी)", "विलासिता में पूरी तरह डूबे हुए", "जिम्मेदारियों से तनावग्रस्त", "समाज से नाराज होकर"],
+          en: ["Completely unattached like a lotus blooming in water (a yogi within)", "Lost in luxury", "Stressed by duties", "Angry with society"]
+        },
+        a: 0,
+        e: {
+          gu: "ગૃહસ્થ જીવનમાં રહીને પણ બધી ફરજો નિભાવવી અને છતાં મનમાં આસક્તિ ન રાખવી—આ જ 'કમળ જેવું જીવન' છે.",
+          hi: "गृहस्थ जीवन में रहकर सारे कर्तव्य निभाना और फिर भी भीतर से आसक्ति न रखना—यही कमल जैसा निर्लिप्त जीवन है।",
+          en: "Fulfilling every worldly responsibility sincerely while staying inwardly detached—that is the art of living like a lotus."
+        }
+      },
+      {
+        q: {
+          gu: "પંચાગ્નિ તપનો દેખાડો કરનાર કઠ અને જીવદયા કરનાર પાર્શ્વકુમારના પ્રસંગમાંથી સાચા ધર્મની કઈ ઓળખ મળે છે?",
+          hi: "पंचाग्नि तप का दिखावा करने वाले कठ और जीवदया करने वाले पार्श्वकुमार के प्रसंग से सच्चे धर्म की क्या पहचान मिलती है?",
+          en: "What hallmark of true religion emerges from contrasting Kath's Panchagni show with Prince Parshva's rescue of the snakes?"
+        },
+        o: {
+          gu: ["દેખાડો કે ક્રૂરતા નહીં, પણ જીવદયા અને કરુણા જ સાચું તપ છે", "જેટલી વધુ ભીડ તાળી પાડે તે સાચો ધર્મ", "બહારના કઠોર દેખાડાથી જ મહાનતા મળે છે", "નાના જીવોની ચિંતા કરવાની જરૂર નથી"],
+          hi: ["दिखावा या क्रूरता नहीं, बल्कि जीवदया और करुणा ही सच्चा तप है", "जितनी ज्यादा भीड़ ताली बजाए वही सच्चा धर्म है", "बाहरी कठोर दिखावे से ही महानता मिलती है", "छोटे जीवों की चिंता जरूरी नहीं"],
+          en: ["Not outward show or cruelty, but compassion and Jivdaya are the essence of true Tap", "Whatever draws the loudest crowd applause", "Harsh external display creates greatness", "Small creatures don't matter"]
+        },
+        a: 0,
+        e: {
+          gu: "ભીડ ભલે દેખાડા માટે તાળીઓ પાડે, પણ સાચા જ્ઞાનીને અંદરની સચ્ચાઈ દેખાય છે—કોઈ જીવને પીડા આપીને કરેલી ક્રિયા કદી ધર્મ નથી.",
+          hi: "भीड़ भले दिखावे पर तालियां बजाए, पर सच्चे ज्ञानी को सच्चाई दिखती है—किसी जीव को पीड़ा देकर की गई क्रिया कभी धर्म नहीं।",
+          en: "Crowds may applaud spectacle, yet true wisdom sees clearly: any act that harms living beings can never be true Dharma."
+        }
+      },
+      {
+        q: {
+          gu: "ગૃહસ્થ અને વિદ્યાર્થી જીવનમાં દરરોજ પાળી શકાય તેવી 'જીવદયા'ના વ્યવહારુ ઉદાહરણો કયા છે?",
+          hi: "गृहस्थ और विद्यार्थी जीवन में प्रतिदिन पाली जा सकने वाली 'जीवदया' के व्यावहारिक उदाहरण कौन से हैं?",
+          en: "Which practical daily habits represent Jivdaya for students and householders?"
+        },
+        o: {
+          gu: ["પાણી ગાળીને પીવું, રાત્રિભોજનનો સંયમ, મીઠી વાણી અને કોઈને દુઃખ ન આપવું", "માત્ર વર્ષમાં એક વાર ભાષણ સાંભળવું", "બીજાની ભૂલો શોધતા રહેવું", "પાણીનો બગાડ કરવો"],
+          hi: ["पानी छानना, रात्रि भोजन का संयम, मीठी वाणी और किसी को दर्द न देना", "केवल साल में एक बार भाषण सुनना", "दूसरों की कमियां निकालना", "पानी बर्बाद करना"],
+          en: ["Drinking filtered water, avoiding night meals, speaking gently, and causing no pain to anyone", "Listening to a lecture once a year", "Finding faults in others", "Wasting water"]
+        },
+        a: 0,
+        e: {
+          gu: "કરુણાની શરૂઆત નાની રોજિંદી આદતોથી થાય છે—ગાળેલું પાણી, અહિંસક આહાર અને મીઠા શબ્દો દરેક જીવને સુખ આપે છે.",
+          hi: "करुणा की शुरुआत छोटी दैनिक आदतों से होती है—छना पानी, अहिंसक आहार और मीठे शब्द सबको सुख देते हैं।",
+          en: "Compassion begins in everyday habits—filtered water, mindful eating, and gentle words bring peace to all beings."
+        }
+      },
+      {
+        q: {
+          gu: "અપરિગ્રહ (લાલચની મર્યાદા)ને આજના આધુનિક યુવાનો માટે કઈ રીતે સમજાવવામાં આવ્યો છે?",
+          hi: "अपरिग्रह को आज के आधुनिक युवाओं के लिए किस प्रकार समझाया गया है?",
+          en: "How is Aparigraha explained practically for today's youth and families?"
+        },
+        o: {
+          gu: ["જરૂરિયાત અને લાલચ વચ્ચે એક સ્માર્ટ રેખા દોરવી—સંતોષ જ સાચી આઝાદી છે", "કંઈપણ કમાવું જ નહીં", "જેટલી વસ્તુઓ ભેગી કરો તેટલું વધુ સુખ", "હંમેશા બીજા સાથે દેખાદેખી કરવી"],
+          hi: ["जरूरत और लालच के बीच एक स्मार्ट रेखा खींचना—संतोष ही असली आज़ादी है", "कुछ भी न कमाना", "जितनी चीजें जमा करो उतना सुख", "हमेशा दूसरों से होड़ करना"],
+          en: ["Drawing a smart line between need and greed—contentment is true freedom", "Never earning a livelihood", "More possessions always equal more joy", "Constantly competing with others"]
+        },
+        a: 0,
+        e: {
+          gu: "જરૂરિયાતો મર્યાદિત હોય છે, લાલચ અનંત હોય છે. સંતોષ અને અપરિગ્રહ માનસિક તણાવ ઘટાડીને સાચું સુખ આપે છે.",
+          hi: "जरूरतें सीमित होती हैं, लालच अनंत होता है। संतोष और अपरिग्रह मानसिक तनाव घटाकर सच्ची स्वतंत्रता देते हैं।",
+          en: "Needs are limited while greed is endless. Aparigraha and contentment free the mind from stress and comparison."
+        }
+      },
+      {
+        q: {
+          gu: "જ્યારે જીવનમાં મેઘમાળીના તોફાન જેવી મુશ્કેલીઓ કે પરીક્ષાનો તણાવ ઘેરી વળે ત્યારે કયો વ્યવહારુ ઉપાય અપનાવવો જોઈએ?",
+          hi: "जब जीवन में मेघमाली के तूफान जैसी मुश्किलें या तनाव घेर ले, तो कौन सा व्यावहारिक उपाय अपनाना चाहिए?",
+          en: "When Meghmali-like storms of stress, fear, or sudden challenges hit your life, what practical step helps most?"
+        },
+        o: {
+          gu: ["ઊંડો શ્વાસ લઈ નવકાર મહામંત્ર સ્મરણ કરવું અને વિશ્વાસ રાખવો કે 'આ વાદળ પણ પસાર થઈ જશે, હું અંદરથી અટલ રહીશ'", "ગભરાઈને હાર માની લેવી", "ઘરના લોકો પર ગુસ્સો ઉતારવો", "સમસ્યાથી ભાગતા રહેવું"],
+          hi: ["गहरी सांस लेकर नवकार महामंत्र का स्मरण करें और कहें 'यह बादल भी गुजर जाएगा, मैं अंदर से अटल रहूंगा'", "घबराकर हार मान लें", "परिवार पर गुस्सा उतारें", "समस्या से भागते रहें"],
+          en: ["Take a deep breath, recite Navkar Mahamantra, and affirm: 'This cloud too shall pass; I remain steady within'", "Panic and give up", "Take anger out on family", "Keep running from responsibility"]
+        },
+        a: 0,
+        e: {
+          gu: "કોઈ પણ તોફાન કાયમી નથી હોતું. અંદરની સ્થિરતા અને નવકારનો સંબળ દરેક મુશ્કેલીને પાર કરાવે છે.",
+          hi: "कोई भी तूफान स्थायी नहीं होता। भीतर की स्थिरता और नवकार का संबल हर कठिनाई को पार करा देता है।",
+          en: "No storm lasts forever. Inner steadiness anchored in the Navkar Mahamantra carries us safely through every crisis."
+        }
+      },
+      {
+        q: {
+          gu: "જે વ્યક્તિ આપણા વખાણ કરે તેનાથી બહુ ફૂલાઈ જવું અને જે ટીકા કરે તેના પર ગુસ્સે થવું—આ વર્તન પ્રભુના કયા ગુણથી વિપરીત છે?",
+          hi: "जो हमारी तारीफ करे उससे बहुत फूल जाना और जो आलोचना करे उस पर गुस्सा करना—यह व्यवहार प्रभु के किस गुण के विपरीत है?",
+          en: "Becoming puffed up by praise and angry at criticism goes directly against which quality of Bhagwan Parshvanath?"
+        },
+        o: {
+          gu: ["રાગ-દ્વેષ રહિત વીતરાગ સમભાવ", "બુદ્ધિમત્તા", "કાર્યક્ષમતા", "શારીરિક શક્તિ"],
+          hi: ["राग-द्वेष रहित वीतराग समभाव", "बुद्धिमत्ता", "कार्यक्षमता", "शारीरिक शक्ति"],
+          en: ["Vitaragata (equanimity free from both attachment and aversion)", "Intelligence", "Efficiency", "Physical strength"]
+        },
+        a: 0,
+        e: {
+          gu: "વખાણ હોય કે તાના, મિત્ર હોય કે વિરોધી—બંનેમાં સમભાવ જાળવવો એ જ પ્રભુ પાર્શ્વનાથની સાચી માસ્ટરી છે.",
+          hi: "तारीफ मिले या ताना, मित्र हो या विरोधी—दोनों में समभाव रखना ही श्री पार्श्वनाथ की असली मास्टरी है।",
+          en: "Staying balanced amidst both praise and blame, friend and foe, is the real mastery taught by Bhagwan Parshvanath."
+        }
+      },
+      {
+        q: {
+          gu: "એક વાર કોઈની સાથે મનદુઃખ થાય ત્યારે મનમાં નાની ગાંઠ (કષાય) પણ કેમ તરત ઓગાળી દેવી જોઈએ?",
+          hi: "किसी से मनमुटाव होने पर मन की छोटी सी गांठ (कषाय) भी तुरंत क्यों पिघला देनी चाहिए?",
+          en: "Why should we dissolve even a tiny knot of hurt or resentment immediately after a conflict?"
+        },
+        o: {
+          gu: ["કારણ કે ક્રોધની એક નાની ચિંગારી પણ લાંબા સમય સુધી મનની શાંતિ અને સંબંધોને બાળી શકે છે", "કારણ કે નાની ગાંઠથી કોઈ ફરક નથી પડતો", "કારણ કે ગુસ્સો મનમાં રાખવો સ્વાસ્થ્ય માટે સારો છે", "કારણ કે વેર રાખવાથી શક્તિ વધે છે"],
+          hi: ["क्योंकि क्रोध की एक छोटी चिंगारी भी लंबे समय तक मन की शांति और रिश्तों को जला सकती है", "क्योंकि छोटी गांठ से कोई फर्क नहीं पड़ता", "क्योंकि गुस्सा मन में रखना अच्छा है", "क्योंकि वैर रखने से शक्ति बढ़ती है"],
+          en: ["Because even a tiny spark of resentment can quietly burn inner peace and relationships for a long time", "Because small grudges don't matter", "Holding anger improves health", "Grudges make us stronger"]
+        },
+        a: 0,
+        e: {
+          gu: "મરુભૂતિના મનમાં રહી ગયેલી એક હળવી ટીસ પણ ૧૦ ભવો સુધી પીછો કરતી રહી. તેથી દરરોજ 'મિચ્છામિ દુક્કડમ્' ભાવથી મન સાફ રાખવું શ્રેષ્ઠ છે.",
+          hi: "मरुभूति के मन की एक हल्की सी टीस भी १० भवों तक पीछा करती रही। इसलिए रोज़ क्षमाभाव से मन साफ रखना सबसे श्रेष्ठ है।",
+          en: "Even a fleeting trace of Kashay followed Marubhuti across lives. Daily forgiveness ('Michhami Dukkadam') keeps the heart light and free."
+        }
+      },
+      {
+        q: {
+          gu: "એક સાચો મિત્ર કે સુગુરુ આપણને ખોટી આદતમાંથી બચાવી સારા માર્ગે વાળે—આ વાત ૧૦ ભવોના કયા પ્રસંગમાં સ્પષ્ટ દેખાય છે?",
+          hi: "एक सच्चा मित्र या सुगुरु हमें गलत आदत से बचाकर सही मार्ग दिखाता है—यह १० भवों के किस प्रसंग में स्पष्ट दिखता है?",
+          en: "A true friend or wise mentor can transform someone's entire destiny—which episode of the 10 lives proves this?"
+        },
+        o: {
+          gu: ["મહામુનિ અરવિંદ દ્વારા વજ્રઘોષ હાથીને આપેલો કરુણામય ઉપદેશ", "કમઠ દ્વારા પથ્થર ફેંકવો", "કઠ દ્વારા પંચાગ્નિ સળગાવવી", "મેઘમાળીનું પૂર લાવવું"],
+          hi: ["महामुनि अरविंद द्वारा वज्रघोष हाथी को दिया गया करुणामय उपदेश", "कमठ द्वारा पत्थर फेंकना", "कठ द्वारा पंचाग्नि जलाना", "मेघमाली द्वारा बाढ़ लाना"],
+          en: ["Mahamuni Arvind awakening Vajraghosh elephant with compassionate guidance", "Kamath throwing a boulder", "Kath lighting Panchagni", "Meghmali summoning a flood"]
+        },
+        a: 0,
+        e: {
+          gu: "સાચી સંગત અને સુગુરુની એક હાકલ જંગલના હાથીની પણ આત્મા જગાડી શકે છે—જીવનમાં સારી સંગત અત્યંત કિંમતી છે.",
+          hi: "सच्ची संगति और सुगुरु की एक पुकार जंगल के हाथी की भी आत्मा जगा सकती है—जीवन में अच्छी संगति अनमोल है।",
+          en: "Right company and a compassionate Guru awakened even a forest elephant—wise mentorship is priceless in life."
+        }
+      },
+      {
+        q: {
+          gu: "શ્રી પાર્શ્વનાથના સમગ્ર ૧૦ ભવોની ગાથા જોતાં 'સાચી બહાદુરી (સાહસ)'ની સાચી વ્યાખ્યા શું છે?",
+          hi: "श्री पार्श्वनाथ के संपूर्ण १० भवों की गाथा देखते हुए 'सच्ची बहादुरी (साहस)' की सही परिभाषा क्या है?",
+          en: "Looking across all 10 lives of Shri Parshvanath, what is the true definition of supreme courage?"
+        },
+        o: {
+          gu: ["શક્તિ હોવા છતાં બદલો ન લેવો અને ક્રોધને ક્ષમાથી જીતી લેવો", "સૌથી વધુ લડાઈઓ લડવી", "બીજાને ડરાવીને રાખવા", "દરેક અપમાનનો બમણો બદલો લેવો"],
+          hi: ["शक्ति होने के बावजूद बदला न लेना और क्रोध को क्षमा से जीत लेना", "सबसे ज्यादा लड़ाइयां लड़ना", "दूसरों को डराकर रखना", "हर अपमान का दोगुना बदला लेना"],
+          en: ["Having power yet choosing not to retaliate, conquering anger through forgiveness", "Fighting the most battles", "Making others fear you", "Taking double revenge for every insult"]
+        },
+        a: 0,
+        e: {
+          gu: "ક્ષમા કાયરતા નથી, તે બ્રહ્માંડનું સૌથી મોટું સાહસ છે. હિંસાથી વેર વધે છે, જ્યારે ક્ષમા વેરને મૂળમાંથી સમાપ્ત કરી દે છે.",
+          hi: "क्षमा कायरता नहीं, यह ब्रह्मांड का सबसे बड़ा साहस है। हिंसा से वैर बढ़ता है, जबकि क्षमा वैर को जड़ से मिटा देती है।",
+          en: "Forgiveness is not weakness; it is the universe's greatest bravery. Retaliation fuels enmity, while forgiveness ends it forever."
+        }
+      },
+      {
+        q: {
+          gu: "શું નાનું સદ્કાર્ય પણ જીવનમાં મોટો ચમત્કાર લાવી શકે? કથાનું કયું ઉદાહરણ આ સાબિત કરે છે?",
+          hi: "क्या एक छोटा सा सद्कार्य भी जीवन में बड़ा चमत्कार ला सकता है? कथा का कौन सा उदाहरण इसे सिद्ध करता है?",
+          en: "Can a single humble act of kindness create a huge blessing later? Which moment in the story proves this?"
+        },
+        o: {
+          gu: ["સળગતા નાગ-નાગિનને નવકાર સંભળાવ્યો અને મુશ્કેલી સમયે તે ધરણેન્દ્ર-પદ્માવતી બની રક્ષા કરવા આવ્યા", "કમઠે જંગલમાં ભાગવું", "મહેલમાં ઉત્સવ મનાવવો", "સૈનિકોની પરેડ કરવી"],
+          hi: ["जलते नाग-नागिन को नवकार सुनाया और संकट के समय वे धरणेंद्र-पद्मावती बनकर रक्षा करने आए", "कमठ का जंगल में भागना", "महल में उत्सव मनाना", "सैनिकों की परेड करना"],
+          en: ["Comforting the burning serpents with Navkar led them to appear as Dharnendra & Padmavati during Meghmali's storm", "Kamath fleeing to the forest", "Palace celebrations", "A military parade"]
+        },
+        a: 0,
+        e: {
+          gu: "નિઃસ્વાર્થ ભાવે કરેલી એક પણ જીવની સેવા ક્યારેય એળે જતી નથી; સદ્કાર્યનું બીજ હંમેશા અનેકગણું શુભ ફળ આપે છે.",
+          hi: "निःस्वार्थ भाव से की गई एक भी जीव की सेवा व्यर्थ नहीं जाती; अच्छाई का बीज हमेशा कई गुना शुभ फल देता है।",
+          en: "Selfless compassion toward even the smallest creature is never wasted; goodness always returns multiplied."
+        }
+      },
+      {
+        q: {
+          gu: "કોઈ વ્યક્તિ ખૂબ મોટી સફળતા (જેમ કે ઊંચું પદ કે અપાર ધન) મેળવે ત્યારે શશિપ્રભ દેવના ભવમાંથી શું શીખવું જોઈએ?",
+          hi: "जब कोई व्यक्ति बड़ी सफलता (ऊंचा पद या अपार धन) प्राप्त करे, तो शशिप्रभ देव के भव से क्या सीखना चाहिए?",
+          en: "When someone achieves major success or status, what lesson should they draw from the 3rd life as Shashiprabh Dev?"
+        },
+        o: {
+          gu: ["સફળતાની ઝાકમઝોળમાં પણ પોતાના આત્મવિકાસ અને મૂળ લક્ષ્યથી ભટકવું નહીં", "હવે કંઈ શીખવાની જરૂર નથી એમ માની લેવું", "વિનમ્રતા છોડી દેવી", "જૂના મૂલ્યો ભૂલી જવા"],
+          hi: ["सफलता की चकाचौंध में भी अपने आत्मविकास और मूल लक्ष्य से न भटकना", "अब कुछ सीखने की जरूरत नहीं मान लेना", "विनम्रता छोड़ देना", "पुराने मूल्य भूल जाना"],
+          en: ["Even amidst glittering success, never lose sight of self-growth and your deeper life purpose", "Stop learning forever", "Give up humility", "Forget your core values"]
+        },
+        a: 0,
+        e: {
+          gu: "સ્વર્ગના વૈભવ વચ્ચે પણ શશિપ્રભ દેવ પોતાના આત્મકલ્યાણના મિશનથી એક ઇંચ પણ ભટક્યા નહીં—આ સાચી જાગૃતિ છે.",
+          hi: "स्वर्ग की चकाचौंध के बीच भी शशिप्रभ देव अपने आत्मविकास के मिशन से एक इंच नहीं भटके—यही सच्ची जागृति है।",
+          en: "Even in heavenly splendor, Shashiprabh Dev did not stray an inch from spiritual growth—a timeless reminder during success."
+        }
+      },
+      {
+        q: {
+          gu: "કલિંગના યવનરાજના આક્રમણ વખતે પણ રાજકુમાર પાર્શ્વે પોતાના તેજ અને અહિંસક રણનીતિથી રક્ષા કરી—આમાંથી નેતૃત્વનો કયો ગુણ શીખવા મળે છે?",
+          hi: "कलिंग के यवनराज के आक्रमण के समय भी राजकुमार पार्श्व ने अपने तेज और अहिंसक रणनीति से रक्षा की—इससे नेतृत्व का कौन सा गुण मिलता है?",
+          en: "Prince Parshva protected everyone from Kalinga's Yavanraj using courage and non-violent strategy without needless bloodshed—what leadership quality does this show?"
+        },
+        o: {
+          gu: ["સાચો નેતા વ્યર્થ હિંસા વિના વિવેક, ધૈર્ય અને શાંતિપૂર્ણ કુશળતાથી સમાધાન લાવે છે", "નેતાએ હંમેશા ગુસ્સાથી નિર્ણય લેવા જોઈએ", "સમસ્યા વધારીને જીત મેળવવી", "ચર્ચાનો રસ્તો ક્યારેય ન અપનાવવો"],
+          hi: ["सच्चा नेता व्यर्थ हिंसा के बिना विवेक, धैर्य और शांतिपूर्ण कुशलता से समाधान लाता है", "नेता को हमेशा गुस्से में निर्णय लेने चाहिए", "समस्या बढ़ाकर जीत पानी चाहिए", "संवाद का रास्ता कभी न अपनाएं"],
+          en: ["A true leader resolves crises with wisdom, courage, and peaceful skill without needless harm", "A leader must decide in anger", "Escalate conflicts to win", "Never choose dialogue"]
+        },
+        a: 0,
+        e: {
+          gu: "વિવેકપૂર્ણ અહિંસક વ્યૂહરચનામાં ક્રોધ કરતાં અનેકગણી વધુ શક્તિ હોય છે; તે રક્ષણ પણ કરે છે અને શાંતિ પણ જાળવે છે.",
+          hi: "विवेकपूर्ण अहिंसक रणनीति में क्रोध से कई गुना अधिक शक्ति होती है; यह रक्षा भी करती है और शांति भी बनाए रखती है।",
+          en: "Calm, wise, non-violent leadership is far stronger than rage—it protects people while preserving peace."
+        }
+      }
+    ];
+
+    /* ============================================================
+       4. QUIZ ENGINE (FISHER-YATES RANDOMIZATION + INSTANT FEEDBACK)
+       ============================================================ */
+    let activeQuizMode = null;
+    let activeQuizDeck = [];
+    let currentQIndex = 0;
+    let quizScore = 0;
+    let currentQAnswered = false;
+    let lastSelectedIdx = -1;
+    let currentShuffledOpts = [];
+
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function startQuizFromVideo(mode) {
+      switchTab('quiz');
+      initQuiz(mode);
+    }
+
+    function initQuiz(mode) {
+      activeQuizMode = mode;
+      let pool = [];
+      if (mode === 'v1') pool = QUIZ_V1;
+      else if (mode === 'v2') pool = QUIZ_V2;
+      else pool = QUIZ_V1.concat(QUIZ_V2);
+
+      // Randomize questions and each question's options every single run
+      activeQuizDeck = shuffleArray(pool).map(item => {
+        const order = shuffleArray([0, 1, 2, 3]);
+        return { item, order };
+      });
+      currentQIndex = 0;
+      quizScore = 0;
+      currentQAnswered = false;
+      lastSelectedIdx = -1;
+
+      document.getElementById('quizSelector').classList.add('hidden');
+      document.getElementById('quizResultBox').classList.add('hidden');
+      document.getElementById('quizPlayBox').classList.remove('hidden');
+      renderCurrentQuestion();
+      playTone(440, 0.1, 'sine', 0.05);
+    }
+
+    function renderCurrentQuestion() {
+      const entry = activeQuizDeck[currentQIndex];
+      if (!entry) return;
+      const t = UI[currentLang];
+      const total = activeQuizDeck.length;
+      const qData = entry.item;
+
+      document.getElementById('quizCounter').textContent = `${t.qWord} ${currentQIndex + 1} / ${total}`;
+      document.getElementById('quizScoreText').textContent = `${t.scoreWord}: ${quizScore}`;
+      document.getElementById('quizProgressFill').style.width = `${((currentQIndex + (currentQAnswered ? 1 : 0)) / total) * 100}%`;
+      document.getElementById('quizQuestionText').textContent = qData.q[currentLang];
+
+      const listEl = document.getElementById('quizOptionsList');
+      listEl.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      currentShuffledOpts = entry.order;
+
+      entry.order.forEach((origIdx, dispIdx) => {
+        const btn = document.createElement('button');
+        btn.className = 'opt-btn';
+        btn.disabled = currentQAnswered;
+        btn.innerHTML = `<span class="opt-letter">${letters[dispIdx]}</span><span>${qData.o[currentLang][origIdx]}</span>`;
+
+        if (currentQAnswered) {
+          if (origIdx === qData.a) btn.classList.add('correct');
+          else if (dispIdx === lastSelectedIdx) btn.classList.add('wrong');
+        } else {
+          btn.onclick = () => selectAnswer(dispIdx);
+        }
+        listEl.appendChild(btn);
+      });
+
+      const fbBox = document.getElementById('quizFeedback');
+      const nextBtn = document.getElementById('quizNextBtn');
+      if (currentQAnswered) {
+        const isRight = entry.order[lastSelectedIdx] === qData.a;
+        fbBox.className = 'feedback-box ' + (isRight ? 'ok' : 'no');
+        document.getElementById('quizFeedbackTitle').textContent = isRight ? t.correctTitle : t.wrongTitle;
+        document.getElementById('quizFeedbackExp').textContent = qData.e[currentLang];
+        fbBox.classList.remove('hidden');
+        nextBtn.textContent = (currentQIndex + 1 === total) ? t.finishBtn : t.nextBtn;
+        nextBtn.classList.remove('hidden');
+      } else {
+        fbBox.classList.add('hidden');
+        nextBtn.classList.add('hidden');
+      }
+    }
+
+    function selectAnswer(dispIdx) {
+      if (currentQAnswered) return;
+      currentQAnswered = true;
+      lastSelectedIdx = dispIdx;
+      const entry = activeQuizDeck[currentQIndex];
+      const isRight = entry.order[dispIdx] === entry.item.a;
+      if (isRight) {
+        quizScore++;
+        playSuccessChime();
+      } else {
+        playSoftWrong();
+      }
+      renderCurrentQuestion();
+    }
+
+    function nextQuestion() {
+      if (currentQIndex + 1 < activeQuizDeck.length) {
+        currentQIndex++;
+        currentQAnswered = false;
+        lastSelectedIdx = -1;
+        renderCurrentQuestion();
+        playTone(493.88, 0.08, 'sine', 0.04);
+      } else {
+        showQuizResult();
+      }
+    }
+
+    function showQuizResult() {
+      const t = UI[currentLang];
+      const total = activeQuizDeck.length;
+      const pct = Math.round((quizScore / total) * 100);
+      document.getElementById('quizPlayBox').classList.add('hidden');
+      document.getElementById('quizResultBox').classList.remove('hidden');
+      document.getElementById('resPct').textContent = pct + '%';
+      document.getElementById('resFrac').textContent = `${quizScore} / ${total}`;
+
+      if (pct >= 80) {
+        document.getElementById('resHeading').textContent = t.resHighHead;
+        document.getElementById('resMsg').textContent = t.resHighMsg;
+      } else if (pct >= 50) {
+        document.getElementById('resHeading').textContent = t.resMidHead;
+        document.getElementById('resMsg').textContent = t.resMidMsg;
+      } else {
+        document.getElementById('resHeading').textContent = t.resLowHead;
+        document.getElementById('resMsg').textContent = t.resLowMsg;
+      }
+      playSuccessChime();
+    }
+
+    function restartCurrentQuiz() {
+      if (activeQuizMode) initQuiz(activeQuizMode);
+    }
+
+    function exitQuiz() {
+      activeQuizMode = null;
+      document.getElementById('quizPlayBox').classList.add('hidden');
+      document.getElementById('quizResultBox').classList.add('hidden');
+      document.getElementById('quizSelector').classList.remove('hidden');
+    }
+
+    /* ============================================================
+       5. GAME 1 FOR KIDS: SHRI PARSHVANATH KARUNA YATRA (CANVAS)
+       ============================================================ */
+    const kidsCanvas = document.getElementById('kidsCanvas');
+    const kCtx = kidsCanvas.getContext('2d');
+    let kidsRunning = false;
+    let kidsRAF = null;
+    let kidsScore = 0;
+    let kidsLives = 3;
+    let kidsBest = 0;
+    try {
+      kidsBest = parseInt(localStorage.getItem('parshva_kids_best') || '0', 10) || 0;
+    } catch (e) {
+      kidsBest = 0;
+    }
+    let kidsMoveDir = 0;
+    let basket = { x: 180, w: 78, h: 28 };
+    let fallingItems = [];
+    let sparkles = [];
+    let lastSpawn = 0;
+    let lastFrameTime = 0;
+
+    const GOOD_POOL = [
+      { icon: '🌸', pts: 10, color: '#F472B6' },
+      { icon: '🕊️', pts: 15, color: '#34D399' },
+      { icon: '📿', pts: 20, color: '#FBBF24' },
+      { icon: '💧', pts: 10, color: '#38BDF8' },
+      { icon: '🐍', pts: 25, color: '#A7F3D0' }
+    ];
+    const BAD_POOL = [
+      { icon: '🔥', pts: 0, color: '#FB7185' },
+      { icon: '⛈️', pts: 0, color: '#94A3B8' }
+    ];
+
+    function resizeKidsCanvas() {
+      const wrap = document.getElementById('kidsCanvasWrap');
+      if (!wrap) return;
+      const rect = wrap.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        kidsCanvas.width = rect.width;
+        kidsCanvas.height = rect.height;
+        basket.x = Math.min(Math.max(basket.w / 2, basket.x), kidsCanvas.width - basket.w / 2);
+      }
+      if (!kidsRunning) drawKidsIdleBg();
+    }
+
+    function drawKidsIdleBg() {
+      const w = kidsCanvas.width, h = kidsCanvas.height;
+      const g = kCtx.createLinearGradient(0, 0, 0, h);
+      g.addColorStop(0, '#0F172A');
+      g.addColorStop(0.6, '#134E4A');
+      g.addColorStop(1, '#065F46');
+      kCtx.fillStyle = g;
+      kCtx.fillRect(0, 0, w, h);
+    }
+
+    function startKidsGame() {
+      resizeKidsCanvas();
+      kidsScore = 0;
+      kidsLives = 3;
+      fallingItems = [];
+      sparkles = [];
+      basket.x = kidsCanvas.width / 2;
+      kidsRunning = true;
+      lastSpawn = performance.now();
+      lastFrameTime = performance.now();
+      document.getElementById('kidsOverlay').classList.add('hidden');
+      updateKidsHUD();
+      playSuccessChime();
+      if (kidsRAF) cancelAnimationFrame(kidsRAF);
+      kidsRAF = requestAnimationFrame(kidsLoop);
+    }
+
+    function updateKidsHUD() {
+      document.getElementById('kidsScoreVal').textContent = kidsScore;
+      document.getElementById('kidsBestVal').textContent = kidsBest;
+      document.getElementById('kidsHearts').textContent = '❤️'.repeat(Math.max(0, kidsLives)) + '🤍'.repeat(Math.max(0, 3 - kidsLives));
+    }
+
+    function spawnSparkles(x, y, color) {
+      for (let i = 0; i < 10; i++) {
+        const ang = (Math.PI * 2 * i) / 10 + Math.random() * 0.3;
+        sparkles.push({
+          x, y,
+          vx: Math.cos(ang) * (1.5 + Math.random() * 2.5),
+          vy: Math.sin(ang) * (1.5 + Math.random() * 2.5),
+          life: 1,
+          color
+        });
+      }
+    }
+
+    function endKidsGame() {
+      kidsRunning = false;
+      if (kidsRAF) cancelAnimationFrame(kidsRAF);
+      if (kidsScore > kidsBest) {
+        kidsBest = kidsScore;
+        try { localStorage.setItem('parshva_kids_best', String(kidsBest)); } catch (e) {}
+      }
+      updateKidsHUD();
+      const t = UI[currentLang];
+      const moral = t.kidsMorals[Math.floor(Math.random() * t.kidsMorals.length)];
+      document.getElementById('kidsOvTitle').textContent = `${t.kidsGameOver} ⭐ ${kidsScore}`;
+      document.getElementById('kidsOvDesc').textContent = `${t.kidsBestLbl}: ${kidsBest}`;
+      const mBox = document.getElementById('kidsMoralBox');
+      mBox.textContent = moral;
+      mBox.classList.remove('hidden');
+      document.getElementById('kidsStartBtn').textContent = t.kidsAgainBtn;
+      document.getElementById('kidsOverlay').classList.remove('hidden');
+    }
+
+    function kidsLoop(now) {
+      if (!kidsRunning) return;
+      const dt = Math.min(0.05, (now - lastFrameTime) / 1000);
+      lastFrameTime = now;
+
+      const w = kidsCanvas.width;
+      const h = kidsCanvas.height;
+
+      // Move basket via buttons or keyboard
+      if (kidsMoveDir !== 0) {
+        basket.x += kidsMoveDir * 330 * dt;
+        basket.x = Math.max(basket.w / 2 + 6, Math.min(w - basket.w / 2 - 6, basket.x));
+      }
+
+      // Spawn falling icons smoothly
+      const spawnInterval = Math.max(460, 980 - kidsScore * 2.2);
+      if (now - lastSpawn > spawnInterval) {
+        lastSpawn = now;
+        const isBad = Math.random() < Math.min(0.36, 0.22 + kidsScore / 900);
+        const src = isBad ? BAD_POOL[Math.floor(Math.random() * BAD_POOL.length)] : GOOD_POOL[Math.floor(Math.random() * GOOD_POOL.length)];
+        fallingItems.push({
+          x: 26 + Math.random() * (w - 52),
+          y: -24,
+          vy: (125 + Math.random() * 65 + Math.min(130, kidsScore * 0.45)),
+          isBad,
+          icon: src.icon,
+          pts: src.pts,
+          color: src.color
+        });
+      }
+
+      // Draw Night-to-Emerald Sky Background
+      drawKidsIdleBg();
+
+      // Gentle glowing stars
+      kCtx.fillStyle = 'rgba(254, 243, 199, 0.45)';
+      for (let i = 0; i < 16; i++) {
+        const sx = ((i * 97) % Math.max(1, Math.floor(w)));
+        const sy = ((i * 53) % Math.max(1, Math.floor(h * 0.55)));
+        kCtx.beginPath();
+        kCtx.arc(sx, sy, (i % 2) + 1.2, 0, Math.PI * 2);
+        kCtx.fill();
+      }
+
+      // Update & draw falling items
+      const basketY = h - 42;
+      kCtx.textAlign = 'center';
+      kCtx.textBaseline = 'middle';
+      kCtx.font = '30px sans-serif';
+
+      for (let i = fallingItems.length - 1; i >= 0; i--) {
+        const it = fallingItems[i];
+        it.y += it.vy * dt;
+
+        // Soft aura
+        kCtx.beginPath();
+        kCtx.arc(it.x, it.y, 20, 0, Math.PI * 2);
+        kCtx.fillStyle = it.isBad ? 'rgba(225, 29, 72, 0.25)' : 'rgba(253, 230, 138, 0.22)';
+        kCtx.fill();
+        kCtx.fillText(it.icon, it.x, it.y + 2);
+
+        // Collision check with basket
+        if (Math.abs(it.x - basket.x) < basket.w / 2 + 14 && Math.abs(it.y - basketY) < 28) {
+          if (it.isBad) {
+            kidsLives--;
+            spawnSparkles(it.x, it.y, '#FB7185');
+            playSoftWrong();
+          } else {
+            kidsScore += it.pts;
+            spawnSparkles(it.x, it.y, it.color);
+            playTone(587 + Math.min(250, kidsScore), 0.1, 'sine', 0.06);
+          }
+          fallingItems.splice(i, 1);
+          updateKidsHUD();
+          if (kidsLives <= 0) {
+            endKidsGame();
+            return;
+          }
+          continue;
+        }
+
+        if (it.y > h + 30) {
+          fallingItems.splice(i, 1);
+        }
+      }
+
+      // Draw Golden Lotus Basket
+      kCtx.save();
+      kCtx.translate(basket.x, basketY);
+      const grad = kCtx.createLinearGradient(-basket.w / 2, -14, basket.w / 2, 16);
+      grad.addColorStop(0, '#F59E0B');
+      grad.addColorStop(0.5, '#FDE68A');
+      grad.addColorStop(1, '#EA580C');
+      kCtx.fillStyle = grad;
+      kCtx.beginPath();
+      kCtx.moveTo(-basket.w / 2, -8);
+      kCtx.quadraticCurveTo(0, -18, basket.w / 2, -8);
+      kCtx.lineTo(basket.w / 2 - 12, 16);
+      kCtx.quadraticCurveTo(0, 22, -basket.w / 2 + 12, 16);
+      kCtx.closePath();
+      kCtx.fill();
+      kCtx.strokeStyle = '#FFFBEB';
+      kCtx.lineWidth = 2;
+      kCtx.stroke();
+      kCtx.font = '18px sans-serif';
+      kCtx.fillText('🪷', 0, 4);
+      kCtx.restore();
+
+      // Update & draw sparkles
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        const s = sparkles[i];
+        s.x += s.vx;
+        s.y += s.vy;
+        s.life -= 0.04;
+        if (s.life <= 0) {
+          sparkles.splice(i, 1);
+          continue;
+        }
+        kCtx.globalAlpha = s.life;
+        kCtx.fillStyle = s.color;
+        kCtx.beginPath();
+        kCtx.arc(s.x, s.y, 3.5, 0, Math.PI * 2);
+        kCtx.fill();
+      }
+      kCtx.globalAlpha = 1;
+
+      kidsRAF = requestAnimationFrame(kidsLoop);
+    }
+
+    // Touch / Mouse drag directly on canvas
+    function handleCanvasPointer(e) {
+      if (!kidsRunning) return;
+      const rect = kidsCanvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const x = clientX - rect.left;
+      basket.x = Math.max(basket.w / 2 + 6, Math.min(kidsCanvas.width - basket.w / 2 - 6, x));
+    }
+
+    kidsCanvas.addEventListener('pointermove', (e) => { if (e.buttons > 0 || e.pointerType === 'touch') handleCanvasPointer(e); });
+    kidsCanvas.addEventListener('pointerdown', handleCanvasPointer);
+    kidsCanvas.addEventListener('touchmove', (e) => { e.preventDefault(); handleCanvasPointer(e); }, { passive: false });
+    kidsCanvas.addEventListener('touchstart', (e) => { handleCanvasPointer(e); }, { passive: true });
+
+    window.addEventListener('keydown', (e) => {
+      if (!kidsRunning) return;
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') kidsMoveDir = -1;
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') kidsMoveDir = 1;
+    });
+    window.addEventListener('keyup', (e) => {
+      if (['ArrowLeft', 'ArrowRight', 'a', 'A', 'd', 'D'].includes(e.key)) kidsMoveDir = 0;
+    });
+
+    /* ============================================================
+       6. GAME 2 FOR ELDERS: WISDOM PAIRS + PEACEFUL MEMORY FLIP
+       ============================================================ */
+    const ELDERS_STAGES = [
+      // Stage 1: Paush Dashami Katha
+      [
+        {
+          id: 's1a',
+          l: { gu: "પૌષ વદી દશમી", hi: "पौष वदी दशमी", en: "Paush Vadi Dashami" },
+          r: { gu: "શ્રી પાર્શ્વનાથ જન્મ કલ્યાણક", hi: "श्री पार्श्वनाथ जन्म कल्याणक", en: "Shri Parshvanath Birth" },
+          b: { gu: "🙏 પૌષ વદી દશમી ૨૩મા તીર્થંકર પ્રભુ પાર્શ્વનાથનું પાવન જન્મ પર્વ છે.", hi: "🙏 पौष वदी दशमी २३वें तीर्थंकर प्रभु पार्श्वनाथ का पावन जन्म पर्व है।", en: "🙏 Paush Vadi Dashami celebrates the sacred birth of the 23rd Tirthankar." }
+        },
+        {
+          id: 's1b',
+          l: { gu: "આચાર્ય જયઘોષસૂરિ", hi: "आचार्य जयघोष सूरी", en: "Acharya Jayghosh Suri" },
+          r: { gu: "સુરદત્તને સમ્યક્ દર્શન", hi: "सुरदत्त को सम्यक दर्शन", en: "Gave Samyak Darshan" },
+          b: { gu: "🪷 સુગુરુના ઉપદેશથી મિથ્યાત્વનો અંધકાર ક્ષણભરમાં દૂર થાય છે.", hi: "🪷 सुगुरु के उपदेश से मिथ्यात्व का अंधकार पल भर में मिट जाता है।", en: "🪷 A true Guru's wisdom dispels lifetimes of darkness in a moment." }
+        },
+        {
+          id: 's1c',
+          l: { gu: "૧૦ વર્ષ ૧૦ મહિના", hi: "१० वर्ष १० महीने", en: "10 Years 10 Months" },
+          r: { gu: "અખંડ પૌષ દશમી તપ", hi: "अखंड पौष दशमी तप", en: "Steadfast Paush Dashami Tap" },
+          b: { gu: "✨ નિરંતર તપ અને શ્રદ્ધાથી પ્રતિકૂળ પવન પણ અનુકૂળ થઈ જાય છે.", hi: "✨ निरंतर तप और श्रद्धा से प्रतिकूल हवाएं भी अनुकूल हो जाती हैं।", en: "✨ Steady Tap and faith turn even unfavorable winds favorable." }
+        },
+        {
+          id: 's1d',
+          l: { gu: "મુનિ જયસેન", hi: "मुनि जयसेन", en: "Muni Jaysen" },
+          r: { gu: "મેરુ જેવી અચળ સમતા", hi: "मेरु जैसी अचल समता", en: "Mount Meru Equanimity" },
+          b: { gu: "🕊️ ઉપસર્ગમાં અચળ સમતા જ શુક્લ ધ્યાન અને કેવળજ્ઞાનની ચાવી છે.", hi: "🕊️ उपसर्ग में अचल समता ही शुक्ल ध्यान और केवलज्ञान की कुंजी है।", en: "🕊️ Unshakable equanimity during trials unlocks Kevalgyan." }
+        },
+        {
+          id: 's1e',
+          l: { gu: "અપ્રમાદ", hi: "अप्रमाद", en: "Apramad" },
+          r: { gu: "આત્માની સાચી ઢાલ", hi: "आत्मा की सच्ची ढाल", en: "True Shield of the Soul" },
+          b: { gu: "🪔 સ્વાધ્યાય અને શુભ ભાવમાં સજાગ રહેવું એ જ શ્રેષ્ઠ સાધના છે.", hi: "🪔 स्वाध्याय और शुभ भाव में सजग रहना ही श्रेष्ठ साधना है।", en: "🪔 Staying alert in self-study and pure thoughts shields the soul." }
+        }
+      ],
+      // Stage 2: 10 Lives of Parshvanath
+      [
+        {
+          id: 's2a',
+          l: { gu: "વજ્રઘોષ હાથી", hi: "वज्रघोष हाथी", en: "Vajraghosh Elephant" },
+          r: { gu: "મહામુનિ અરવિંદનો બોધ", hi: "महामुनि अरविंद का बोध", en: "Awakened by Muni Arvind" },
+          b: { gu: "🐘 સાચી સંગત અને સુગુરુ જીવનની દિશા પલટી નાખે છે.", hi: "🐘 सच्ची संगति और सुगुरु जीवन की दिशा पलट देते हैं।", en: "🐘 Wise guidance can transform any soul toward peace." }
+        },
+        {
+          id: 's2b',
+          l: { gu: "મહારાજા સુવર્ણબાહુ", hi: "महाराजा सुवर्णबाहु", en: "King Suvarnabahu" },
+          r: { gu: "વિંશતિ સ્થાનક આરાધના", hi: "विंशति स्थानक आराधना", en: "Vinshati Sthanak Devotion" },
+          b: { gu: "🌟 નિશ્ચલ ભક્તિથી દુર્લભ તીર્થંકર નામકર્મ બંધાય છે.", hi: "🌟 निश्चल भक्ति से दुर्लभ तीर्थंकर नामकर्म बंधता है।", en: "🌟 Pure devotion bound the rare Tirthankar Nam Karma." }
+        },
+        {
+          id: 's2c',
+          l: { gu: "ધરણેન્દ્ર-પદ્માવતી", hi: "धरणेंद्र-पद्मावती", en: "Dharnendra & Padmavati" },
+          r: { gu: "નવકાર મંત્રનો પ્રભાવ", hi: "नवकार मंत्र का प्रभाव", en: "Grace of Navkar Mantra" },
+          b: { gu: "🐍 નાગ-નાગિન પર કરેલી કરુણાએ સાત ફણાના છત્રનું ફળ આપ્યું.", hi: "🐍 नाग-नागिन पर की गई करुणा ने सात फणों के छत्र का फल दिया।", en: "🐍 Compassion shown with Navkar returned as divine protection." }
+        },
+        {
+          id: 's2d',
+          l: { gu: "ધાતકી વૃક્ષ", hi: "धातकी वृक्ष", en: "Dhataki Tree" },
+          r: { gu: "અનંત કેવળજ્ઞાન", hi: "अनंत केवलज्ञान", en: "Infinite Kevalgyan" },
+          b: { gu: "☀️ ચૈત્ર વદ ૪ના દિવસે પ્રભુએ ચાતુર્યામ ધર્મનો સૂર્ય ઉગાડ્યો.", hi: "☀️ चैत्र वद ४ को प्रभु ने चातुर्याम धर्म का सूर्य उगाया।", en: "☀️ On Chaitra Vad 4, Bhagwan attained omniscience and taught Chaturyam." }
+        },
+        {
+          id: 's2e',
+          l: { gu: "શ્રી સમ્મેદ શિખરજી", hi: "श्री सम्मेद शिखर जी", en: "Shri Sammed Shikharji" },
+          r: { gu: "શ્રાવણ સુદ ૮ નિર્વાણ", hi: "श्रावण सुद ८ निर्वाण", en: "Shravan Sud 8 Nirvana" },
+          b: { gu: "🏔️ ૩૩ મુનિઓ સાથે પ્રભુ શાશ્વત સિદ્ધશિલાએ બિરાજ્યા.", hi: "🏔️ ३३ मुनियों के साथ प्रभु शाश्वत सिद्धशिला पर विराजमान हुए।", en: "🏔️ With 33 Munis, Bhagwan attained eternal bliss on Siddhashila." }
+        }
+      ],
+      // Stage 3: Life Sutras
+      [
+        {
+          id: 's3a',
+          l: { gu: "ક્રોધ પર વિજય", hi: "क्रोध पर विजय", en: "Victory Over Anger" },
+          r: { gu: "ક્ષમા અને મીઠી વાણી", hi: "क्षमा और मीठी वाणी", en: "Forgiveness & Gentle Speech" },
+          b: { gu: "💚 ગુસ્સો રોકવાથી દિલ અને સંબંધો આપોઆપ બચી જાય છે.", hi: "💚 गुस्सा रोकने से दिल और रिश्ते अपने आप बच जाते हैं।", en: "💚 Pausing anger naturally saves hearts and relationships." }
+        },
+        {
+          id: 's3b',
+          l: { gu: "ચાતુર્યામ ધર્મ", hi: "चातुर्याम धर्म", en: "Chaturyam Dharma" },
+          r: { gu: "અહિંસા, સત્ય, અસ્તેય, અપરિગ્રહ", hi: "अहिंसा, सत्य, अस्तेय, अपरिग्रह", en: "4 Pillars of Pure Living" },
+          b: { gu: "🪷 ચાતુર્યામ ધર્મ જીવનને સરળ, નિર્ભય અને પવિત્ર બનાવે છે.", hi: "🪷 चातुर्याम धर्म जीवन को सरल, निर्भय और पवित्र बनाता है।", en: "🪷 Chaturyam Dharma makes life simple, fearless, and pure." }
+        },
+        {
+          id: 's3c',
+          l: { gu: "અપરિગ્રહ", hi: "अपरिग्रह", en: "Aparigraha" },
+          r: { gu: "સંતોષ અને સાચી આઝાદી", hi: "संतोष और सच्ची आज़ादी", en: "Contentment & Freedom" },
+          b: { gu: "🕊️ જરૂરિયાત અને લાલચ વચ્ચેની સમજ જ સાચું સુખ આપે છે.", hi: "🕊️ जरूरत और लालच के बीच की समझ ही सच्चा सुख देती है।", en: "🕊️ Knowing need from greed brings lasting peace." }
+        },
+        {
+          id: 's3d',
+          l: { gu: "દૈનિક જીવદયા", hi: "दैनिक जीवदया", en: "Daily Jivdaya" },
+          r: { gu: "ગાળેલું પાણી અને કરુણા", hi: "छना पानी और करुणा", en: "Filtered Water & Kindness" },
+          b: { gu: "💧 નાનામાં નાના જીવ પ્રત્યે કરુણા એ જ પ્રભુની સાચી ભક્તિ છે.", hi: "💧 छोटे से छोटे जीव के प्रति करुणा ही प्रभु की सच्ची भक्ति है।", en: "💧 Kindness to the smallest creature is true devotion." }
+        },
+        {
+          id: 's3e',
+          l: { gu: "પરમ વીતરાગતા", hi: "परम वीतरागता", en: "Supreme Vitaragata" },
+          r: { gu: "રાગ-દ્વેષ રહિત સમભાવ", hi: "राग-द्वेष रहित समभाव", en: "Beyond Praise & Blame" },
+          b: { gu: "✨ વખાણ કે ટીકા બંનેમાં શાંત રહેવું એ જ સાચી આધ્યાત્મિક શક્તિ છે.", hi: "✨ तारीफ या आलोचना दोनों में शांत रहना ही सच्ची आध्यात्मिक शक्ति है।", en: "✨ Remaining serene in praise and blame is true spiritual strength." }
+        }
+      ]
+    ];
+
+    let eldersMode = 'match';
+    let eldersStage = 0;
+    let eldersLeftOrder = [];
+    let eldersRightOrder = [];
+    let eldersMatchedIds = new Set();
+    let eldersSelectedLeft = null;
+
+    function setEldersMode(mode) {
+      eldersMode = mode;
+      document.getElementById('eModeABtn').classList.toggle('active', mode === 'match');
+      document.getElementById('eModeBBtn').classList.toggle('active', mode === 'memory');
+      document.getElementById('eldersMatchView').classList.toggle('hidden', mode !== 'match');
+      document.getElementById('eldersMemoryView').classList.toggle('hidden', mode !== 'memory');
+      playTone(440, 0.08, 'sine', 0.04);
+    }
+
+    function loadEldersStage(stageIdx) {
+      eldersStage = stageIdx;
+      const pairs = ELDERS_STAGES[stageIdx];
+      eldersLeftOrder = shuffleArray(pairs.map(p => p.id));
+      eldersRightOrder = shuffleArray(pairs.map(p => p.id));
+      eldersMatchedIds = new Set();
+      eldersSelectedLeft = null;
+      document.getElementById('eldersBlessing').textContent = UI[currentLang].eldersIntro;
+      renderEldersMatch();
+    }
+
+    function renderEldersMatch() {
+      const pairs = ELDERS_STAGES[eldersStage];
+      const byId = Object.fromEntries(pairs.map(p => [p.id, p]));
+      for (let i = 0; i < 3; i++) {
+        const sb = document.getElementById('stBtn' + i);
+        if (sb) {
+          sb.classList.toggle('active', i === eldersStage);
+          sb.textContent = UI[currentLang].stages[i];
+        }
+      }
+
+      const leftCol = document.getElementById('matchLeftCol');
+      const rightCol = document.getElementById('matchRightCol');
+      leftCol.innerHTML = '';
+      rightCol.innerHTML = '';
+
+      eldersLeftOrder.forEach(id => {
+        const p = byId[id];
+        const btn = document.createElement('button');
+        btn.className = 'match-item';
+        if (eldersMatchedIds.has(id)) btn.classList.add('matched');
+        else if (eldersSelectedLeft === id) btn.classList.add('selected');
+        btn.textContent = p.l[currentLang];
+        btn.disabled = eldersMatchedIds.has(id);
+        btn.onclick = () => {
+          eldersSelectedLeft = id;
+          playTone(460, 0.07, 'sine', 0.04);
+          renderEldersMatch();
+        };
+        leftCol.appendChild(btn);
+      });
+
+      eldersRightOrder.forEach(id => {
+        const p = byId[id];
+        const btn = document.createElement('button');
+        btn.className = 'match-item';
+        if (eldersMatchedIds.has(id)) btn.classList.add('matched');
+        btn.textContent = p.r[currentLang];
+        btn.disabled = eldersMatchedIds.has(id);
+        btn.onclick = () => {
+          if (!eldersSelectedLeft) return;
+          if (eldersSelectedLeft === id) {
+            eldersMatchedIds.add(id);
+            eldersSelectedLeft = null;
+            playSuccessChime();
+            const msg = eldersMatchedIds.size === pairs.length ? UI[currentLang].eldersStageDone : p.b[currentLang];
+            document.getElementById('eldersBlessing').textContent = msg;
+            renderEldersMatch();
+          } else {
+            btn.classList.add('wrong-flash');
+            document.getElementById('eldersBlessing').textContent = UI[currentLang].eldersTryAgain;
+            playSoftWrong();
+            setTimeout(() => btn.classList.remove('wrong-flash'), 450);
+          }
+        };
+        rightCol.appendChild(btn);
+      });
+    }
+
+    function giveEldersHint() {
+      const pairs = ELDERS_STAGES[eldersStage];
+      const nextUnmatched = pairs.find(p => !eldersMatchedIds.has(p.id));
+      if (!nextUnmatched) return;
+      eldersSelectedLeft = nextUnmatched.id;
+      document.getElementById('eldersBlessing').textContent = `💡 ${nextUnmatched.l[currentLang]} ↔ ${nextUnmatched.r[currentLang]}`;
+      playTone(540, 0.1, 'sine', 0.05);
+      renderEldersMatch();
+    }
+
+    // Mode B: Peaceful Sacred Memory Flip (6 Pairs = 12 Large Cards)
+    const MEMORY_SYMBOLS = [
+      { key: 'lotus', ico: '🪷', lbl: { gu: "સમતા", hi: "समता", en: "Equanimity" } },
+      { key: 'snake', ico: '🐍', lbl: { gu: "ધરણેન્દ્ર છત્ર", hi: "धरणेंद्र छत्र", en: "7-Hood Canopy" } },
+      { key: 'mala', ico: '📿', lbl: { gu: "નવકાર મંત્ર", hi: "नवकार मंत्र", en: "Navkar Mantra" } },
+      { key: 'lamp', ico: '🪔', lbl: { gu: "પૌષ દશમી", hi: "पौष दशमी", en: "Paush Dashami" } },
+      { key: 'dove', ico: '🕊️', lbl: { gu: "અહિંસા-ક્ષમા", hi: "अहिंसा-क्षमा", en: "Ahimsa" } },
+      { key: 'peak', ico: '🏔️', lbl: { gu: "સમ્મેદ શિખર", hi: "सम्मेद शिखर", en: "Sammed Shikhar" } }
+    ];
+
+    let memDeck = [];
+    let memOpenIndices = [];
+    let memMatchedKeys = new Set();
+    let memMoves = 0;
+    let memLock = false;
+
+    function initMemoryGame() {
+      memDeck = shuffleArray(MEMORY_SYMBOLS.concat(MEMORY_SYMBOLS));
+      memOpenIndices = [];
+      memMatchedKeys = new Set();
+      memMoves = 0;
+      memLock = false;
+      document.getElementById('memBlessing').textContent = UI[currentLang].memIntro;
+      renderMemoryGrid();
+    }
+
+    function renderMemoryGrid() {
+      document.getElementById('memMovesVal').textContent = memMoves;
+      document.getElementById('memPairsVal').textContent = `${memMatchedKeys.size} / ${MEMORY_SYMBOLS.length}`;
+      const grid = document.getElementById('memoryGrid');
+      grid.innerHTML = '';
+
+      memDeck.forEach((card, idx) => {
+        const isMatched = memMatchedKeys.has(card.key);
+        const isOpen = isMatched || memOpenIndices.includes(idx);
+        const btn = document.createElement('button');
+        btn.className = 'mem-card' + (isMatched ? ' matched' : isOpen ? ' flipped' : '');
+        if (isOpen) {
+          btn.innerHTML = `<span class="mem-ico">${card.ico}</span><span class="mem-lbl">${card.lbl[currentLang]}</span>`;
+        } else {
+          btn.innerHTML = `<span class="mem-ico">✨</span><span class="mem-lbl" style="color:#FDE68A;">ॐ</span>`;
+        }
+        btn.onclick = () => flipMemCard(idx);
+        grid.appendChild(btn);
+      });
+    }
+
+    function flipMemCard(idx) {
+      if (memLock) return;
+      const card = memDeck[idx];
+      if (memMatchedKeys.has(card.key) || memOpenIndices.includes(idx)) return;
+
+      memOpenIndices.push(idx);
+      playTone(480, 0.07, 'sine', 0.04);
+      renderMemoryGrid();
+
+      if (memOpenIndices.length === 2) {
+        memMoves++;
+        const [i1, i2] = memOpenIndices;
+        if (memDeck[i1].key === memDeck[i2].key) {
+          memMatchedKeys.add(memDeck[i1].key);
+          memOpenIndices = [];
+          playSuccessChime();
+          document.getElementById('memBlessing').textContent =
+            memMatchedKeys.size === MEMORY_SYMBOLS.length ? UI[currentLang].memAllDone : UI[currentLang].memMatchOk;
+          renderMemoryGrid();
+        } else {
+          memLock = true;
+          setTimeout(() => {
+            memOpenIndices = [];
+            memLock = false;
+            renderMemoryGrid();
+          }, 850);
+        }
+      }
+    }
+
+    /* ============================================================
+       7. NAVIGATION & LANGUAGE SWITCHER
+       ============================================================ */
+    function switchTab(tabId) {
+      document.querySelectorAll('.section-view').forEach(s => s.classList.remove('active'));
+      const sec = document.getElementById('sec-' + tabId);
+      if (sec) sec.classList.add('active');
+
+      document.querySelectorAll('.nav-tab, .mobile-tab').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === tabId);
+      });
+
+      if (tabId === 'kids') {
+        setTimeout(resizeKidsCanvas, 60);
+      } else if (kidsRunning) {
+        kidsRunning = false;
+        if (kidsRAF) cancelAnimationFrame(kidsRAF);
+        document.getElementById('kidsOverlay').classList.remove('hidden');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      applyTranslations();
+      playTone(520, 0.08, 'sine', 0.04);
+    }
+
+    function applyTranslations() {
+      const t = UI[currentLang];
+      const map = {
+        hdrTitle: t.hdrTitle, hdrSub: t.hdrSub,
+        navVideosD: t.navVideos, navQuizD: t.navQuiz, navKidsD: t.navKids, navEldersD: t.navElders,
+        navVideosM: t.navVideos, navQuizM: t.navQuiz, navKidsM: t.navKids, navEldersM: t.navElders,
+        heroJai: t.heroJai, heroHeading: t.heroHeading, heroDesc: t.heroDesc,
+        v1Tag: t.v1Tag, v1Title: t.v1Title, v1Brief: t.v1Brief, v1WatchBtn: t.v1WatchBtn, v1QuizBtn: t.v1QuizBtn,
+        v2Tag: t.v2Tag, v2Title: t.v2Title, v2Brief: t.v2Brief, v2WatchBtn: t.v2WatchBtn, v2QuizBtn: t.v2QuizBtn,
+        quizSecTitle: t.quizSecTitle, quizSecSub: t.quizSecSub,
+        qm1Title: t.qm1Title, qm1Desc: t.qm1Desc, qm2Title: t.qm2Title, qm2Desc: t.qm2Desc, qm3Title: t.qm3Title, qm3Desc: t.qm3Desc,
+        quizBackBtn: t.quizBackBtn, resReplayBtn: t.resReplayBtn, resMenuBtn: t.resMenuBtn,
+        kidsTitle: t.kidsTitle, kidsSub: t.kidsSub, kidsScoreLbl: t.kidsScoreLbl, kidsBestLbl: t.kidsBestLbl,
+        eldersTitle: t.eldersTitle, eldersSub: t.eldersSub, eModeATxt: t.eModeATxt, eModeBTxt: t.eModeBTxt,
+        eldersHintBtn: t.eldersHintBtn, eldersResetBtn: t.eldersResetBtn,
+        memMovesLbl: t.memMovesLbl, memPairsLbl: t.memPairsLbl, memRestartBtn: t.memRestartBtn
+      };
+
+      for (const [id, val] of Object.entries(map)) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      }
+
+      // Update font control tooltips & accessibility labels
+      const decBtn = document.getElementById('fontDecBtn');
+      const incBtn = document.getElementById('fontIncBtn');
+      if (decBtn) { decBtn.title = t.fontDec; decBtn.setAttribute('aria-label', t.fontDec); }
+      if (incBtn) { incBtn.title = t.fontInc; incBtn.setAttribute('aria-label', t.fontInc); }
+
+      // Update Kids overlay text if idle
+      if (!kidsRunning) {
+        document.getElementById('kidsOvTitle').textContent = t.kidsOvTitle;
+        document.getElementById('kidsOvDesc').textContent = t.kidsOvDesc;
+        document.getElementById('kidsStartBtn').textContent = t.kidsStartBtn;
+      }
+      updateKidsHUD();
+
+      // Refresh active quiz question or result screen if open
+      if (!document.getElementById('quizPlayBox').classList.contains('hidden')) {
+        renderCurrentQuestion();
+      } else if (!document.getElementById('quizResultBox').classList.contains('hidden')) {
+        showQuizResult();
+      }
+
+      // Refresh Elders games
+      renderEldersMatch();
+      if (eldersMatchedIds.size === 0) {
+        document.getElementById('eldersBlessing').textContent = t.eldersIntro;
+      }
+      renderMemoryGrid();
+      if (memMatchedKeys.size === 0) {
+        document.getElementById('memBlessing').textContent = t.memIntro;
+      }
+    }
+
+    window.addEventListener('resize', resizeKidsCanvas);
+    window.onload = function () {
+      applyFontSize(false);
+      loadEldersStage(0);
+      initMemoryGame();
+      applyTranslations();
+      resizeKidsCanvas();
+    };
+  </script>
+</body>
+</html>
